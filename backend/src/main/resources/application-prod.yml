@@ -1,0 +1,29 @@
+# 배포(prod) 프로파일 설정
+logging:
+  level:
+    root: INFO
+
+server:
+  servlet:
+    session:
+      cookie:
+        secure: ${SESSION_COOKIE_SECURE:false}   # HTTPS 연결 후 true
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://db:5432/won_lms}
+    username: ${SPRING_DATASOURCE_USERNAME:won_lms}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+
+app:
+  seed:
+    enabled: false
+  notification:
+    sender: ${NOTIFICATION_SENDER:mock}   # 솔라피 연결 전까지 mock
+    poll-ms: 60000
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false

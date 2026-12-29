@@ -1,0 +1,7219 @@
+{
+ "exportedAt": "2026-12-29T09:54:53.807Z",
+ "profiles": [
+  {
+   "id": "ba98c3b4-0696-4d94-9489-a8d4e39b2f8b",
+   "login_id": "teacher",
+   "role": "teacher",
+   "name": "이강사",
+   "phone": null,
+   "active": true,
+   "last_login_at": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z",
+   "expires_at": null
+  },
+  {
+   "id": "de526bce-bb01-4e71-9ce5-1f9ced6ac457",
+   "login_id": "teacher2",
+   "role": "teacher",
+   "name": "박영어",
+   "phone": null,
+   "active": true,
+   "last_login_at": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z",
+   "expires_at": null
+  },
+  {
+   "id": "b8abb70a-a638-428a-aa60-d9e623fb4cc6",
+   "login_id": "teacher3",
+   "role": "teacher",
+   "name": "최문법",
+   "phone": null,
+   "active": true,
+   "last_login_at": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z",
+   "expires_at": null
+  },
+  {
+   "id": "d11f68c2-8165-43e7-b2cb-09c3567414c4",
+   "login_id": "S-0001",
+   "role": "student",
+   "name": "박학생",
+   "phone": null,
+   "active": true,
+   "last_login_at": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z",
+   "expires_at": null
+  },
+  {
+   "id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "login_id": "counselor",
+   "role": "counselor",
+   "name": "김상담",
+   "phone": null,
+   "active": true,
+   "last_login_at": "2026-12-29T09:54:38.756Z",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z",
+   "expires_at": null
+  },
+  {
+   "id": "da62db26-1788-4961-b850-49441c4c6874",
+   "login_id": "owner",
+   "role": "owner",
+   "name": "정하늘",
+   "phone": null,
+   "active": true,
+   "last_login_at": "2026-12-29T09:54:38.863Z",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z",
+   "expires_at": null
+  },
+  {
+   "id": "768469b8-d14e-4d9d-a23a-c6f011198490",
+   "login_id": "T456808",
+   "role": "test_taker",
+   "name": "김윤서",
+   "phone": null,
+   "active": true,
+   "last_login_at": "2026-12-29T09:54:39.384Z",
+   "created_at": "2026-12-29T09:54:39.186Z",
+   "updated_at": "2026-12-29T09:54:39.186Z",
+   "expires_at": "2026-12-29T10:25:39.408Z"
+  },
+  {
+   "id": "0bec8575-f094-42b9-af16-fdb116cdd165",
+   "login_id": "T129903",
+   "role": "test_taker",
+   "name": "서서연",
+   "phone": null,
+   "active": true,
+   "last_login_at": "2026-12-29T09:54:40.006Z",
+   "created_at": "2026-12-29T09:54:39.826Z",
+   "updated_at": "2026-12-29T09:54:39.826Z",
+   "expires_at": "2026-12-29T10:25:40.018Z"
+  },
+  {
+   "id": "26eebb2b-153e-45cf-a5bb-4fc90b1cd2fc",
+   "login_id": "T649491",
+   "role": "test_taker",
+   "name": "최서윤",
+   "phone": null,
+   "active": true,
+   "last_login_at": "2026-12-29T09:54:40.469Z",
+   "created_at": "2026-12-29T09:54:40.294Z",
+   "updated_at": "2026-12-29T09:54:40.294Z",
+   "expires_at": "2026-12-29T10:25:40.481Z"
+  },
+  {
+   "id": "8eb24fe8-8da7-415b-af25-4becfa44b2fa",
+   "login_id": "T559754",
+   "role": "test_taker",
+   "name": "권지아",
+   "phone": null,
+   "active": true,
+   "last_login_at": "2026-12-29T09:54:40.906Z",
+   "created_at": "2026-12-29T09:54:40.728Z",
+   "updated_at": "2026-12-29T09:54:40.728Z",
+   "expires_at": "2026-12-29T10:25:40.922Z"
+  },
+  {
+   "id": "2592c1aa-7d46-4ec9-b12b-265df0a3a28d",
+   "login_id": "T896637",
+   "role": "test_taker",
+   "name": "김윤서",
+   "phone": null,
+   "active": true,
+   "last_login_at": null,
+   "created_at": "2026-12-29T09:54:41.164Z",
+   "updated_at": "2026-12-29T09:54:41.164Z",
+   "expires_at": "2026-12-29T10:24:41.167Z"
+  },
+  {
+   "id": "f0f726c1-d3b8-430d-96cb-41fe1691ad75",
+   "login_id": "T661985",
+   "role": "test_taker",
+   "name": "김주원",
+   "phone": null,
+   "active": true,
+   "last_login_at": "2026-12-29T09:54:41.425Z",
+   "created_at": "2026-12-29T09:54:41.257Z",
+   "updated_at": "2026-12-29T09:54:41.257Z",
+   "expires_at": "2026-12-29T10:25:41.437Z"
+  }
+ ],
+ "students": [
+  {
+   "id": "b49f1c62-e038-44c2-954a-6475a805d6d8",
+   "student_code": "S-0001",
+   "name": "박학생",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "박보호자",
+   "parent_phone": "010-5844-2429",
+   "status": "enrolled",
+   "profile_id": "d11f68c2-8165-43e7-b2cb-09c3567414c4",
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b63d147d-d5e4-44ff-8006-2e16be95a92f",
+   "student_code": "S-0002",
+   "name": "박하준",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "박보호자",
+   "parent_phone": "010-5564-7564",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2d46097d-f187-4f63-8bf4-980f655232e9",
+   "student_code": "S-0003",
+   "name": "한우진",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "한보호자",
+   "parent_phone": "010-4514-0588",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "840f404c-964d-4fa5-965e-f8a71517c2d2",
+   "student_code": "S-0004",
+   "name": "이하은",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "이보호자",
+   "parent_phone": "010-7685-4790",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "91bd7e1d-5948-4a20-9a41-2ceb402b8856",
+   "student_code": "S-0005",
+   "name": "박주원",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "박보호자",
+   "parent_phone": "010-6443-5884",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "969fb60d-89bf-4336-81d8-bd499ff5c3e6",
+   "student_code": "S-0006",
+   "name": "신예준",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "신보호자",
+   "parent_phone": "010-6630-3153",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2de4e564-578a-4f1a-9efe-de1cf800f584",
+   "student_code": "S-0007",
+   "name": "최도윤",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "최보호자",
+   "parent_phone": "010-3200-1175",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3f3c6f62-92e4-42b1-a155-cd9070e3afe2",
+   "student_code": "S-0008",
+   "name": "조민준",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "조보호자",
+   "parent_phone": "010-1392-7717",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "be976a4b-79ff-4953-b762-131a610ce10c",
+   "student_code": "S-0009",
+   "name": "신예준",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "신보호자",
+   "parent_phone": "010-1700-4742",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b90359b6-9820-4533-8dc9-4087b1525958",
+   "student_code": "S-0010",
+   "name": "정하은",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "정보호자",
+   "parent_phone": "010-8166-3894",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d165567f-cecd-43ac-8a98-2a1df3233499",
+   "student_code": "S-0011",
+   "name": "윤윤서",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "윤보호자",
+   "parent_phone": "010-9334-4831",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7854ddc6-62e7-442d-b8bc-5a82684f0457",
+   "student_code": "S-0012",
+   "name": "최서연",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "최보호자",
+   "parent_phone": "010-8421-4963",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ad0e3a76-5696-40b5-9d7f-f8050b227df1",
+   "student_code": "S-0013",
+   "name": "조채원",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "조보호자",
+   "parent_phone": "010-1804-7572",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ff75cbf3-db92-4c2a-8ce3-a9f97fcf3bcc",
+   "student_code": "S-0014",
+   "name": "강하은",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "강보호자",
+   "parent_phone": "010-1845-0553",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6f7f8685-33fc-4813-8188-038c73336632",
+   "student_code": "S-0015",
+   "name": "임현우",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "임보호자",
+   "parent_phone": "010-1915-3480",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9ce6b1da-c1b7-44f6-bc4c-72840bb2eb30",
+   "student_code": "S-0016",
+   "name": "이채원",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "이보호자",
+   "parent_phone": "010-8557-1872",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "45f957d1-b9e5-49d4-abb5-db5467181b63",
+   "student_code": "S-0017",
+   "name": "장다은",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "장보호자",
+   "parent_phone": "010-8642-3097",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0d59a06d-13ca-41cf-99ea-a447b71cd29b",
+   "student_code": "S-0018",
+   "name": "오다은",
+   "school": "하늘중",
+   "grade": "중2",
+   "parent_name": "오보호자",
+   "parent_phone": "010-8367-5939",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "478352e1-b739-49f3-ab65-fddfba76cf88",
+   "student_code": "S-0019",
+   "name": "신건우",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "신보호자",
+   "parent_phone": "010-3327-8600",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "1ebdf78b-27bd-4c92-9781-68034de839ef",
+   "student_code": "S-0020",
+   "name": "윤지호",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "윤보호자",
+   "parent_phone": "010-5786-5382",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "235f452d-0e80-44b3-8302-1584ecd7185a",
+   "student_code": "S-0021",
+   "name": "임시우",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "임보호자",
+   "parent_phone": "010-7108-5988",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "49a5d336-4ff7-4cfc-9082-615683278ce2",
+   "student_code": "S-0022",
+   "name": "신도윤",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "신보호자",
+   "parent_phone": "010-6256-6797",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d431016c-00b3-49df-9150-42983f7b4b4f",
+   "student_code": "S-0023",
+   "name": "임지아",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "임보호자",
+   "parent_phone": "010-7277-8724",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3941a94a-d838-4391-bbe3-9f969b16f0df",
+   "student_code": "S-0024",
+   "name": "이하은",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "이보호자",
+   "parent_phone": "010-3819-9389",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "fef8366f-7abd-45f2-af97-81fe87a359e4",
+   "student_code": "S-0025",
+   "name": "한건우",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "한보호자",
+   "parent_phone": "010-3440-8859",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "cb67290f-27d4-444c-b432-33b24b4c1a83",
+   "student_code": "S-0026",
+   "name": "오예준",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "오보호자",
+   "parent_phone": "010-4610-2756",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "eb71e9ca-7547-4088-901f-7d3baa388484",
+   "student_code": "S-0027",
+   "name": "박하준",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "박보호자",
+   "parent_phone": "010-6527-7879",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "aa1cf813-2026-4ff3-b85a-9a3a1bd82c33",
+   "student_code": "S-0028",
+   "name": "이윤서",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "이보호자",
+   "parent_phone": "010-8650-6675",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "86514f85-92b3-4e31-9921-aff821de0af7",
+   "student_code": "S-0029",
+   "name": "강소율",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "강보호자",
+   "parent_phone": "010-8952-2177",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3fa8b814-ca90-4812-ae43-29ffd1903237",
+   "student_code": "S-0030",
+   "name": "신지유",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "신보호자",
+   "parent_phone": "010-7063-8068",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a40105a8-c897-412d-bf91-5325674bd0d8",
+   "student_code": "S-0031",
+   "name": "한주원",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "한보호자",
+   "parent_phone": "010-2305-4518",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "1ce9163b-0b37-4d64-9d5a-8872a1851b4e",
+   "student_code": "S-0032",
+   "name": "강선우",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "강보호자",
+   "parent_phone": "010-2443-3310",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "54608d73-eea1-4e53-94b4-21439b6b9234",
+   "student_code": "S-0033",
+   "name": "장예린",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "장보호자",
+   "parent_phone": "010-8290-6631",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9ecf75f2-9fea-4f76-a294-7114f685cfe4",
+   "student_code": "S-0034",
+   "name": "정준서",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "정보호자",
+   "parent_phone": "010-8975-9148",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b4ec5af0-5dc9-47c6-b6d8-94a0e03a9279",
+   "student_code": "S-0035",
+   "name": "박건우",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "박보호자",
+   "parent_phone": "010-8330-0998",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9880b3c7-830f-4f42-bfba-2e6f39167e8c",
+   "student_code": "S-0036",
+   "name": "이우진",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "이보호자",
+   "parent_phone": "010-1410-5252",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f2968d61-8684-4f19-a9a8-37c3f940b5b6",
+   "student_code": "S-0037",
+   "name": "신민준",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "신보호자",
+   "parent_phone": "010-7481-7818",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0073a4ac-8c5d-4f50-8b90-29557d134d64",
+   "student_code": "S-0038",
+   "name": "한준서",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "한보호자",
+   "parent_phone": "010-6936-3196",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8b7fa3a2-fa29-48e3-b76d-e84c6ab73984",
+   "student_code": "S-0039",
+   "name": "임서윤",
+   "school": "하늘중",
+   "grade": "중2",
+   "parent_name": "임보호자",
+   "parent_phone": "010-9393-0308",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8f220a3d-4454-4173-bf18-847eb90ddaa6",
+   "student_code": "S-0040",
+   "name": "임수아",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "임보호자",
+   "parent_phone": "010-2236-5928",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f5ec4dcc-00aa-4c57-8be3-4a48092fcacf",
+   "student_code": "S-0041",
+   "name": "이현우",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "이보호자",
+   "parent_phone": "010-4466-5125",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "430d9a97-efca-44f1-ac8f-7b98988e1deb",
+   "student_code": "S-0042",
+   "name": "윤시우",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "윤보호자",
+   "parent_phone": "010-7740-5381",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2fcec575-9a04-4646-b390-053b6a422c7a",
+   "student_code": "S-0043",
+   "name": "오건우",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "오보호자",
+   "parent_phone": "010-3885-5460",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "37cc2bd0-4ce8-430a-b534-7d62305b5d52",
+   "student_code": "S-0044",
+   "name": "임시우",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "임보호자",
+   "parent_phone": "010-7015-1676",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2026603d-d3bd-4d6e-aafd-25cef0e69fca",
+   "student_code": "S-0045",
+   "name": "최소율",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "최보호자",
+   "parent_phone": "010-5722-7851",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "13548f1b-fb6c-468e-83bc-d4c8181aa373",
+   "student_code": "S-0046",
+   "name": "임우진",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "임보호자",
+   "parent_phone": "010-2007-5009",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d99cffe6-4113-40c5-9008-0cd5da62f653",
+   "student_code": "S-0047",
+   "name": "오도윤",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "오보호자",
+   "parent_phone": "010-5058-8633",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "92aa83c6-f9a3-42cc-a904-6857baafb8f3",
+   "student_code": "S-0048",
+   "name": "오수아",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "오보호자",
+   "parent_phone": "010-8993-1254",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b79ee306-c86b-4d8d-8caa-3d253d11a9b2",
+   "student_code": "S-0049",
+   "name": "한지호",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "한보호자",
+   "parent_phone": "010-9534-3415",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "014df492-9e2e-47fc-b3c2-409b4680c272",
+   "student_code": "S-0050",
+   "name": "이지아",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "이보호자",
+   "parent_phone": "010-5733-2478",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f176880a-9437-429e-b33c-36f60738726e",
+   "student_code": "S-0051",
+   "name": "권다은",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "권보호자",
+   "parent_phone": "010-7457-9163",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3be13521-078c-4261-9616-f9a942338b66",
+   "student_code": "S-0052",
+   "name": "한서윤",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "한보호자",
+   "parent_phone": "010-1574-9523",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0631568b-fc53-42d7-afe6-15427c29ca73",
+   "student_code": "S-0053",
+   "name": "장다은",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "장보호자",
+   "parent_phone": "010-2941-6478",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "399b149e-b1b3-4c41-9267-a05ddfa7973a",
+   "student_code": "S-0054",
+   "name": "정예린",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "정보호자",
+   "parent_phone": "010-5410-2473",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f3537687-6ddb-47ce-9ecb-93c01c9b927e",
+   "student_code": "S-0055",
+   "name": "신하은",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "신보호자",
+   "parent_phone": "010-8506-5247",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7e6989f5-b20c-4a65-90fc-1e5d39aa6ccc",
+   "student_code": "S-0056",
+   "name": "오소율",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "오보호자",
+   "parent_phone": "010-1363-2189",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "4216ba43-f7e1-473b-b231-4bdf6b41897a",
+   "student_code": "S-0057",
+   "name": "임수아",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "임보호자",
+   "parent_phone": "010-5626-0712",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8c62233b-0d82-462b-8499-aa543d9743fa",
+   "student_code": "S-0059",
+   "name": "윤지아",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "윤보호자",
+   "parent_phone": "010-7711-5700",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "50e09fa7-a0ec-44c2-ba8a-3a2088901e3a",
+   "student_code": "S-0060",
+   "name": "한건우",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "한보호자",
+   "parent_phone": "010-5455-9086",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "367f1057-a4a3-4aff-ab6a-b41755cb1bd9",
+   "student_code": "S-0058",
+   "name": "권지아",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "권보호자",
+   "parent_phone": "010-5896-2894",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:40.814Z"
+  },
+  {
+   "id": "ccea00df-7481-4fd2-ad66-cdae07e89189",
+   "student_code": "S-0061",
+   "name": "정하린",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "정보호자",
+   "parent_phone": "010-2559-9425",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2f2f6e2a-a685-44a4-a331-8ddd2fae216e",
+   "student_code": "S-0062",
+   "name": "정우진",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "정보호자",
+   "parent_phone": "010-8173-8715",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "89ca16f0-1dd0-429c-8df8-6c03ad603adf",
+   "student_code": "S-0063",
+   "name": "신하은",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "신보호자",
+   "parent_phone": "010-1621-6426",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d620f1a1-5453-47a3-9a36-1ed8a80f26af",
+   "student_code": "S-0064",
+   "name": "박서연",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "박보호자",
+   "parent_phone": "010-7031-5406",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6a75d3a9-de81-42b6-a39b-3332c36d2635",
+   "student_code": "S-0065",
+   "name": "김채원",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "김보호자",
+   "parent_phone": "010-2016-0901",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b1d69ea4-061f-4ef3-909a-5e8d398eacb2",
+   "student_code": "S-0066",
+   "name": "박채원",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "박보호자",
+   "parent_phone": "010-3749-6338",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "81a46bed-e1f5-4cdc-b78d-6094c33cbbe8",
+   "student_code": "S-0067",
+   "name": "이지유",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "이보호자",
+   "parent_phone": "010-2234-2694",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6ca9dfcf-a2f5-4f49-aeb3-672eb6bb7f75",
+   "student_code": "S-0068",
+   "name": "신도윤",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "신보호자",
+   "parent_phone": "010-4228-8198",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b2864bec-8270-4882-b7cc-1d6359a5b906",
+   "student_code": "S-0069",
+   "name": "김지호",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "김보호자",
+   "parent_phone": "010-9459-5646",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d8e7b255-68da-4063-9cf6-61ab48da1567",
+   "student_code": "S-0070",
+   "name": "강다은",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "강보호자",
+   "parent_phone": "010-8327-9542",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2fe4447d-f74a-42e1-82b5-3cb287660678",
+   "student_code": "S-0071",
+   "name": "정건우",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "정보호자",
+   "parent_phone": "010-8088-9926",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3c475318-8f7e-48db-8583-3f0b1d5c76a1",
+   "student_code": "S-0072",
+   "name": "신윤서",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "신보호자",
+   "parent_phone": "010-4125-1861",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d07d2755-3200-4688-993e-1746591cc235",
+   "student_code": "S-0073",
+   "name": "임하린",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "임보호자",
+   "parent_phone": "010-2875-3537",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ba256ea0-b0c7-4d20-9518-f904fda223a1",
+   "student_code": "S-0074",
+   "name": "서시우",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "서보호자",
+   "parent_phone": "010-3186-7094",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "570a4240-16d8-47d7-b539-154b584996ef",
+   "student_code": "S-0075",
+   "name": "권시우",
+   "school": "하늘중",
+   "grade": "중2",
+   "parent_name": "권보호자",
+   "parent_phone": "010-7228-9277",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "5078359e-0d59-4152-b846-0a57a8f44000",
+   "student_code": "S-0076",
+   "name": "오준서",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "오보호자",
+   "parent_phone": "010-8680-7632",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "c993b5a8-23cd-4beb-ab0e-d8732146e9da",
+   "student_code": "S-0077",
+   "name": "서지유",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "서보호자",
+   "parent_phone": "010-8213-6570",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7a309735-2881-460e-8b11-1bb7ed1b976f",
+   "student_code": "S-0078",
+   "name": "임소율",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "임보호자",
+   "parent_phone": "010-7223-7760",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "63004750-1083-4a3f-b67a-3522b7024056",
+   "student_code": "S-0079",
+   "name": "강채원",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "강보호자",
+   "parent_phone": "010-7393-1216",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8e0d82c4-7254-4085-8478-ac9c02fedfdb",
+   "student_code": "S-0080",
+   "name": "오지호",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "오보호자",
+   "parent_phone": "010-9356-1439",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "57c014b1-295f-48b2-aebf-c204312673d7",
+   "student_code": "S-0081",
+   "name": "이채원",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "이보호자",
+   "parent_phone": "010-3487-9471",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8b76c819-b8b1-4fe7-96cf-08c3301564a5",
+   "student_code": "S-0082",
+   "name": "조채원",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "조보호자",
+   "parent_phone": "010-3256-1324",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8712d6c5-8a76-48f3-91cd-48376836100b",
+   "student_code": "S-0083",
+   "name": "강다은",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "강보호자",
+   "parent_phone": "010-4946-9588",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "18e7b807-0b18-4909-bc75-5946612bc5cf",
+   "student_code": "S-0084",
+   "name": "오건우",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "오보호자",
+   "parent_phone": "010-2945-9298",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "4fe735e7-6ee4-4811-8024-0dcf5f5c4281",
+   "student_code": "S-0085",
+   "name": "윤수아",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "윤보호자",
+   "parent_phone": "010-9254-1921",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f3065b10-1346-4abf-9a04-e16133999066",
+   "student_code": "S-0086",
+   "name": "이윤서",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "이보호자",
+   "parent_phone": "010-5077-9728",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d4540d50-49fb-4bc4-9d70-c297f276d87c",
+   "student_code": "S-0087",
+   "name": "이서연",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "이보호자",
+   "parent_phone": "010-7756-1850",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "330bf056-6240-46b9-b251-026fcd127103",
+   "student_code": "S-0088",
+   "name": "이우진",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "이보호자",
+   "parent_phone": "010-7294-6785",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2d3d162f-d264-428f-b6f9-d85895142bc6",
+   "student_code": "S-0089",
+   "name": "박우진",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "박보호자",
+   "parent_phone": "010-5397-0484",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "793acaa2-7651-4d53-a8f4-237008799bd6",
+   "student_code": "S-0090",
+   "name": "한지아",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "한보호자",
+   "parent_phone": "010-5060-9892",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "70ade7e6-b55c-4dd2-b500-23c4c8047e43",
+   "student_code": "S-0091",
+   "name": "오하준",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "오보호자",
+   "parent_phone": "010-7122-0194",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7f2b5700-a4fe-4829-aea4-8b702b0f4c6c",
+   "student_code": "S-0092",
+   "name": "조소율",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "조보호자",
+   "parent_phone": "010-1969-9404",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6c18f75f-fc7a-4567-81bd-23964c5d54ae",
+   "student_code": "S-0093",
+   "name": "신선우",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "신보호자",
+   "parent_phone": "010-8674-2403",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "18963f21-c88d-475c-9a99-6d429b61d0a3",
+   "student_code": "S-0094",
+   "name": "김지유",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "김보호자",
+   "parent_phone": "010-3988-5730",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "970e6858-a54a-438c-ab94-bc290a51a40e",
+   "student_code": "S-0095",
+   "name": "임선우",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "임보호자",
+   "parent_phone": "010-4190-4701",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "84a20120-3a28-4370-ba4e-e05c45c353c8",
+   "student_code": "S-0096",
+   "name": "권현우",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "권보호자",
+   "parent_phone": "010-4051-5084",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "319118a7-9852-4a25-907f-f7b437468883",
+   "student_code": "S-0097",
+   "name": "최선우",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "최보호자",
+   "parent_phone": "010-1241-2692",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "16750608-3144-4cdc-9a1b-3ffad4a0b25e",
+   "student_code": "S-0098",
+   "name": "조지유",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "조보호자",
+   "parent_phone": "010-8241-2442",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "5e87ea1a-ffcc-4680-9111-f1eb5f2e3a1c",
+   "student_code": "S-0099",
+   "name": "최소율",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "최보호자",
+   "parent_phone": "010-7669-3507",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "cbe5d30d-fd2b-4d75-adf1-bb42b700f64b",
+   "student_code": "S-0100",
+   "name": "최시우",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "최보호자",
+   "parent_phone": "010-5317-6575",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "410d5841-712b-48e4-bada-6cbe38365f11",
+   "student_code": "S-0101",
+   "name": "권채원",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "권보호자",
+   "parent_phone": "010-3018-3476",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b15e3f6e-273a-4249-84ca-e50db7481c34",
+   "student_code": "S-0102",
+   "name": "김하은",
+   "school": "하늘중",
+   "grade": "중2",
+   "parent_name": "김보호자",
+   "parent_phone": "010-9530-4664",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "24c4298f-11a0-4fc5-ad57-764c5a0d202b",
+   "student_code": "S-0103",
+   "name": "조하린",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "조보호자",
+   "parent_phone": "010-6926-2769",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e5c4773c-f862-40aa-93ef-ebfd363e17bc",
+   "student_code": "S-0104",
+   "name": "오도윤",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "오보호자",
+   "parent_phone": "010-8252-0868",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0e127738-fd72-4667-8b7c-5b7cad21505d",
+   "student_code": "S-0105",
+   "name": "장소율",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "장보호자",
+   "parent_phone": "010-9458-1288",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "76c1a294-9eb7-4f05-9df5-12b0198da34c",
+   "student_code": "S-0106",
+   "name": "김하준",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "김보호자",
+   "parent_phone": "010-8787-0729",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a58a1b6b-8026-48b6-b510-b74db2f60a10",
+   "student_code": "S-0107",
+   "name": "신민준",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "신보호자",
+   "parent_phone": "010-8706-1338",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "34cd490a-c25c-4bd4-911f-bd86a5b9f9dc",
+   "student_code": "S-0108",
+   "name": "강지아",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "강보호자",
+   "parent_phone": "010-9614-1142",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8e67c365-d2f3-4442-aabd-0e8c9439aba3",
+   "student_code": "S-0109",
+   "name": "장서윤",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "장보호자",
+   "parent_phone": "010-4533-6688",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "dbdb200e-0779-466e-8e4d-4f1764de35b6",
+   "student_code": "S-0110",
+   "name": "서예준",
+   "school": "하늘중",
+   "grade": "중2",
+   "parent_name": "서보호자",
+   "parent_phone": "010-3027-5214",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "05d24963-0bb6-4f72-b6cb-28ef5d985a0b",
+   "student_code": "S-0111",
+   "name": "오민준",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "오보호자",
+   "parent_phone": "010-3534-8471",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "44b9c00d-93e7-4622-bf9b-c9a46debba81",
+   "student_code": "S-0112",
+   "name": "정지유",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "정보호자",
+   "parent_phone": "010-5905-6194",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6bd99889-5765-4b59-bc90-8b56953e0514",
+   "student_code": "S-0113",
+   "name": "이소율",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "이보호자",
+   "parent_phone": "010-6676-3936",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7c2cfaaa-f200-41cc-ada0-d322793bf43d",
+   "student_code": "S-0114",
+   "name": "신예준",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "신보호자",
+   "parent_phone": "010-5652-7773",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b595e975-a711-4e42-b08a-f50a5d697bcf",
+   "student_code": "S-0115",
+   "name": "이지유",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "이보호자",
+   "parent_phone": "010-8428-0111",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a842347b-84f1-45f3-bbac-9243f4a9a24a",
+   "student_code": "S-0117",
+   "name": "박채원",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "박보호자",
+   "parent_phone": "010-5502-2721",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2da32b4c-f12a-499f-bbe6-a91562d0a441",
+   "student_code": "S-0118",
+   "name": "정현우",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "정보호자",
+   "parent_phone": "010-7017-6791",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "63ec9c8f-0c19-4584-be7f-9dc3cd73ec64",
+   "student_code": "S-0119",
+   "name": "강채원",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "강보호자",
+   "parent_phone": "010-3392-2812",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b1b71c90-0d3a-4531-a998-b1720ce39ff8",
+   "student_code": "S-0120",
+   "name": "김채원",
+   "school": "새솔중",
+   "grade": "중3",
+   "parent_name": "김보호자",
+   "parent_phone": "010-6597-2728",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f3407396-c081-4961-a07f-9fc29f2b5535",
+   "student_code": "S-0121",
+   "name": "권선우",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "권보호자",
+   "parent_phone": "010-4241-5198",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e471318a-729f-4e61-8a98-a7b3f1912ae6",
+   "student_code": "S-0122",
+   "name": "윤주원",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "윤보호자",
+   "parent_phone": "010-2943-8752",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "afea7f5f-2fe6-4c44-9049-e50e8d4cb453",
+   "student_code": "S-0123",
+   "name": "장우진",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "장보호자",
+   "parent_phone": "010-2391-0084",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "355a1154-6a6f-4981-aad6-55a67faf2a4b",
+   "student_code": "S-0124",
+   "name": "권준서",
+   "school": "하늘중",
+   "grade": "중2",
+   "parent_name": "권보호자",
+   "parent_phone": "010-4211-9099",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f74a3fcb-6379-40a6-ac6a-d18e90f939d4",
+   "student_code": "S-0125",
+   "name": "박준서",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "박보호자",
+   "parent_phone": "010-2988-6415",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8d5879f2-0814-4230-9da6-dee00a3aa101",
+   "student_code": "S-0126",
+   "name": "오채원",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "오보호자",
+   "parent_phone": "010-6954-6685",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d0661356-2b1d-4586-a49d-1b1e0b950ebe",
+   "student_code": "S-0127",
+   "name": "최지유",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "최보호자",
+   "parent_phone": "010-9451-7278",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e7351fcc-ad01-441a-93ec-adedb4b8c54a",
+   "student_code": "S-0128",
+   "name": "신지유",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "신보호자",
+   "parent_phone": "010-7209-0299",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7c5eac1a-55c1-46c1-b148-92c3390c2be1",
+   "student_code": "S-0129",
+   "name": "이예린",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "이보호자",
+   "parent_phone": "010-7754-5214",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "57416613-5a29-4738-881b-86a70edb0534",
+   "student_code": "S-0130",
+   "name": "한하린",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "한보호자",
+   "parent_phone": "010-7445-9288",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7225aa4d-ab1c-4b69-a99a-44367cbb5161",
+   "student_code": "S-0131",
+   "name": "신주원",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "신보호자",
+   "parent_phone": "010-8370-5320",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6cfad501-ef8b-4aa7-88a3-966be16f7a8b",
+   "student_code": "S-0132",
+   "name": "한도윤",
+   "school": "한빛중",
+   "grade": "중2",
+   "parent_name": "한보호자",
+   "parent_phone": "010-3151-1632",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0ea0521a-e2b5-4e6d-b8ec-3a2ffa3f4dc3",
+   "student_code": "S-0133",
+   "name": "권다은",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "권보호자",
+   "parent_phone": "010-9031-0211",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "08a184db-727a-453f-9dfa-ab615a378ef2",
+   "student_code": "S-0134",
+   "name": "조하준",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "조보호자",
+   "parent_phone": "010-4756-2288",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "718963ed-6511-4e48-b012-b8a01ff18742",
+   "student_code": "S-0135",
+   "name": "장지유",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "장보호자",
+   "parent_phone": "010-5917-4802",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "bb5ba237-f700-4b98-91ce-c09e2235177f",
+   "student_code": "S-0136",
+   "name": "한건우",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "한보호자",
+   "parent_phone": "010-8602-7954",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "45a0da8e-c9b3-4bb2-9b46-64cc8fc69c03",
+   "student_code": "S-0137",
+   "name": "이예준",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "이보호자",
+   "parent_phone": "010-5478-1789",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6abbbef5-f6c5-46d7-af50-7582ad0372d5",
+   "student_code": "S-0138",
+   "name": "김윤서",
+   "school": "하늘중",
+   "grade": "중2",
+   "parent_name": "김보호자",
+   "parent_phone": "010-3019-1489",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a81db433-3926-441e-b744-bc29461e7f3c",
+   "student_code": "S-0139",
+   "name": "조우진",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "조보호자",
+   "parent_phone": "010-7638-7534",
+   "status": "consulting",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2518139c-7fda-450e-9eaa-2b43fc96d0eb",
+   "student_code": "S-0140",
+   "name": "서다은",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "서보호자",
+   "parent_phone": "010-3045-9752",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ea05a3fb-6185-47b1-81eb-61cc95535f98",
+   "student_code": "S-0141",
+   "name": "한도윤",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "한보호자",
+   "parent_phone": "010-2462-9228",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "5625daea-c572-44e0-be0b-a1049fea504e",
+   "student_code": "S-0142",
+   "name": "정도윤",
+   "school": "한빛중",
+   "grade": "중3",
+   "parent_name": "정보호자",
+   "parent_phone": "010-7364-7885",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "684c622f-9a2f-4f3b-9a2a-50cb4483a4b2",
+   "student_code": "S-0143",
+   "name": "조선우",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "조보호자",
+   "parent_phone": "010-6596-2280",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "47453fc3-dd67-416c-a856-8671c07b97b2",
+   "student_code": "S-0144",
+   "name": "박예린",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "박보호자",
+   "parent_phone": "010-9805-6083",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "fdad5dbb-5e11-476f-ae88-483afa78acbf",
+   "student_code": "S-0145",
+   "name": "이서윤",
+   "school": "새솔중",
+   "grade": "중2",
+   "parent_name": "이보호자",
+   "parent_phone": "010-2413-1216",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "47f9440e-63ba-45c2-9d50-0a262155ab6f",
+   "student_code": "S-0146",
+   "name": "김채원",
+   "school": "푸른중",
+   "grade": "중3",
+   "parent_name": "김보호자",
+   "parent_phone": "010-2720-4953",
+   "status": "withdrawn",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d71eef57-915e-46cc-90e6-fc1da8cdafe3",
+   "student_code": "S-0147",
+   "name": "정서연",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "정보호자",
+   "parent_phone": "010-6269-9730",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "4f87bf4b-1d14-4c49-87f8-3f0304a752cf",
+   "student_code": "S-0148",
+   "name": "윤하준",
+   "school": "하늘중",
+   "grade": "중1",
+   "parent_name": "윤보호자",
+   "parent_phone": "010-6064-9781",
+   "status": "paused",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9e76c452-6f9d-40dc-85ef-08823c015430",
+   "student_code": "S-0149",
+   "name": "박준서",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "박보호자",
+   "parent_phone": "010-3092-1173",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "cfc778d3-7e43-4605-b0ae-b9840e44bd1f",
+   "student_code": "S-0150",
+   "name": "권민준",
+   "school": "한빛중",
+   "grade": "중1",
+   "parent_name": "권보호자",
+   "parent_phone": "010-4193-1767",
+   "status": "enrolled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a3cc49b3-2ead-44f3-8b5a-2ec9e439d45b",
+   "student_code": "S-0152",
+   "name": "서서연",
+   "school": "새솔중",
+   "grade": "중1",
+   "parent_name": "서보호자",
+   "parent_phone": "010-9814-7430",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:39.057Z",
+   "updated_at": "2026-12-29T09:54:39.916Z"
+  },
+  {
+   "id": "720cb744-1bd0-449d-becf-f5605970cc63",
+   "student_code": "S-0153",
+   "name": "최서윤",
+   "school": "하늘중",
+   "grade": "중3",
+   "parent_name": "최보호자",
+   "parent_phone": "010-3602-0743",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:39.082Z",
+   "updated_at": "2026-12-29T09:54:40.378Z"
+  },
+  {
+   "id": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117",
+   "student_code": "S-0151",
+   "name": "김윤서",
+   "school": "푸른중",
+   "grade": "중1",
+   "parent_name": "김보호자",
+   "parent_phone": "010-8320-6768",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:38.968Z",
+   "updated_at": "2026-12-29T09:54:41.249Z"
+  },
+  {
+   "id": "c946b43c-57f8-4a08-b301-f1a0fd24c994",
+   "student_code": "S-0116",
+   "name": "김주원",
+   "school": "푸른중",
+   "grade": "중2",
+   "parent_name": "김보호자",
+   "parent_phone": "010-9586-6792",
+   "status": "test_scheduled",
+   "profile_id": null,
+   "memo": null,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:41.337Z"
+  }
+ ],
+ "classes": [
+  {
+   "id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "name": "중1A",
+   "level": "M1",
+   "teacher_id": "ba98c3b4-0696-4d94-9489-a8d4e39b2f8b",
+   "capacity": 30,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "name": "중1B",
+   "level": "M1",
+   "teacher_id": "de526bce-bb01-4e71-9ce5-1f9ced6ac457",
+   "capacity": 30,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "name": "중2A",
+   "level": "M2",
+   "teacher_id": "ba98c3b4-0696-4d94-9489-a8d4e39b2f8b",
+   "capacity": 30,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "name": "중2B",
+   "level": "M2",
+   "teacher_id": "b8abb70a-a638-428a-aa60-d9e623fb4cc6",
+   "capacity": 30,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "name": "중3A",
+   "level": "M3",
+   "teacher_id": "de526bce-bb01-4e71-9ce5-1f9ced6ac457",
+   "capacity": 30,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "name": "중3B",
+   "level": "M3",
+   "teacher_id": "b8abb70a-a638-428a-aa60-d9e623fb4cc6",
+   "capacity": 30,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  }
+ ],
+ "class_schedules": [
+  {
+   "id": "62299393-0229-4f2b-9e92-5a8011ea2f21",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "weekday": 1,
+   "start_time": "16:00:00",
+   "end_time": "17:30:00"
+  },
+  {
+   "id": "b9acc227-9837-4a40-bb7e-b558ca43b8bf",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "weekday": 3,
+   "start_time": "16:00:00",
+   "end_time": "17:30:00"
+  },
+  {
+   "id": "2196d89d-6cba-4676-8486-c828e17a157e",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "weekday": 5,
+   "start_time": "16:00:00",
+   "end_time": "17:30:00"
+  },
+  {
+   "id": "cd4fd21c-0ef2-4605-9ac4-e84ce38a5b1e",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "weekday": 2,
+   "start_time": "16:00:00",
+   "end_time": "17:30:00"
+  },
+  {
+   "id": "f9cf22ff-c742-4f3e-9d85-573a23ef3ee6",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "weekday": 4,
+   "start_time": "16:00:00",
+   "end_time": "17:30:00"
+  },
+  {
+   "id": "f857904b-b97c-4ccb-8a2f-1906636e7ad8",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "weekday": 1,
+   "start_time": "17:40:00",
+   "end_time": "19:10:00"
+  },
+  {
+   "id": "e979aa68-8012-4d5d-84c7-53fc6852f0c3",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "weekday": 3,
+   "start_time": "17:40:00",
+   "end_time": "19:10:00"
+  },
+  {
+   "id": "82fe1ef7-68eb-42b0-8acf-cd9d27fe4a02",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "weekday": 5,
+   "start_time": "17:40:00",
+   "end_time": "19:10:00"
+  },
+  {
+   "id": "dda69903-f2dc-46dd-9f55-cade0c093752",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "weekday": 2,
+   "start_time": "17:40:00",
+   "end_time": "19:10:00"
+  },
+  {
+   "id": "a243890a-97ea-461d-bc75-ba38cfce81bf",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "weekday": 4,
+   "start_time": "17:40:00",
+   "end_time": "19:10:00"
+  },
+  {
+   "id": "31ab53fb-315f-4e14-927f-ece8d09a54cd",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "weekday": 1,
+   "start_time": "19:20:00",
+   "end_time": "20:50:00"
+  },
+  {
+   "id": "85a2e2d4-f705-40cd-93d2-7dd0e8429e03",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "weekday": 3,
+   "start_time": "19:20:00",
+   "end_time": "20:50:00"
+  },
+  {
+   "id": "e9aa8bdc-e770-4697-b499-3c0867f72862",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "weekday": 5,
+   "start_time": "19:20:00",
+   "end_time": "20:50:00"
+  },
+  {
+   "id": "786fe80e-b63b-4218-9f82-8ca8c2491ad1",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "weekday": 2,
+   "start_time": "19:20:00",
+   "end_time": "20:50:00"
+  },
+  {
+   "id": "218b3591-5aa7-4fdb-ade6-430c63a60d71",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "weekday": 4,
+   "start_time": "19:20:00",
+   "end_time": "20:50:00"
+  }
+ ],
+ "enrollments": [
+  {
+   "id": "051c60f7-8ba4-43cc-a65d-b86e3fa0adea",
+   "student_id": "b49f1c62-e038-44c2-954a-6475a805d6d8",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-07",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0300e4e4-33a1-4db2-be1f-af76a2466bc5",
+   "student_id": "b63d147d-d5e4-44ff-8006-2e16be95a92f",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-11",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "faec2ae3-a445-4711-b62b-8d4a03f2e795",
+   "student_id": "2d46097d-f187-4f63-8bf4-980f655232e9",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-13",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "db18cc46-963e-4df9-b597-352fe93fae96",
+   "student_id": "840f404c-964d-4fa5-965e-f8a71517c2d2",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-10-04",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "64095371-6acf-4255-bb25-bb6278434d6e",
+   "student_id": "91bd7e1d-5948-4a20-9a41-2ceb402b8856",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-13",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e2a04dc6-7fb8-4378-9237-bf9ab59c434e",
+   "student_id": "969fb60d-89bf-4336-81d8-bd499ff5c3e6",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-14",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2565bc12-0f50-40f6-8691-9bf257e7b252",
+   "student_id": "2de4e564-578a-4f1a-9efe-de1cf800f584",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-01",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ffa85004-9aef-4835-9b5b-50baf7c4b7bc",
+   "student_id": "3f3c6f62-92e4-42b1-a155-cd9070e3afe2",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-10-21",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "be79258e-bb60-462a-b069-9a194dfae79d",
+   "student_id": "be976a4b-79ff-4953-b762-131a610ce10c",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-10-29",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "01b90a47-5886-4d34-9c30-7ed6fbc8d5dc",
+   "student_id": "d165567f-cecd-43ac-8a98-2a1df3233499",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-25",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "19059c9d-9a2e-4043-a739-41f9bf301219",
+   "student_id": "7854ddc6-62e7-442d-b8bc-5a82684f0457",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-10-02",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f5e78d18-61e7-4067-942c-29c756214a66",
+   "student_id": "ad0e3a76-5696-40b5-9d7f-f8050b227df1",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-03",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ef693375-1e30-4050-abe5-347261a68ff0",
+   "student_id": "ff75cbf3-db92-4c2a-8ce3-a9f97fcf3bcc",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-19",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7fbcf017-0bf7-408c-8039-dcbe978b0558",
+   "student_id": "45f957d1-b9e5-49d4-abb5-db5467181b63",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-10-16",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "755be2a6-de00-4994-9df4-84d1e4f1a8e9",
+   "student_id": "0d59a06d-13ca-41cf-99ea-a447b71cd29b",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-07",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e64f3202-0118-40dc-8896-5dcf59585d78",
+   "student_id": "478352e1-b739-49f3-ab65-fddfba76cf88",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-06",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "286a8fe9-289f-4e12-9e20-bb68c2535adf",
+   "student_id": "1ebdf78b-27bd-4c92-9781-68034de839ef",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-27",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ae0bca33-68cc-4960-b12b-2416766b9474",
+   "student_id": "235f452d-0e80-44b3-8302-1584ecd7185a",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-03",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "348be87c-b5d3-4367-886e-800d383ceead",
+   "student_id": "49a5d336-4ff7-4cfc-9082-615683278ce2",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-14",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3d05ab3f-e64e-4fe7-938e-bec1aeb5baf0",
+   "student_id": "d431016c-00b3-49df-9150-42983f7b4b4f",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-02",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "096296ad-df77-4d6f-99d9-e6428887136f",
+   "student_id": "3941a94a-d838-4391-bbe3-9f969b16f0df",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-10-14",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2c37849a-9f75-4940-8f4d-6060b63013d4",
+   "student_id": "fef8366f-7abd-45f2-af97-81fe87a359e4",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-27",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "52b6a4e1-9681-4ece-b24a-e488d6bf6098",
+   "student_id": "cb67290f-27d4-444c-b432-33b24b4c1a83",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-06",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9f77004c-3315-4750-92a6-7a1f27df5e3b",
+   "student_id": "eb71e9ca-7547-4088-901f-7d3baa388484",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-28",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0e4e7523-09be-455c-8328-1cffce709e81",
+   "student_id": "aa1cf813-2026-4ff3-b85a-9a3a1bd82c33",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-20",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "70cde786-e51d-4c10-931f-0e8600fba139",
+   "student_id": "86514f85-92b3-4e31-9921-aff821de0af7",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-10",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "01bcd4b1-5514-4641-8712-a1a89bd9faa7",
+   "student_id": "3fa8b814-ca90-4812-ae43-29ffd1903237",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-25",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6a47511f-2861-43da-b707-8e80478ed63f",
+   "student_id": "a40105a8-c897-412d-bf91-5325674bd0d8",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-19",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "07f14709-9503-4ab2-8153-14aafe7d6aa4",
+   "student_id": "1ce9163b-0b37-4d64-9d5a-8872a1851b4e",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-27",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "094b4d3f-8095-46af-8220-19f740061dc5",
+   "student_id": "54608d73-eea1-4e53-94b4-21439b6b9234",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-08",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "05183e70-3655-46c6-aa48-3611e4622a98",
+   "student_id": "b4ec5af0-5dc9-47c6-b6d8-94a0e03a9279",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-14",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a5d7a82a-6375-4be8-85a2-6900f796865f",
+   "student_id": "f2968d61-8684-4f19-a9a8-37c3f940b5b6",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-16",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9c7d79ec-2605-4d5f-8eff-c3744add63e5",
+   "student_id": "0073a4ac-8c5d-4f50-8b90-29557d134d64",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-09",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9dfff700-db29-4f9f-9c2a-44955d3bbd87",
+   "student_id": "8b7fa3a2-fa29-48e3-b76d-e84c6ab73984",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-10-15",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d17afead-74b7-44e8-9969-054e2c44b545",
+   "student_id": "8f220a3d-4454-4173-bf18-847eb90ddaa6",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-12",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7552737a-bfde-41a9-8ac4-d5c62225aeba",
+   "student_id": "430d9a97-efca-44f1-ac8f-7b98988e1deb",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-10-14",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "16483896-8079-497e-b35e-c7151ed68963",
+   "student_id": "2fcec575-9a04-4646-b390-053b6a422c7a",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-25",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d0bbf0a1-8b6a-40fe-aed6-b71a6607d9af",
+   "student_id": "37cc2bd0-4ce8-430a-b534-7d62305b5d52",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-26",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7e1392bf-f138-4fa8-8e38-8f590f67d8d7",
+   "student_id": "13548f1b-fb6c-468e-83bc-d4c8181aa373",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-16",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "78ef0d9e-f6ef-4027-b031-7f9cc404b757",
+   "student_id": "d99cffe6-4113-40c5-9008-0cd5da62f653",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-10-29",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "4bcad5f7-23a6-4449-8dcf-5a7aa8df0c08",
+   "student_id": "92aa83c6-f9a3-42cc-a904-6857baafb8f3",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-09-06",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e80f01f9-5bc4-4dea-b74b-873b0dbc1f55",
+   "student_id": "b79ee306-c86b-4d8d-8caa-3d253d11a9b2",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-03",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "22b38839-cbb6-407c-90e3-0ea4eac3cd56",
+   "student_id": "014df492-9e2e-47fc-b3c2-409b4680c272",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-29",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "19e09286-d76b-4ec4-bbe6-33d75b259495",
+   "student_id": "f176880a-9437-429e-b33c-36f60738726e",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-19",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8a41fdeb-5c8a-457a-8e0e-d7fbc9f816bd",
+   "student_id": "3be13521-078c-4261-9616-f9a942338b66",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-01",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "aa381b85-14f1-40e8-b7e3-d1d7da114822",
+   "student_id": "0631568b-fc53-42d7-afe6-15427c29ca73",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-24",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "599306f3-64c1-4132-98ee-1f6ec57dfdf2",
+   "student_id": "f3537687-6ddb-47ce-9ecb-93c01c9b927e",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-27",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ec0c52f6-5c9d-4efd-9f05-4cf67b7fe5aa",
+   "student_id": "7e6989f5-b20c-4a65-90fc-1e5d39aa6ccc",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-04",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a2f389ee-3ca1-49cc-87b4-9d470aee280f",
+   "student_id": "8c62233b-0d82-462b-8499-aa543d9743fa",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-10-08",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2004d225-6f08-43a1-9360-981130835b1b",
+   "student_id": "50e09fa7-a0ec-44c2-ba8a-3a2088901e3a",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-17",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "688bc17c-c459-4d84-8744-d5d7a52b8313",
+   "student_id": "ccea00df-7481-4fd2-ad66-cdae07e89189",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-10-10",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "4c7a24c8-a740-4158-a782-3a80fbe1e0d2",
+   "student_id": "2f2f6e2a-a685-44a4-a331-8ddd2fae216e",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-10",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2164ef30-a72a-4ddd-8383-709177c13d2b",
+   "student_id": "89ca16f0-1dd0-429c-8df8-6c03ad603adf",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-10-11",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e6835ca1-d402-40a4-b854-2e795ffa1210",
+   "student_id": "d620f1a1-5453-47a3-9a36-1ed8a80f26af",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-24",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e42eac62-82d9-480f-a546-dad27df744e2",
+   "student_id": "6a75d3a9-de81-42b6-a39b-3332c36d2635",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-11",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e6ab7cc3-10a2-4d75-b2a8-1e2eecfc0f9f",
+   "student_id": "b1d69ea4-061f-4ef3-909a-5e8d398eacb2",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-08",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0b63dde7-815c-4141-abd1-9d1675721a4c",
+   "student_id": "6ca9dfcf-a2f5-4f49-aeb3-672eb6bb7f75",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-11",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "14592a99-a0ab-4a4f-bc15-c42ababa12dc",
+   "student_id": "b2864bec-8270-4882-b7cc-1d6359a5b906",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-10-12",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "415c4455-61a2-485c-9c5e-1e697aa5c40b",
+   "student_id": "d8e7b255-68da-4063-9cf6-61ab48da1567",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-10-30",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "837af19a-f149-4ed6-af84-4623475806be",
+   "student_id": "2fe4447d-f74a-42e1-82b5-3cb287660678",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-12",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "643cb5c1-fa62-411a-b26c-b0eb8dd89173",
+   "student_id": "d07d2755-3200-4688-993e-1746591cc235",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-16",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f8726aa2-1316-4472-91aa-4082276bb2c3",
+   "student_id": "ba256ea0-b0c7-4d20-9518-f904fda223a1",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-06",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "1fadd8d5-6e26-4083-b593-a56f08b12c8b",
+   "student_id": "570a4240-16d8-47d7-b539-154b584996ef",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-30",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a60aa402-3895-4498-99ca-20e321d4849b",
+   "student_id": "5078359e-0d59-4152-b846-0a57a8f44000",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-16",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "2a88c78b-1769-40df-9007-625ae6d7b3f5",
+   "student_id": "c993b5a8-23cd-4beb-ab0e-d8732146e9da",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-25",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "091dca2b-2734-4b9b-b968-5c6c8428be1d",
+   "student_id": "63004750-1083-4a3f-b67a-3522b7024056",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-06",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "084e7455-8cde-46d6-8126-062e9585cf7c",
+   "student_id": "8e0d82c4-7254-4085-8478-ac9c02fedfdb",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-10-04",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8be53416-e391-4053-9eed-4af977867482",
+   "student_id": "8b76c819-b8b1-4fe7-96cf-08c3301564a5",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-15",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "44cb595e-0265-4ee0-bcb0-a8024067d60a",
+   "student_id": "8712d6c5-8a76-48f3-91cd-48376836100b",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-09-11",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "52b3640d-ab05-4d9c-81c3-e3bd97d0c2bb",
+   "student_id": "18e7b807-0b18-4909-bc75-5946612bc5cf",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-15",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7dee2906-3c12-45b4-a68c-2ce1396a27bd",
+   "student_id": "4fe735e7-6ee4-4811-8024-0dcf5f5c4281",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-29",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "19b67f7d-7599-4bb8-9a3d-4eb957c55833",
+   "student_id": "f3065b10-1346-4abf-9a04-e16133999066",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-02",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7dfb480e-3836-4d7e-bb7d-0c1f54072141",
+   "student_id": "d4540d50-49fb-4bc4-9d70-c297f276d87c",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-15",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "be2a8dbf-2d97-42e5-abad-7e69399e4c71",
+   "student_id": "330bf056-6240-46b9-b251-026fcd127103",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-02",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "5a5cc026-a2c3-4e55-9f9e-49a555e3fdf7",
+   "student_id": "2d3d162f-d264-428f-b6f9-d85895142bc6",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-27",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d2c10e3c-183e-460f-aab0-d620d7502e47",
+   "student_id": "793acaa2-7651-4d53-a8f4-237008799bd6",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-09-17",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "84fc4500-eaa1-488e-bdd3-ed05e22a26f0",
+   "student_id": "70ade7e6-b55c-4dd2-b500-23c4c8047e43",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-07",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "16621ee1-5580-4d06-9268-5e09d28f5c05",
+   "student_id": "7f2b5700-a4fe-4829-aea4-8b702b0f4c6c",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-10-08",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7d1b69ab-01c5-4f4d-8998-7c6b377dc0b0",
+   "student_id": "6c18f75f-fc7a-4567-81bd-23964c5d54ae",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-04",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "88dce33c-91d2-49b3-97ab-a28573a3d852",
+   "student_id": "18963f21-c88d-475c-9a99-6d429b61d0a3",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-10-21",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f6f8a8da-f87e-4686-8988-0540277d844b",
+   "student_id": "970e6858-a54a-438c-ab94-bc290a51a40e",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-28",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0c559f68-e210-47b1-a571-1588e079ad70",
+   "student_id": "84a20120-3a28-4370-ba4e-e05c45c353c8",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-18",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "6fe561be-d5bf-4053-9c3e-5b2d9df118f9",
+   "student_id": "16750608-3144-4cdc-9a1b-3ffad4a0b25e",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-05",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "bd7902d4-9d62-438a-a79e-01a4d8f66da0",
+   "student_id": "5e87ea1a-ffcc-4680-9111-f1eb5f2e3a1c",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-10-04",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ea89f13b-9036-4324-bcbc-7b6aacac42f6",
+   "student_id": "cbe5d30d-fd2b-4d75-adf1-bb42b700f64b",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-29",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "4fdcbfa8-2e99-4693-a066-dc5cf1ba4527",
+   "student_id": "410d5841-712b-48e4-bada-6cbe38365f11",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-10",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "764c3b8d-0f9c-4211-8b2d-ac87da8700d6",
+   "student_id": "b15e3f6e-273a-4249-84ca-e50db7481c34",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-09-03",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "99308b04-09e5-437e-a10a-5da789ae65bb",
+   "student_id": "24c4298f-11a0-4fc5-ad57-764c5a0d202b",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-12",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "f3424664-e2a4-426d-8dc3-4f2c0d94819a",
+   "student_id": "76c1a294-9eb7-4f05-9df5-12b0198da34c",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-23",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9338923a-7245-448d-b2df-2046d3181e26",
+   "student_id": "a58a1b6b-8026-48b6-b510-b74db2f60a10",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-20",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "5c6a1865-ac57-404a-9c99-b308db8d63d5",
+   "student_id": "34cd490a-c25c-4bd4-911f-bd86a5b9f9dc",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-19",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "94ebed23-14e0-417d-9ad6-e1a44a951c20",
+   "student_id": "dbdb200e-0779-466e-8e4d-4f1764de35b6",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-26",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "289d54ce-37ce-40f9-8f11-5aed498d3dea",
+   "student_id": "05d24963-0bb6-4f72-b6cb-28ef5d985a0b",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-18",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "dcd3d1cd-fb7a-4efd-8fc6-cbb1234b5cdd",
+   "student_id": "44b9c00d-93e7-4622-bf9b-c9a46debba81",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-25",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "afdd6d15-650c-4ded-b2c1-66236ff61d59",
+   "student_id": "6bd99889-5765-4b59-bc90-8b56953e0514",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-17",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0208f458-62b0-4fed-b73b-d74518450421",
+   "student_id": "7c2cfaaa-f200-41cc-ada0-d322793bf43d",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-11",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8cc82378-d158-4236-9cb7-bf0ba693f154",
+   "student_id": "b595e975-a711-4e42-b08a-f50a5d697bcf",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-02",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "937650fb-d007-4f2c-be3f-c9d676d9b494",
+   "student_id": "a842347b-84f1-45f3-bbac-9243f4a9a24a",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-10-20",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a1bf743d-62bf-49f2-a863-fb7f060d81b0",
+   "student_id": "2da32b4c-f12a-499f-bbe6-a91562d0a441",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-10-09",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "c690ac27-65b5-4d52-b00f-c76b84cb196e",
+   "student_id": "63ec9c8f-0c19-4584-be7f-9dc3cd73ec64",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-10-22",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "fd2e75f8-000a-4aa5-91e9-4bbf94be2eec",
+   "student_id": "f3407396-c081-4961-a07f-9fc29f2b5535",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-08",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9e32c9a9-9f28-4f26-a066-e48f68fef526",
+   "student_id": "355a1154-6a6f-4981-aad6-55a67faf2a4b",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-09-23",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "52687b0d-51cf-4ed6-aed8-eda28adf448e",
+   "student_id": "8d5879f2-0814-4230-9da6-dee00a3aa101",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-09-28",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d954339d-ac19-42c3-adbf-741caed6362b",
+   "student_id": "d0661356-2b1d-4586-a49d-1b1e0b950ebe",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-10-15",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "1a04cb93-88df-495b-b1eb-9c43845d7924",
+   "student_id": "e7351fcc-ad01-441a-93ec-adedb4b8c54a",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-06",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "dcebbb77-92b6-4635-a392-23e21bb07e7c",
+   "student_id": "7c5eac1a-55c1-46c1-b148-92c3390c2be1",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-26",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e3e93a5d-bf43-4a85-8926-ebba066fdf81",
+   "student_id": "57416613-5a29-4738-881b-86a70edb0534",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-05",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3d1222d0-9167-4d96-8828-fca08fe775ea",
+   "student_id": "6cfad501-ef8b-4aa7-88a3-966be16f7a8b",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-03",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8dd0d423-eca5-46bc-bd63-67f7812f06b6",
+   "student_id": "0ea0521a-e2b5-4e6d-b8ec-3a2ffa3f4dc3",
+   "class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "start_date": "2026-09-18",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "409120dc-0c05-47f3-af97-b27c4cf7930d",
+   "student_id": "718963ed-6511-4e48-b012-b8a01ff18742",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-29",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a036d7f4-f51d-4cb6-ba87-c39b7b6a75b3",
+   "student_id": "6abbbef5-f6c5-46d7-af50-7582ad0372d5",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-05",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3a25e9d8-341c-49db-8966-d272d2c12407",
+   "student_id": "2518139c-7fda-450e-9eaa-2b43fc96d0eb",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-05",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "7b7382a9-47a9-41e0-847b-9e6cdf9f222b",
+   "student_id": "ea05a3fb-6185-47b1-81eb-61cc95535f98",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-20",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "23582396-66cb-470a-9ca6-67a039671d34",
+   "student_id": "5625daea-c572-44e0-be0b-a1049fea504e",
+   "class_id": "0598ccc4-57d0-4146-b11e-a2057ad345ea",
+   "start_date": "2026-09-28",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "44bc2e82-c211-4bfe-ac18-6eae910e4fde",
+   "student_id": "684c622f-9a2f-4f3b-9a2a-50cb4483a4b2",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-10-17",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3b887cf2-df90-485d-917b-e0acf55b3f38",
+   "student_id": "fdad5dbb-5e11-476f-ae88-483afa78acbf",
+   "class_id": "2cf6125e-afaf-40e8-8454-eb50ccca70b9",
+   "start_date": "2026-10-06",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "da071b68-d189-47db-ac9d-c2283f82be35",
+   "student_id": "d71eef57-915e-46cc-90e6-fc1da8cdafe3",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-10-30",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8b3c3ea6-e367-4ac5-b303-e5d6ea7ba964",
+   "student_id": "4f87bf4b-1d14-4c49-87f8-3f0304a752cf",
+   "class_id": "0056182e-cd73-4c13-b913-205e534e7910",
+   "start_date": "2026-09-10",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "28f1abd1-53c6-4150-93da-bbc8506dd93c",
+   "student_id": "9e76c452-6f9d-40dc-85ef-08823c015430",
+   "class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "start_date": "2026-10-17",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0161b119-171f-4ed3-8dbb-d42b3fe7e6c8",
+   "student_id": "cfc778d3-7e43-4605-b0ae-b9840e44bd1f",
+   "class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "start_date": "2026-09-28",
+   "end_date": null,
+   "created_by": null,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  }
+ ],
+ "inquiries": [
+  {
+   "id": "7f3cb0ca-0bb4-48cb-9b86-e551c2afd0fb",
+   "type": "consult",
+   "status": "canceled",
+   "applicant_name": "한보호자",
+   "applicant_phone": "010-9461-9886",
+   "student_name": "한선우",
+   "school": "하늘중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-30",
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-31",
+     "time": "16:00"
+    }
+   ],
+   "message": "중2 문법이 약해서 상담 받고 싶어요.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-27T19:24:35.326Z",
+   "updated_at": "2026-12-27T19:24:35.326Z"
+  },
+  {
+   "id": "7dff123c-8d3c-472c-a0c4-be114190d943",
+   "type": "consult",
+   "status": "scheduled",
+   "applicant_name": "임보호자",
+   "applicant_phone": "010-9362-2194",
+   "student_name": "임서연",
+   "school": "하늘중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-19",
+     "time": "17:00"
+    }
+   ],
+   "message": "주말 상담 가능한지 궁금합니다.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-16T21:16:35.326Z",
+   "updated_at": "2026-12-16T21:16:35.326Z"
+  },
+  {
+   "id": "2c439350-c534-4edb-9c8e-f1e2ff7bfece",
+   "type": "level_test",
+   "status": "canceled",
+   "applicant_name": "오보호자",
+   "applicant_phone": "010-8111-6732",
+   "student_name": "오예린",
+   "school": "푸른중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-19",
+     "time": "15:30"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:00"
+    }
+   ],
+   "message": "중2 문법이 약해서 상담 받고 싶어요.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-17T06:36:35.326Z",
+   "updated_at": "2026-12-17T06:36:35.326Z"
+  },
+  {
+   "id": "974c3ea0-2744-4c98-b7c3-c26916cc4b2a",
+   "type": "consult",
+   "status": "contacted",
+   "applicant_name": "조보호자",
+   "applicant_phone": "010-9796-4245",
+   "student_name": "조윤서",
+   "school": "새솔중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-29",
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-30",
+     "time": "16:00"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-27T07:39:35.326Z",
+   "updated_at": "2026-12-27T07:39:35.326Z"
+  },
+  {
+   "id": "f1d8e851-e15c-4904-94dd-44b0ba561866",
+   "type": "consult",
+   "status": "received",
+   "applicant_name": "장보호자",
+   "applicant_phone": "010-7335-8693",
+   "student_name": "장예린",
+   "school": "새솔중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-24",
+     "time": "14:00"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "16:00"
+    }
+   ],
+   "message": "레벨테스트 후 반 배정 가능할까요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-22T01:58:35.326Z",
+   "updated_at": "2026-12-22T01:58:35.326Z"
+  },
+  {
+   "id": "5f7595b2-e317-4ee7-890b-cd440226b19b",
+   "type": "level_test",
+   "status": "scheduled",
+   "applicant_name": "정보호자",
+   "applicant_phone": "010-2736-8921",
+   "student_name": "정예린",
+   "school": "새솔중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-22",
+     "time": "15:30"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "15:30"
+    }
+   ],
+   "message": "레벨테스트 후 반 배정 가능할까요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-20T13:46:35.326Z",
+   "updated_at": "2026-12-20T13:46:35.326Z"
+  },
+  {
+   "id": "77e2ace0-9f56-4eff-9b61-7ff655a72ecd",
+   "type": "level_test",
+   "status": "completed",
+   "applicant_name": "이보호자",
+   "applicant_phone": "010-1169-7601",
+   "student_name": "이건우",
+   "school": "하늘중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-24",
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "19:00"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-22T03:27:35.326Z",
+   "updated_at": "2026-12-22T03:27:35.326Z"
+  },
+  {
+   "id": "a308012f-12a0-42b1-a6d5-27da1a648feb",
+   "type": "level_test",
+   "status": "contacted",
+   "applicant_name": "윤보호자",
+   "applicant_phone": "010-9594-7618",
+   "student_name": "윤채원",
+   "school": "푸른중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-19",
+     "time": "15:30"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "18:30"
+    }
+   ],
+   "message": "형제가 같이 다닐 수 있나요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-16T21:02:35.326Z",
+   "updated_at": "2026-12-16T21:02:35.326Z"
+  },
+  {
+   "id": "51377795-365c-4430-93e3-8a65aceab863",
+   "type": "consult",
+   "status": "received",
+   "applicant_name": "한보호자",
+   "applicant_phone": "010-4849-0018",
+   "student_name": "한도윤",
+   "school": "새솔중",
+   "grade": "중3",
+   "preferred_slots": [
+    {
+     "date": "2026-12-21",
+     "time": "17:00"
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30"
+    }
+   ],
+   "message": "레벨테스트 후 반 배정 가능할까요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-18T16:01:35.326Z",
+   "updated_at": "2026-12-18T16:01:35.326Z"
+  },
+  {
+   "id": "fec8c582-7188-4014-8c74-5dc8179c5cc0",
+   "type": "consult",
+   "status": "canceled",
+   "applicant_name": "한보호자",
+   "applicant_phone": "010-1441-4303",
+   "student_name": "한시우",
+   "school": "푸른중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-22",
+     "time": "16:00"
+    }
+   ],
+   "message": "중2 문법이 약해서 상담 받고 싶어요.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-20T10:29:35.326Z",
+   "updated_at": "2026-12-20T10:29:35.326Z"
+  },
+  {
+   "id": "c1ff1f79-8cfb-4628-a3cb-b6787b556e84",
+   "type": "level_test",
+   "status": "scheduled",
+   "applicant_name": "정보호자",
+   "applicant_phone": "010-7545-0243",
+   "student_name": "정시우",
+   "school": "하늘중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-24",
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "19:00"
+    }
+   ],
+   "message": "중2 문법이 약해서 상담 받고 싶어요.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-22T13:39:35.326Z",
+   "updated_at": "2026-12-22T13:39:35.326Z"
+  },
+  {
+   "id": "cfe4cfbe-8820-43d4-ae62-6d7b6da9189c",
+   "type": "level_test",
+   "status": "received",
+   "applicant_name": "조보호자",
+   "applicant_phone": "010-3399-9305",
+   "student_name": "조하은",
+   "school": "하늘중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-26",
+     "time": "18:30"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "16:00"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-23T15:04:35.326Z",
+   "updated_at": "2026-12-23T15:04:35.326Z"
+  },
+  {
+   "id": "87d454ae-ea1f-4db5-988a-13a41ba6f056",
+   "type": "level_test",
+   "status": "completed",
+   "applicant_name": "김보호자",
+   "applicant_phone": "010-4228-5958",
+   "student_name": "김우진",
+   "school": "푸른중",
+   "grade": "중3",
+   "preferred_slots": [
+    {
+     "date": "2026-12-28",
+     "time": "18:30"
+    }
+   ],
+   "message": "형제가 같이 다닐 수 있나요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-26T13:36:35.326Z",
+   "updated_at": "2026-12-26T13:36:35.326Z"
+  },
+  {
+   "id": "1c11cf2f-c6d6-4b83-8c73-3929a9b67c00",
+   "type": "consult",
+   "status": "completed",
+   "applicant_name": "강보호자",
+   "applicant_phone": "010-1630-3091",
+   "student_name": "강하은",
+   "school": "한빛중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-24",
+     "time": "17:00"
+    }
+   ],
+   "message": "주말 상담 가능한지 궁금합니다.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-21T22:19:35.326Z",
+   "updated_at": "2026-12-21T22:19:35.326Z"
+  },
+  {
+   "id": "7a6919b3-4628-4025-9e62-4ef78130a5cf",
+   "type": "consult",
+   "status": "received",
+   "applicant_name": "윤보호자",
+   "applicant_phone": "010-1358-2813",
+   "student_name": "윤준서",
+   "school": "하늘중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-27",
+     "time": "19:00"
+    }
+   ],
+   "message": "주말 상담 가능한지 궁금합니다.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-25T08:04:35.326Z",
+   "updated_at": "2026-12-25T08:04:35.326Z"
+  },
+  {
+   "id": "439fd5a0-d8e8-4ca5-a8d3-17ee0cbebf12",
+   "type": "level_test",
+   "status": "received",
+   "applicant_name": "장보호자",
+   "applicant_phone": "010-6742-8233",
+   "student_name": "장시우",
+   "school": "한빛중",
+   "grade": "중3",
+   "preferred_slots": [
+    {
+     "date": "2026-12-23",
+     "time": "15:30"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-21T01:53:35.326Z",
+   "updated_at": "2026-12-21T01:53:35.326Z"
+  },
+  {
+   "id": "66531745-2133-4e47-b9c4-2d5ca3f5547d",
+   "type": "level_test",
+   "status": "received",
+   "applicant_name": "최보호자",
+   "applicant_phone": "010-9479-7272",
+   "student_name": "최선우",
+   "school": "푸른중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-21",
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-22",
+     "time": "15:30"
+    }
+   ],
+   "message": "형제가 같이 다닐 수 있나요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-19T11:49:35.326Z",
+   "updated_at": "2026-12-19T11:49:35.326Z"
+  },
+  {
+   "id": "6e2d7e02-b147-4d2d-8b13-5392fe9451b6",
+   "type": "level_test",
+   "status": "completed",
+   "applicant_name": "이보호자",
+   "applicant_phone": "010-4104-4950",
+   "student_name": "이주원",
+   "school": "푸른중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-20",
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-21",
+     "time": "19:00"
+    }
+   ],
+   "message": "주말 상담 가능한지 궁금합니다.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-18T03:00:35.326Z",
+   "updated_at": "2026-12-18T03:00:35.326Z"
+  },
+  {
+   "id": "e0d93c52-27e9-46b1-89d0-1dafa6b546f7",
+   "type": "consult",
+   "status": "contacted",
+   "applicant_name": "이보호자",
+   "applicant_phone": "010-3308-9430",
+   "student_name": "이윤서",
+   "school": "한빛중",
+   "grade": "중3",
+   "preferred_slots": [
+    {
+     "date": "2026-12-21",
+     "time": "16:00"
+    }
+   ],
+   "message": "주말 상담 가능한지 궁금합니다.",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-19T06:42:35.326Z",
+   "updated_at": "2026-12-19T06:42:35.326Z"
+  },
+  {
+   "id": "d238bcbe-9551-4a0a-bf3b-56e94fb84efa",
+   "type": "level_test",
+   "status": "received",
+   "applicant_name": "오보호자",
+   "applicant_phone": "010-8863-5599",
+   "student_name": "오우진",
+   "school": "한빛중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-27",
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-28",
+     "time": "19:00"
+    }
+   ],
+   "message": "형제가 같이 다닐 수 있나요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-25T02:23:35.326Z",
+   "updated_at": "2026-12-25T02:23:35.326Z"
+  },
+  {
+   "id": "737139fd-37cb-425d-8021-b1e730036224",
+   "type": "level_test",
+   "status": "received",
+   "applicant_name": "강보호자",
+   "applicant_phone": "010-7000-5181",
+   "student_name": "강민준",
+   "school": "푸른중",
+   "grade": "중3",
+   "preferred_slots": [
+    {
+     "date": "2026-12-22",
+     "time": "18:30"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "16:00"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-20T06:37:35.326Z",
+   "updated_at": "2026-12-20T06:37:35.326Z"
+  },
+  {
+   "id": "11b8127b-9f31-48b8-a225-bda2d3182cf2",
+   "type": "consult",
+   "status": "contacted",
+   "applicant_name": "신보호자",
+   "applicant_phone": "010-1638-7879",
+   "student_name": "신서윤",
+   "school": "한빛중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-19",
+     "time": "18:30"
+    }
+   ],
+   "message": "레벨테스트 후 반 배정 가능할까요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-17T14:21:35.326Z",
+   "updated_at": "2026-12-17T14:21:35.326Z"
+  },
+  {
+   "id": "41c8537f-bdc9-4262-870c-51d8160974f5",
+   "type": "consult",
+   "status": "contacted",
+   "applicant_name": "최보호자",
+   "applicant_phone": "010-4677-7219",
+   "student_name": "최지아",
+   "school": "한빛중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-23",
+     "time": "16:00"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-20T18:29:35.326Z",
+   "updated_at": "2026-12-20T18:29:35.326Z"
+  },
+  {
+   "id": "f877621c-2a45-4a0a-a08f-97e08813f152",
+   "type": "level_test",
+   "status": "scheduled",
+   "applicant_name": "조보호자",
+   "applicant_phone": "010-5809-4098",
+   "student_name": "조하준",
+   "school": "하늘중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-29",
+     "time": "14:00"
+    },
+    {
+     "date": "2026-12-30",
+     "time": "19:00"
+    }
+   ],
+   "message": "레벨테스트 후 반 배정 가능할까요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-26T21:47:35.326Z",
+   "updated_at": "2026-12-26T21:47:35.326Z"
+  },
+  {
+   "id": "b4e3da02-7c35-4b59-9d1a-fed1fcc2e696",
+   "type": "level_test",
+   "status": "received",
+   "applicant_name": "한보호자",
+   "applicant_phone": "010-5567-2702",
+   "student_name": "한지아",
+   "school": "하늘중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-20",
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-21",
+     "time": "19:00"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-17T23:54:35.326Z",
+   "updated_at": "2026-12-17T23:54:35.326Z"
+  },
+  {
+   "id": "ba695b67-2ca2-4df0-a7b4-513fd283713d",
+   "type": "level_test",
+   "status": "received",
+   "applicant_name": "김보호자",
+   "applicant_phone": "010-8320-6768",
+   "student_name": "김윤서",
+   "school": "푸른중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-30",
+     "time": "19:00"
+    }
+   ],
+   "message": "레벨테스트 후 반 배정 가능할까요?",
+   "privacy_agreed": true,
+   "student_id": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117",
+   "assigned_to": null,
+   "created_at": "2026-12-28T06:42:35.326Z",
+   "updated_at": "2026-12-29T09:54:38.975Z"
+  },
+  {
+   "id": "0b1a6233-4fb9-41e3-a7de-3d79dbcc3df4",
+   "type": "level_test",
+   "status": "received",
+   "applicant_name": "서보호자",
+   "applicant_phone": "010-9814-7430",
+   "student_name": "서서연",
+   "school": "새솔중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-30",
+     "time": "14:00"
+    },
+    {
+     "date": "2026-12-31",
+     "time": "19:00"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": "a3cc49b3-2ead-44f3-8b5a-2ec9e439d45b",
+   "assigned_to": null,
+   "created_at": "2026-12-28T00:05:35.326Z",
+   "updated_at": "2026-12-29T09:54:39.060Z"
+  },
+  {
+   "id": "d6b1a253-f502-4d9c-be84-67037d200a11",
+   "type": "level_test",
+   "status": "contacted",
+   "applicant_name": "최보호자",
+   "applicant_phone": "010-3602-0743",
+   "student_name": "최서윤",
+   "school": "하늘중",
+   "grade": "중3",
+   "preferred_slots": [
+    {
+     "date": "2026-12-29",
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-30",
+     "time": "15:30"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": "720cb744-1bd0-449d-becf-f5605970cc63",
+   "assigned_to": null,
+   "created_at": "2026-12-27T08:21:35.326Z",
+   "updated_at": "2026-12-29T09:54:39.084Z"
+  },
+  {
+   "id": "a94d2c21-5964-4970-8f1e-a8b425f19db4",
+   "type": "consult",
+   "status": "scheduled",
+   "applicant_name": "조보호자",
+   "applicant_phone": "010-3738-1150",
+   "student_name": "조수아",
+   "school": "하늘중",
+   "grade": "중1",
+   "preferred_slots": [
+    {
+     "date": "2026-12-31",
+     "time": "19:00"
+    }
+   ],
+   "message": null,
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-29T04:36:35.326Z",
+   "updated_at": "2026-12-29T09:54:41.655Z"
+  },
+  {
+   "id": "a796f818-b0c3-4c95-80e0-3952f6861131",
+   "type": "consult",
+   "status": "scheduled",
+   "applicant_name": "신보호자",
+   "applicant_phone": "010-7003-7474",
+   "student_name": "신하은",
+   "school": "하늘중",
+   "grade": "중2",
+   "preferred_slots": [
+    {
+     "date": "2026-12-31",
+     "time": "16:00"
+    }
+   ],
+   "message": "레벨테스트 후 반 배정 가능할까요?",
+   "privacy_agreed": true,
+   "student_id": null,
+   "assigned_to": null,
+   "created_at": "2026-12-28T18:42:35.326Z",
+   "updated_at": "2026-12-29T09:54:41.700Z"
+  }
+ ],
+ "consult_notes": [
+  {
+   "id": "7dc159dd-1274-4562-9d67-b6c51135d91f",
+   "inquiry_id": "7f3cb0ca-0bb4-48cb-9b86-e551c2afd0fb",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-27T22:24:35.326Z"
+  },
+  {
+   "id": "7d48aab7-34a7-42f9-ae09-da903c67be49",
+   "inquiry_id": "7dff123c-8d3c-472c-a0c4-be114190d943",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-17T00:16:35.326Z"
+  },
+  {
+   "id": "dd4e2fdc-f29a-47a6-ba0e-9c12c05ca769",
+   "inquiry_id": "a94d2c21-5964-4970-8f1e-a8b425f19db4",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-29T07:36:35.326Z"
+  },
+  {
+   "id": "184094ac-0d32-4779-976b-4090a4359e97",
+   "inquiry_id": "2c439350-c534-4edb-9c8e-f1e2ff7bfece",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-17T09:36:35.326Z"
+  },
+  {
+   "id": "91c24b53-d42d-4fa2-8aee-06174e2a6387",
+   "inquiry_id": "974c3ea0-2744-4c98-b7c3-c26916cc4b2a",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-27T10:39:35.326Z"
+  },
+  {
+   "id": "c1a784c5-23ec-4a78-b088-86929f5ad219",
+   "inquiry_id": "5f7595b2-e317-4ee7-890b-cd440226b19b",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-20T16:46:35.326Z"
+  },
+  {
+   "id": "5705a145-e7cf-42ff-9b99-948b772ac8ae",
+   "inquiry_id": "77e2ace0-9f56-4eff-9b61-7ff655a72ecd",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-22T06:27:35.326Z"
+  },
+  {
+   "id": "6a42324a-7d28-4140-812f-3d8a4f1d8c94",
+   "inquiry_id": "a308012f-12a0-42b1-a6d5-27da1a648feb",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-17T00:02:35.326Z"
+  },
+  {
+   "id": "0552b1d3-646f-4028-8351-f97be646c5b8",
+   "inquiry_id": "fec8c582-7188-4014-8c74-5dc8179c5cc0",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-20T13:29:35.326Z"
+  },
+  {
+   "id": "dca2a791-cb96-4ee3-89c1-24c811dfcd03",
+   "inquiry_id": "c1ff1f79-8cfb-4628-a3cb-b6787b556e84",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-22T16:39:35.326Z"
+  },
+  {
+   "id": "c85ab775-193f-4bc1-acba-45c9e4afeaae",
+   "inquiry_id": "87d454ae-ea1f-4db5-988a-13a41ba6f056",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-26T16:36:35.326Z"
+  },
+  {
+   "id": "9d817117-08b9-48ce-bb3e-915125c34e29",
+   "inquiry_id": "1c11cf2f-c6d6-4b83-8c73-3929a9b67c00",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-22T01:19:35.326Z"
+  },
+  {
+   "id": "2770f594-bf2f-4191-9c2a-e600cceb861b",
+   "inquiry_id": "6e2d7e02-b147-4d2d-8b13-5392fe9451b6",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-18T06:00:35.326Z"
+  },
+  {
+   "id": "1bd8ce02-fdc9-42a9-b4d2-0e5d0ee8af5a",
+   "inquiry_id": "e0d93c52-27e9-46b1-89d0-1dafa6b546f7",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-19T09:42:35.326Z"
+  },
+  {
+   "id": "014da6d7-e51e-40c3-b142-ee1744eaabe1",
+   "inquiry_id": "11b8127b-9f31-48b8-a225-bda2d3182cf2",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-17T17:21:35.326Z"
+  },
+  {
+   "id": "877ade37-a8cc-497e-8f08-14c9f8ad92ed",
+   "inquiry_id": "41c8537f-bdc9-4262-870c-51d8160974f5",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-20T21:29:35.326Z"
+  },
+  {
+   "id": "28342091-537e-4b90-abbd-d0a4ad74ce64",
+   "inquiry_id": "f877621c-2a45-4a0a-a08f-97e08813f152",
+   "student_id": null,
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-27T00:47:35.326Z"
+  },
+  {
+   "id": "ac7dcfc3-58ec-4c62-90c3-62e1da031ab4",
+   "inquiry_id": "d6b1a253-f502-4d9c-be84-67037d200a11",
+   "student_id": "720cb744-1bd0-449d-becf-f5605970cc63",
+   "author_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "content": "학부모 통화. 희망 일정 확인함.",
+   "created_at": "2026-12-27T11:21:35.326Z"
+  }
+ ],
+ "consult_appointments": [
+  {
+   "id": "b9fe4f71-0984-471d-a3d7-847ab62f58a1",
+   "kind": "consult",
+   "inquiry_id": "7dff123c-8d3c-472c-a0c4-be114190d943",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "임서연 상담",
+   "starts_at": "2026-12-19T08:00:00.000Z",
+   "ends_at": "2026-12-19T08:30:00.000Z",
+   "status": "scheduled",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "dc112a35-905a-496a-945b-52792083fbfd",
+   "kind": "level_test",
+   "inquiry_id": "6e2d7e02-b147-4d2d-8b13-5392fe9451b6",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "이주원 레벨테스트",
+   "starts_at": "2026-12-20T10:00:00.000Z",
+   "ends_at": "2026-12-20T11:00:00.000Z",
+   "status": "done",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "b3598eb3-9eb0-4b08-b9eb-642f256ef20d",
+   "kind": "level_test",
+   "inquiry_id": "5f7595b2-e317-4ee7-890b-cd440226b19b",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "정예린 레벨테스트",
+   "starts_at": "2026-12-22T06:30:00.000Z",
+   "ends_at": "2026-12-22T07:30:00.000Z",
+   "status": "scheduled",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e1e8b8a5-2ade-4cee-b18e-57d96bbd42b6",
+   "kind": "consult",
+   "inquiry_id": "1c11cf2f-c6d6-4b83-8c73-3929a9b67c00",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "강하은 상담",
+   "starts_at": "2026-12-24T08:00:00.000Z",
+   "ends_at": "2026-12-24T08:30:00.000Z",
+   "status": "done",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "c6cd9943-2ebb-4542-bedc-1d8cc0eef03a",
+   "kind": "level_test",
+   "inquiry_id": "77e2ace0-9f56-4eff-9b61-7ff655a72ecd",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "이건우 레벨테스트",
+   "starts_at": "2026-12-24T07:00:00.000Z",
+   "ends_at": "2026-12-24T08:00:00.000Z",
+   "status": "done",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3563d98e-b5b5-4009-8d66-26ae3366e879",
+   "kind": "level_test",
+   "inquiry_id": "c1ff1f79-8cfb-4628-a3cb-b6787b556e84",
+   "student_id": null,
+   "counselor_id": "da62db26-1788-4961-b850-49441c4c6874",
+   "title": "정시우 레벨테스트",
+   "starts_at": "2026-12-24T07:00:00.000Z",
+   "ends_at": "2026-12-24T08:00:00.000Z",
+   "status": "scheduled",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e64990fb-5c88-4900-8c87-ca32cec9edf3",
+   "kind": "level_test",
+   "inquiry_id": "87d454ae-ea1f-4db5-988a-13a41ba6f056",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "김우진 레벨테스트",
+   "starts_at": "2026-12-28T09:30:00.000Z",
+   "ends_at": "2026-12-28T10:30:00.000Z",
+   "status": "done",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "64c53b78-8290-450a-987f-5cf4256c5e35",
+   "kind": "level_test",
+   "inquiry_id": "f877621c-2a45-4a0a-a08f-97e08813f152",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "조하준 레벨테스트",
+   "starts_at": "2026-12-29T05:00:00.000Z",
+   "ends_at": "2026-12-29T06:00:00.000Z",
+   "status": "scheduled",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "89e0e748-93df-4a6d-8916-f0263fb23708",
+   "kind": "consult",
+   "inquiry_id": null,
+   "student_id": "b49f1c62-e038-44c2-954a-6475a805d6d8",
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "박학생 학부모 상담",
+   "starts_at": "2026-12-28T04:00:00.000Z",
+   "ends_at": "2026-12-28T04:30:00.000Z",
+   "status": "scheduled",
+   "memo": "중간 학습 점검",
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "79a1ef05-3430-49ac-93a6-b0756b7af390",
+   "kind": "consult",
+   "inquiry_id": null,
+   "student_id": "b63d147d-d5e4-44ff-8006-2e16be95a92f",
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "박하준 학부모 상담",
+   "starts_at": "2026-12-30T05:30:00.000Z",
+   "ends_at": "2026-12-30T06:00:00.000Z",
+   "status": "scheduled",
+   "memo": "중간 학습 점검",
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "1dbdecd8-3668-4d0d-bc73-ee52ca2c444c",
+   "kind": "consult",
+   "inquiry_id": null,
+   "student_id": "2d46097d-f187-4f63-8bf4-980f655232e9",
+   "counselor_id": "da62db26-1788-4961-b850-49441c4c6874",
+   "title": "한우진 학부모 상담",
+   "starts_at": "2027-01-01T06:00:00.000Z",
+   "ends_at": "2027-01-01T06:30:00.000Z",
+   "status": "scheduled",
+   "memo": "중간 학습 점검",
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ec5abfeb-eb8f-4b18-a574-ce5be6ae9651",
+   "kind": "consult",
+   "inquiry_id": null,
+   "student_id": "840f404c-964d-4fa5-965e-f8a71517c2d2",
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "이하은 학부모 상담",
+   "starts_at": "2027-01-04T04:30:00.000Z",
+   "ends_at": "2027-01-04T05:00:00.000Z",
+   "status": "scheduled",
+   "memo": "중간 학습 점검",
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a3c251d7-e682-49b5-943a-eb501eaf9419",
+   "kind": "consult",
+   "inquiry_id": null,
+   "student_id": "91bd7e1d-5948-4a20-9a41-2ceb402b8856",
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "박주원 학부모 상담",
+   "starts_at": "2027-01-06T05:00:00.000Z",
+   "ends_at": "2027-01-06T05:30:00.000Z",
+   "status": "scheduled",
+   "memo": "중간 학습 점검",
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "52de1314-f32c-4612-b639-92bc7b4df683",
+   "kind": "consult",
+   "inquiry_id": null,
+   "student_id": "969fb60d-89bf-4336-81d8-bd499ff5c3e6",
+   "counselor_id": "da62db26-1788-4961-b850-49441c4c6874",
+   "title": "신예준 학부모 상담",
+   "starts_at": "2027-01-08T06:30:00.000Z",
+   "ends_at": "2027-01-08T07:00:00.000Z",
+   "status": "scheduled",
+   "memo": "중간 학습 점검",
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:34.832Z",
+   "updated_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0dc0c408-a0d3-42c1-9c47-73032cbd3362",
+   "kind": "consult",
+   "inquiry_id": "a94d2c21-5964-4970-8f1e-a8b425f19db4",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "조수아 상담",
+   "starts_at": "2026-12-30T07:00:00.000Z",
+   "ends_at": "2026-12-30T07:30:00.000Z",
+   "status": "scheduled",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:41.647Z",
+   "updated_at": "2026-12-29T09:54:41.647Z"
+  },
+  {
+   "id": "edbd3604-e97f-497b-9b23-7a1a89f02f92",
+   "kind": "consult",
+   "inquiry_id": "a796f818-b0c3-4c95-80e0-3952f6861131",
+   "student_id": null,
+   "counselor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "title": "신하은 상담",
+   "starts_at": "2026-12-31T08:00:00.000Z",
+   "ends_at": "2026-12-31T08:30:00.000Z",
+   "status": "scheduled",
+   "memo": null,
+   "created_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "created_at": "2026-12-29T09:54:41.694Z",
+   "updated_at": "2026-12-29T09:54:41.694Z"
+  }
+ ],
+ "curriculum_items": [
+  {
+   "id": "e8293b4e-4374-4c8d-b149-57a8ed0e2c10",
+   "level": "M2",
+   "seq": 1,
+   "title": "현재완료",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "c45c06b3-a2e4-48e0-9c32-4757c229cfe2",
+   "level": "M2",
+   "seq": 2,
+   "title": "to부정사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "a5c2f247-c9fc-4b46-86c1-04fecb1af39a",
+   "level": "M2",
+   "seq": 3,
+   "title": "동명사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "10a7d8d3-9768-4295-a5d0-cb275b75af91",
+   "level": "M2",
+   "seq": 4,
+   "title": "수동태",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "1cf214cf-a369-44ad-a12a-970966e730b8",
+   "level": "M2",
+   "seq": 5,
+   "title": "비교급·최상급",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "2ea7dd58-a46c-4e1a-8e7b-f816ae005337",
+   "level": "M2",
+   "seq": 6,
+   "title": "관계대명사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "bcdbfd10-dce1-41cd-b41f-0249b4e32eed",
+   "level": "M2",
+   "seq": 7,
+   "title": "접속사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "cbf28faa-b7c8-43e4-840f-ae7056f3959c",
+   "level": "M2",
+   "seq": 8,
+   "title": "1~7회 복습 테스트",
+   "description": "회차 학습 내용을 점검하는 테스트"
+  },
+  {
+   "id": "b4416946-3ef4-4d1b-b4e1-93850a8028b8",
+   "level": "M3",
+   "seq": 1,
+   "title": "관계부사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "ed69da35-234e-4b3d-bb9b-da5927e1776e",
+   "level": "M3",
+   "seq": 2,
+   "title": "분사·분사구문",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "4bdd3113-ce9e-4adf-9b96-65bbd49b55bd",
+   "level": "M3",
+   "seq": 3,
+   "title": "가정법 과거",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "014a648d-e7c4-47aa-9e81-bda368391f0a",
+   "level": "M3",
+   "seq": 4,
+   "title": "간접의문문",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "b915cff5-4774-48b0-9a59-2fd6941dfcdd",
+   "level": "M3",
+   "seq": 5,
+   "title": "명사절",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "98d09767-d774-4570-a011-84743eb430b7",
+   "level": "M3",
+   "seq": 6,
+   "title": "강조·도치",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "2ae48d8a-ae05-409d-988b-43b8e860382c",
+   "level": "M3",
+   "seq": 7,
+   "title": "서술형 쓰기",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "dae7f4d6-4b08-40b1-8697-8cb74001fac0",
+   "level": "M3",
+   "seq": 8,
+   "title": "고등 대비 종합 테스트",
+   "description": "회차 학습 내용을 점검하는 테스트"
+  },
+  {
+   "id": "880d0b4f-2717-4941-b15d-0cc81539cb9b",
+   "level": "M1",
+   "seq": 1,
+   "title": "be동사와 일반동사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "a6ba5d27-a89d-4935-97b5-f51ed9612ec5",
+   "level": "M1",
+   "seq": 2,
+   "title": "현재·과거 시제",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "2a8fbca4-c503-4dcf-8d24-11027f71732f",
+   "level": "M1",
+   "seq": 3,
+   "title": "의문문과 부정문",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "b595812d-b4cb-4eea-a464-2d047fe12dbc",
+   "level": "M1",
+   "seq": 4,
+   "title": "명사와 관사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "494da5a0-9874-435d-8af9-3966e7f6d1c7",
+   "level": "M1",
+   "seq": 5,
+   "title": "대명사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "2fe57492-c755-4e1a-a669-0ea1152a736c",
+   "level": "M1",
+   "seq": 6,
+   "title": "형용사와 부사",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "238c4c44-c434-49e4-bb6d-b8424888fc4b",
+   "level": "M1",
+   "seq": 7,
+   "title": "조동사 can·will",
+   "description": "개념 설명 → 문제 풀이 → 오답 정리"
+  },
+  {
+   "id": "c9d50331-34e2-4d84-ba33-45e7c164bfe1",
+   "level": "M1",
+   "seq": 8,
+   "title": "1~7회 복습 테스트",
+   "description": "회차 학습 내용을 점검하는 테스트"
+  }
+ ],
+ "items": [
+  {
+   "id": "07ac4133-9960-476c-aad7-20fe858e69ed",
+   "item_code": "LT-V01",
+   "version": 1,
+   "type": "choice",
+   "area": "어휘",
+   "tags": [],
+   "content": {
+    "stem": "다음 중 'library'의 뜻으로 알맞은 것은?",
+    "choices": [
+     "병원",
+     "도서관",
+     "박물관",
+     "우체국"
+    ]
+   },
+   "answer": {
+    "choice": 2
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3bbae288-2e9e-4764-9c8e-bdf0125e395d",
+   "item_code": "LT-V02",
+   "version": 1,
+   "type": "choice",
+   "area": "어휘",
+   "tags": [],
+   "content": {
+    "stem": "다음 중 반대말끼리 짝지어진 것이 아닌 것은?",
+    "choices": [
+     "hot - cold",
+     "tall - short",
+     "happy - glad",
+     "early - late"
+    ]
+   },
+   "answer": {
+    "choice": 3
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "dff75509-dbb2-4827-b9b8-0ae9ba3ed9d7",
+   "item_code": "LT-V03",
+   "version": 1,
+   "type": "choice",
+   "area": "어휘",
+   "tags": [],
+   "content": {
+    "stem": "빈칸에 알맞은 단어는? I brush my ____ after meals.",
+    "choices": [
+     "teeth",
+     "hands",
+     "hair",
+     "shoes"
+    ]
+   },
+   "answer": {
+    "choice": 1
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "930d67f6-809a-4373-a38e-061cb5c751a1",
+   "item_code": "LT-V04",
+   "version": 1,
+   "type": "choice",
+   "area": "어휘",
+   "tags": [],
+   "content": {
+    "stem": "'매일'을 뜻하는 표현은?",
+    "choices": [
+     "every day",
+     "some day",
+     "one day",
+     "all the day"
+    ]
+   },
+   "answer": {
+    "choice": 1
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "340931c8-dea8-412a-a1b2-3c9ebe7833c8",
+   "item_code": "LT-V05",
+   "version": 1,
+   "type": "choice",
+   "area": "어휘",
+   "tags": [],
+   "content": {
+    "stem": "다음 중 직업을 나타내는 단어가 아닌 것은?",
+    "choices": [
+     "vet",
+     "pilot",
+     "nurse",
+     "bridge"
+    ]
+   },
+   "answer": {
+    "choice": 4
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "637411a6-0603-4c0d-afe0-b09dbe2db44b",
+   "item_code": "LT-V06",
+   "version": 1,
+   "type": "short",
+   "area": "어휘",
+   "tags": [],
+   "content": {
+    "stem": "다음 뜻에 맞는 영어 단어를 쓰시오. (날씨) 맑은, 화창한"
+   },
+   "answer": {
+    "accepted": [
+     "sunny"
+    ]
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "d563a446-41a8-4560-b253-429c536ca839",
+   "item_code": "LT-G01",
+   "version": 1,
+   "type": "choice",
+   "area": "문법",
+   "tags": [],
+   "content": {
+    "stem": "빈칸에 알맞은 것은? She ____ to school every day.",
+    "choices": [
+     "go",
+     "goes",
+     "going",
+     "gone"
+    ]
+   },
+   "answer": {
+    "choice": 2
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "a2002bb2-ecc4-4684-ada1-5b43ff74a407",
+   "item_code": "LT-G02",
+   "version": 1,
+   "type": "choice",
+   "area": "문법",
+   "tags": [],
+   "content": {
+    "stem": "빈칸에 알맞은 것은? They ____ soccer yesterday.",
+    "choices": [
+     "play",
+     "plays",
+     "played",
+     "playing"
+    ]
+   },
+   "answer": {
+    "choice": 3
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "491ea494-5f7e-47b5-8dbd-32113337fe0c",
+   "item_code": "LT-G03",
+   "version": 1,
+   "type": "choice",
+   "area": "문법",
+   "tags": [],
+   "content": {
+    "stem": "다음 중 어법상 올바른 문장은?",
+    "choices": [
+     "He don't like milk.",
+     "Do she have a pen?",
+     "I am not hungry.",
+     "They is my friends."
+    ]
+   },
+   "answer": {
+    "choice": 3
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "31f07757-9858-47df-adc6-e059da9e6c38",
+   "item_code": "LT-G04",
+   "version": 1,
+   "type": "choice",
+   "area": "문법",
+   "tags": [],
+   "content": {
+    "stem": "빈칸에 알맞은 것은? I have lived here ____ 2020.",
+    "choices": [
+     "for",
+     "since",
+     "at",
+     "during"
+    ]
+   },
+   "answer": {
+    "choice": 2
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "ce33fd15-9f78-46fe-b87f-09bdb6bfc029",
+   "item_code": "LT-G05",
+   "version": 1,
+   "type": "choice",
+   "area": "문법",
+   "tags": [],
+   "content": {
+    "stem": "빈칸에 알맞은 것은? This box is ____ than that one.",
+    "choices": [
+     "heavy",
+     "heavier",
+     "heaviest",
+     "more heavy"
+    ]
+   },
+   "answer": {
+    "choice": 2
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "e69fb8fc-59fe-47c7-b0fe-0280fda91d8f",
+   "item_code": "LT-G06",
+   "version": 1,
+   "type": "choice",
+   "area": "문법",
+   "tags": [],
+   "content": {
+    "stem": "빈칸에 알맞은 것은? I want ____ a doctor.",
+    "choices": [
+     "be",
+     "being",
+     "to be",
+     "been"
+    ]
+   },
+   "answer": {
+    "choice": 3
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8a9c507b-627f-485a-8efb-b8229a622250",
+   "item_code": "LT-G07",
+   "version": 1,
+   "type": "short",
+   "area": "문법",
+   "tags": [],
+   "content": {
+    "stem": "괄호 안의 동사를 알맞은 형태로 쓰시오. Yesterday I (eat) pizza for lunch."
+   },
+   "answer": {
+    "accepted": [
+     "ate"
+    ]
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "8c63faea-8330-42bb-a097-c165b1694859",
+   "item_code": "LT-G08",
+   "version": 1,
+   "type": "short",
+   "area": "문법",
+   "tags": [],
+   "content": {
+    "stem": "다음 문장을 부정문으로 바꿀 때 빈칸에 알맞은 말을 쓰시오. He likes cats. → He ____ like cats."
+   },
+   "answer": {
+    "accepted": [
+     "doesn't",
+     "does not"
+    ]
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "47b24ffc-38d6-432f-b692-af1be69f5069",
+   "item_code": "LT-R01",
+   "version": 1,
+   "type": "choice",
+   "area": "독해",
+   "tags": [],
+   "content": {
+    "stem": "Minji는 방과 후에 어디에 가는가?",
+    "choices": [
+     "집",
+     "도서관",
+     "공원",
+     "학원"
+    ],
+    "passage": "Minji gets up at seven every morning. She has breakfast with her family and walks to school. After school, she goes to the library and reads books about animals. She wants to be a vet in the future."
+   },
+   "answer": {
+    "choice": 2
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "0ce4493f-8283-4403-b1d8-79ad4cd7d6c6",
+   "item_code": "LT-R02",
+   "version": 1,
+   "type": "choice",
+   "area": "독해",
+   "tags": [],
+   "content": {
+    "stem": "Minji의 장래 희망은?",
+    "choices": [
+     "선생님",
+     "작가",
+     "수의사",
+     "요리사"
+    ],
+    "passage": "Minji gets up at seven every morning. She has breakfast with her family and walks to school. After school, she goes to the library and reads books about animals. She wants to be a vet in the future."
+   },
+   "answer": {
+    "choice": 3
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "75e36130-a06e-457c-9d03-1854a7930267",
+   "item_code": "LT-R03",
+   "version": 1,
+   "type": "choice",
+   "area": "독해",
+   "tags": [],
+   "content": {
+    "stem": "글의 내용과 일치하지 않는 것은?",
+    "choices": [
+     "7시에 일어난다.",
+     "가족과 아침을 먹는다.",
+     "버스를 타고 학교에 간다.",
+     "동물에 관한 책을 읽는다."
+    ],
+    "passage": "Minji gets up at seven every morning. She has breakfast with her family and walks to school. After school, she goes to the library and reads books about animals. She wants to be a vet in the future."
+   },
+   "answer": {
+    "choice": 3
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "9ca09663-ed93-4fd3-afca-9f7970e0e387",
+   "item_code": "LT-R04",
+   "version": 1,
+   "type": "choice",
+   "area": "독해",
+   "tags": [],
+   "content": {
+    "stem": "토요일에 Junho가 한 일은?",
+    "choices": [
+     "해변에 갔다.",
+     "만두를 만들었다.",
+     "부산에 갔다 왔다.",
+     "집을 청소했다."
+    ],
+    "passage": "Last weekend, Junho visited his grandparents in Busan. It rained all day on Saturday, so they stayed home and made dumplings together. On Sunday, the weather was sunny, and they went to the beach."
+   },
+   "answer": {
+    "choice": 2
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "04399f92-83f0-49d1-a8f5-d0913a82a159",
+   "item_code": "LT-R05",
+   "version": 1,
+   "type": "choice",
+   "area": "독해",
+   "tags": [],
+   "content": {
+    "stem": "일요일 날씨는 어땠는가?",
+    "choices": [
+     "비가 왔다.",
+     "눈이 왔다.",
+     "맑았다.",
+     "흐렸다."
+    ],
+    "passage": "Last weekend, Junho visited his grandparents in Busan. It rained all day on Saturday, so they stayed home and made dumplings together. On Sunday, the weather was sunny, and they went to the beach."
+   },
+   "answer": {
+    "choice": 3
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  },
+  {
+   "id": "3d0f105e-6632-4567-b456-599dd1cb9f07",
+   "item_code": "LT-R06",
+   "version": 1,
+   "type": "short",
+   "area": "독해",
+   "tags": [],
+   "content": {
+    "stem": "Junho가 방문한 사람은 누구인가? 빈칸에 알맞은 영어 한 단어를 쓰시오. (his ____)",
+    "passage": "Last weekend, Junho visited his grandparents in Busan. It rained all day on Saturday, so they stayed home and made dumplings together. On Sunday, the weather was sunny, and they went to the beach."
+   },
+   "answer": {
+    "accepted": [
+     "grandparents"
+    ]
+   },
+   "points": 5,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  }
+ ],
+ "tests": [
+  {
+   "id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "kind": "level",
+   "title": "중등 영어 레벨테스트 (임시)",
+   "level": null,
+   "time_limit_minutes": 30,
+   "active": true,
+   "created_at": "2026-12-29T09:54:34.832Z"
+  }
+ ],
+ "test_items": [
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 1,
+   "item_id": "07ac4133-9960-476c-aad7-20fe858e69ed"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 2,
+   "item_id": "3bbae288-2e9e-4764-9c8e-bdf0125e395d"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 3,
+   "item_id": "dff75509-dbb2-4827-b9b8-0ae9ba3ed9d7"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 4,
+   "item_id": "930d67f6-809a-4373-a38e-061cb5c751a1"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 5,
+   "item_id": "340931c8-dea8-412a-a1b2-3c9ebe7833c8"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 6,
+   "item_id": "637411a6-0603-4c0d-afe0-b09dbe2db44b"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 7,
+   "item_id": "d563a446-41a8-4560-b253-429c536ca839"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 8,
+   "item_id": "a2002bb2-ecc4-4684-ada1-5b43ff74a407"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 9,
+   "item_id": "491ea494-5f7e-47b5-8dbd-32113337fe0c"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 10,
+   "item_id": "31f07757-9858-47df-adc6-e059da9e6c38"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 11,
+   "item_id": "ce33fd15-9f78-46fe-b87f-09bdb6bfc029"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 12,
+   "item_id": "e69fb8fc-59fe-47c7-b0fe-0280fda91d8f"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 13,
+   "item_id": "8a9c507b-627f-485a-8efb-b8229a622250"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 14,
+   "item_id": "8c63faea-8330-42bb-a097-c165b1694859"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 15,
+   "item_id": "47b24ffc-38d6-432f-b692-af1be69f5069"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 16,
+   "item_id": "0ce4493f-8283-4403-b1d8-79ad4cd7d6c6"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 17,
+   "item_id": "75e36130-a06e-457c-9d03-1854a7930267"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 18,
+   "item_id": "9ca09663-ed93-4fd3-afca-9f7970e0e387"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 19,
+   "item_id": "04399f92-83f0-49d1-a8f5-d0913a82a159"
+  },
+  {
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "seq": 20,
+   "item_id": "3d0f105e-6632-4567-b456-599dd1cb9f07"
+  }
+ ],
+ "attempts": [
+  {
+   "id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "student_id": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117",
+   "inquiry_id": "ba695b67-2ca2-4df0-a7b4-513fd283713d",
+   "status": "graded",
+   "issued_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "started_at": "2026-12-29T09:54:39.408Z",
+   "submitted_at": "2026-12-29T09:54:39.799Z",
+   "graded_at": "2026-12-29T09:54:39.799Z",
+   "score": 95,
+   "max_score": 100,
+   "rule_version": "scoring-v1",
+   "created_at": "2026-12-29T09:54:39.186Z",
+   "taker_id": "768469b8-d14e-4d9d-a23a-c6f011198490"
+  },
+  {
+   "id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "student_id": "a3cc49b3-2ead-44f3-8b5a-2ec9e439d45b",
+   "inquiry_id": "0b1a6233-4fb9-41e3-a7de-3d79dbcc3df4",
+   "status": "graded",
+   "issued_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "started_at": "2026-12-29T09:54:40.018Z",
+   "submitted_at": "2026-12-29T09:54:40.278Z",
+   "graded_at": "2026-12-29T09:54:40.278Z",
+   "score": 70,
+   "max_score": 100,
+   "rule_version": "scoring-v1",
+   "created_at": "2026-12-29T09:54:39.826Z",
+   "taker_id": "0bec8575-f094-42b9-af16-fdb116cdd165"
+  },
+  {
+   "id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "student_id": "720cb744-1bd0-449d-becf-f5605970cc63",
+   "inquiry_id": "d6b1a253-f502-4d9c-be84-67037d200a11",
+   "status": "graded",
+   "issued_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "started_at": "2026-12-29T09:54:40.481Z",
+   "submitted_at": "2026-12-29T09:54:40.711Z",
+   "graded_at": "2026-12-29T09:54:40.711Z",
+   "score": 45,
+   "max_score": 100,
+   "rule_version": "scoring-v1",
+   "created_at": "2026-12-29T09:54:40.294Z",
+   "taker_id": "26eebb2b-153e-45cf-a5bb-4fc90b1cd2fc"
+  },
+  {
+   "id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "student_id": "367f1057-a4a3-4aff-ab6a-b41755cb1bd9",
+   "inquiry_id": null,
+   "status": "graded",
+   "issued_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "started_at": "2026-12-29T09:54:40.922Z",
+   "submitted_at": "2026-12-29T09:54:41.149Z",
+   "graded_at": "2026-12-29T09:54:41.149Z",
+   "score": 85,
+   "max_score": 100,
+   "rule_version": "scoring-v1",
+   "created_at": "2026-12-29T09:54:40.728Z",
+   "taker_id": "8eb24fe8-8da7-415b-af25-4becfa44b2fa"
+  },
+  {
+   "id": "d7b53dd4-4a0b-41a4-82e6-c57aecb74deb",
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "student_id": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117",
+   "inquiry_id": null,
+   "status": "issued",
+   "issued_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "started_at": null,
+   "submitted_at": null,
+   "graded_at": null,
+   "score": null,
+   "max_score": null,
+   "rule_version": null,
+   "created_at": "2026-12-29T09:54:41.164Z",
+   "taker_id": "2592c1aa-7d46-4ec9-b12b-265df0a3a28d"
+  },
+  {
+   "id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "test_id": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+   "student_id": "c946b43c-57f8-4a08-b301-f1a0fd24c994",
+   "inquiry_id": null,
+   "status": "in_progress",
+   "issued_by": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "started_at": "2026-12-29T09:54:41.437Z",
+   "submitted_at": null,
+   "graded_at": null,
+   "score": null,
+   "max_score": null,
+   "rule_version": null,
+   "created_at": "2026-12-29T09:54:41.257Z",
+   "taker_id": "f0f726c1-d3b8-430d-96cb-41fe1691ad75"
+  }
+ ],
+ "responses": [
+  {
+   "id": "f58401c0-1a7d-4ca3-bd6f-daa01ec1de22",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "07ac4133-9960-476c-aad7-20fe858e69ed",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.485Z"
+  },
+  {
+   "id": "8bb30d42-7cd8-4c79-acc1-77bafbb80bba",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "3bbae288-2e9e-4764-9c8e-bdf0125e395d",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.502Z"
+  },
+  {
+   "id": "8bb5cdf2-3076-411c-8624-31b16e3183bc",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "dff75509-dbb2-4827-b9b8-0ae9ba3ed9d7",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.515Z"
+  },
+  {
+   "id": "d5ae58c0-a8d4-4c26-b839-6773064c947e",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "930d67f6-809a-4373-a38e-061cb5c751a1",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.539Z"
+  },
+  {
+   "id": "74c13457-dab5-4d27-b5f8-95e9c3c6c877",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "340931c8-dea8-412a-a1b2-3c9ebe7833c8",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.562Z"
+  },
+  {
+   "id": "a994162a-08b6-4b8e-b532-6a30808d857b",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "637411a6-0603-4c0d-afe0-b09dbe2db44b",
+   "answer": {
+    "text": "sunny"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.579Z"
+  },
+  {
+   "id": "8321142c-3ad4-417b-bc49-bc24809d0be3",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "d563a446-41a8-4560-b253-429c536ca839",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.593Z"
+  },
+  {
+   "id": "df558123-1484-480b-bed0-4a7f226a9c39",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "a2002bb2-ecc4-4684-ada1-5b43ff74a407",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.606Z"
+  },
+  {
+   "id": "839ea74a-0a5d-41ac-9e88-f6133df61178",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "491ea494-5f7e-47b5-8dbd-32113337fe0c",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.619Z"
+  },
+  {
+   "id": "fa507d33-bf27-4dfd-84ad-160f73776bd3",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "31f07757-9858-47df-adc6-e059da9e6c38",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.632Z"
+  },
+  {
+   "id": "ea13797d-e5ca-46d0-b2ec-ac596c20d019",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "ce33fd15-9f78-46fe-b87f-09bdb6bfc029",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.644Z"
+  },
+  {
+   "id": "3c0e33d2-8e4d-418c-96c5-b051d9923c29",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "e69fb8fc-59fe-47c7-b0fe-0280fda91d8f",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.661Z"
+  },
+  {
+   "id": "d281bbf5-d221-4632-968a-9daf4b65d90b",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "8a9c507b-627f-485a-8efb-b8229a622250",
+   "answer": {
+    "text": "ate"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.674Z"
+  },
+  {
+   "id": "86f2d66e-9caf-4d9e-9b41-7e82d1c92d34",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "8c63faea-8330-42bb-a097-c165b1694859",
+   "answer": {
+    "text": "doesn't"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.686Z"
+  },
+  {
+   "id": "7f235f56-a98d-4a51-8c55-25a56b9ca74e",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "47b24ffc-38d6-432f-b692-af1be69f5069",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.700Z"
+  },
+  {
+   "id": "4ac38c0d-9393-4ce8-9053-3645e9f2cde5",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "0ce4493f-8283-4403-b1d8-79ad4cd7d6c6",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.714Z"
+  },
+  {
+   "id": "160fa8f9-095c-4e82-bd49-47724c9be7e5",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "75e36130-a06e-457c-9d03-1854a7930267",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.726Z"
+  },
+  {
+   "id": "3109c526-4722-4661-b5a2-00b5f05c779b",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "9ca09663-ed93-4fd3-afca-9f7970e0e387",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:39.737Z"
+  },
+  {
+   "id": "e43ab801-a936-4a5e-a311-bd82ef004300",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "04399f92-83f0-49d1-a8f5-d0913a82a159",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.748Z"
+  },
+  {
+   "id": "67c70916-0475-4eb7-bba0-6d5b2389e45b",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "item_id": "3d0f105e-6632-4567-b456-599dd1cb9f07",
+   "answer": {
+    "text": "grandparents"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:39.762Z"
+  },
+  {
+   "id": "5b883271-1c01-4f77-9a84-94db7a1c017b",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "07ac4133-9960-476c-aad7-20fe858e69ed",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.048Z"
+  },
+  {
+   "id": "30b6ba28-b14c-4006-9cce-2c3fd9557367",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "3bbae288-2e9e-4764-9c8e-bdf0125e395d",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.062Z"
+  },
+  {
+   "id": "bcff9f80-b9b6-47b3-ab68-fbf263bcbb7e",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "dff75509-dbb2-4827-b9b8-0ae9ba3ed9d7",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.072Z"
+  },
+  {
+   "id": "4d9469c0-0d9f-4a4b-bf3e-0b0a58c638fc",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "930d67f6-809a-4373-a38e-061cb5c751a1",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.083Z"
+  },
+  {
+   "id": "6e999b6c-810d-45b1-8543-6b24401777f6",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "340931c8-dea8-412a-a1b2-3c9ebe7833c8",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.093Z"
+  },
+  {
+   "id": "cfe98e80-a7f2-4a12-807f-1a482ddc5e5d",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "637411a6-0603-4c0d-afe0-b09dbe2db44b",
+   "answer": {
+    "text": "dont know"
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.106Z"
+  },
+  {
+   "id": "abb9d97a-be38-4e1d-bce1-0d32f58f8bc7",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "d563a446-41a8-4560-b253-429c536ca839",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.118Z"
+  },
+  {
+   "id": "fe22a651-ba64-4b63-8ce0-f9149e55b5f1",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "a2002bb2-ecc4-4684-ada1-5b43ff74a407",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.129Z"
+  },
+  {
+   "id": "58831d22-2c5f-4d75-9707-eca2d45d9e62",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "491ea494-5f7e-47b5-8dbd-32113337fe0c",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.140Z"
+  },
+  {
+   "id": "8a199822-0535-4fb9-889d-0de3138a984b",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "31f07757-9858-47df-adc6-e059da9e6c38",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.152Z"
+  },
+  {
+   "id": "1378081b-fb18-4922-ad27-9d69cf8c1b5c",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "ce33fd15-9f78-46fe-b87f-09bdb6bfc029",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.163Z"
+  },
+  {
+   "id": "74edc0cd-ddd0-45e9-b0f8-3b95abe3bc86",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "e69fb8fc-59fe-47c7-b0fe-0280fda91d8f",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.173Z"
+  },
+  {
+   "id": "57fcb882-2c97-46e5-9fa9-be6744a8f28d",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "8a9c507b-627f-485a-8efb-b8229a622250",
+   "answer": {
+    "text": "ate"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.183Z"
+  },
+  {
+   "id": "7c2883c0-aa63-4372-9080-d23a65d8a12d",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "8c63faea-8330-42bb-a097-c165b1694859",
+   "answer": {
+    "text": "dont know"
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.194Z"
+  },
+  {
+   "id": "ca4270b5-a2ab-4c5d-a8f2-6798cf9dc719",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "47b24ffc-38d6-432f-b692-af1be69f5069",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.205Z"
+  },
+  {
+   "id": "d19eb21b-0727-4879-9242-0385007db73b",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "0ce4493f-8283-4403-b1d8-79ad4cd7d6c6",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.215Z"
+  },
+  {
+   "id": "4e4d6272-43c3-4fcd-8678-e08fcf4fac70",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "75e36130-a06e-457c-9d03-1854a7930267",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.225Z"
+  },
+  {
+   "id": "50dbc361-8d41-45e8-84b6-b4c4019e943b",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "9ca09663-ed93-4fd3-afca-9f7970e0e387",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.235Z"
+  },
+  {
+   "id": "c1ae0825-1545-421a-84f4-69141052f9f3",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "04399f92-83f0-49d1-a8f5-d0913a82a159",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.245Z"
+  },
+  {
+   "id": "0cdbd84d-b540-44e4-8fdb-48de5ff86516",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "item_id": "3d0f105e-6632-4567-b456-599dd1cb9f07",
+   "answer": {
+    "text": "dont know"
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.256Z"
+  },
+  {
+   "id": "516f955f-1fac-45b9-bad7-56725cdeb22f",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "07ac4133-9960-476c-aad7-20fe858e69ed",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.503Z"
+  },
+  {
+   "id": "4b1ac382-a6a7-4398-9d46-f1250f85f7e4",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "3bbae288-2e9e-4764-9c8e-bdf0125e395d",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.511Z"
+  },
+  {
+   "id": "ea065fb9-49e3-48b9-b4ab-a8c062f5a0b5",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "dff75509-dbb2-4827-b9b8-0ae9ba3ed9d7",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.520Z"
+  },
+  {
+   "id": "3f691d3e-c2af-4507-8ef5-acfc7efd63d1",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "930d67f6-809a-4373-a38e-061cb5c751a1",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.530Z"
+  },
+  {
+   "id": "a3f66847-38d7-4229-aa69-a206a90edaf5",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "340931c8-dea8-412a-a1b2-3c9ebe7833c8",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.539Z"
+  },
+  {
+   "id": "a47c2bb6-a247-4aae-93f6-4e22d5eaf3bc",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "637411a6-0603-4c0d-afe0-b09dbe2db44b",
+   "answer": {
+    "text": "sunny"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.548Z"
+  },
+  {
+   "id": "8b98797b-4eec-4e55-97a2-e70f7fdf6143",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "d563a446-41a8-4560-b253-429c536ca839",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.558Z"
+  },
+  {
+   "id": "f5eb4526-9011-4737-8964-5bdd50e829e8",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "a2002bb2-ecc4-4684-ada1-5b43ff74a407",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.568Z"
+  },
+  {
+   "id": "e596ae55-0138-4f6e-afde-0ecbac42bd6f",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "491ea494-5f7e-47b5-8dbd-32113337fe0c",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.577Z"
+  },
+  {
+   "id": "7f886e08-5226-4eb3-afcd-91a8ee8b170e",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "31f07757-9858-47df-adc6-e059da9e6c38",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.587Z"
+  },
+  {
+   "id": "f94a8496-910a-4f0c-8be4-9222b964eb6d",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "ce33fd15-9f78-46fe-b87f-09bdb6bfc029",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.596Z"
+  },
+  {
+   "id": "d30bd96a-05b5-4bf3-b790-c9d9a9efec35",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "e69fb8fc-59fe-47c7-b0fe-0280fda91d8f",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.606Z"
+  },
+  {
+   "id": "08824a1b-2790-4611-8f4a-75e573159000",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "8a9c507b-627f-485a-8efb-b8229a622250",
+   "answer": {
+    "text": "dont know"
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.615Z"
+  },
+  {
+   "id": "d1b04a7c-f811-4e7b-9534-28b9207e4c78",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "8c63faea-8330-42bb-a097-c165b1694859",
+   "answer": {
+    "text": "dont know"
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.624Z"
+  },
+  {
+   "id": "a07c364e-d198-4004-ac48-be7e6a6d3c80",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "47b24ffc-38d6-432f-b692-af1be69f5069",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.633Z"
+  },
+  {
+   "id": "471a35bd-1d8b-456b-bfa5-37e38d0f06a8",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "0ce4493f-8283-4403-b1d8-79ad4cd7d6c6",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.643Z"
+  },
+  {
+   "id": "33d5dced-cb3d-4734-b1dd-372b7fa3c217",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "75e36130-a06e-457c-9d03-1854a7930267",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.657Z"
+  },
+  {
+   "id": "a260a2d2-5215-4daa-8f56-6bfa8c8f503d",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "9ca09663-ed93-4fd3-afca-9f7970e0e387",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.670Z"
+  },
+  {
+   "id": "41641efc-5286-4a1f-82a4-0c80f2177b73",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "04399f92-83f0-49d1-a8f5-d0913a82a159",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.679Z"
+  },
+  {
+   "id": "b82ffffc-833f-4e88-9530-7bbbb6ddd589",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "item_id": "3d0f105e-6632-4567-b456-599dd1cb9f07",
+   "answer": {
+    "text": "dont know"
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.689Z"
+  },
+  {
+   "id": "4c78f937-a949-4caa-ac30-f2a0283bffd5",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "07ac4133-9960-476c-aad7-20fe858e69ed",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.948Z"
+  },
+  {
+   "id": "b90c2200-ee2c-4c41-ac32-18907f358ea8",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "3bbae288-2e9e-4764-9c8e-bdf0125e395d",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.956Z"
+  },
+  {
+   "id": "145df4f0-7575-43b5-a2dc-b98595ba7f9b",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "dff75509-dbb2-4827-b9b8-0ae9ba3ed9d7",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.965Z"
+  },
+  {
+   "id": "5510e3d9-8d83-4ca6-a8a9-8ce3d6cead5e",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "930d67f6-809a-4373-a38e-061cb5c751a1",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.973Z"
+  },
+  {
+   "id": "f37551b3-1b99-4c4d-8de9-6bcc0072bd62",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "340931c8-dea8-412a-a1b2-3c9ebe7833c8",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:40.983Z"
+  },
+  {
+   "id": "b1e6f209-01cd-474e-9055-422fc7605cf2",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "637411a6-0603-4c0d-afe0-b09dbe2db44b",
+   "answer": {
+    "text": "sunny"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:40.993Z"
+  },
+  {
+   "id": "931c3b5e-fb5f-42e3-b6f3-f223e41d3085",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "d563a446-41a8-4560-b253-429c536ca839",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.001Z"
+  },
+  {
+   "id": "0d20dca9-ff21-4447-876a-ccbe599fef9e",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "a2002bb2-ecc4-4684-ada1-5b43ff74a407",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:41.010Z"
+  },
+  {
+   "id": "e6622724-e854-4e87-8358-848d11f1dd5c",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "491ea494-5f7e-47b5-8dbd-32113337fe0c",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.019Z"
+  },
+  {
+   "id": "88ea7e70-1721-401c-822b-90fa269b160f",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "31f07757-9858-47df-adc6-e059da9e6c38",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.028Z"
+  },
+  {
+   "id": "994c0aaf-9b31-48bf-91be-5c3949bdf2af",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "ce33fd15-9f78-46fe-b87f-09bdb6bfc029",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": false,
+   "score": 0,
+   "answered_at": "2026-12-29T09:54:41.037Z"
+  },
+  {
+   "id": "08cd1173-836b-4da9-85be-fd4ee95807aa",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "e69fb8fc-59fe-47c7-b0fe-0280fda91d8f",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.048Z"
+  },
+  {
+   "id": "133a8a04-388f-4e34-9ede-f6dfed15e018",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "8a9c507b-627f-485a-8efb-b8229a622250",
+   "answer": {
+    "text": "ate"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.060Z"
+  },
+  {
+   "id": "80b0c2e5-90b2-4559-ba23-cd0193d9f9c2",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "8c63faea-8330-42bb-a097-c165b1694859",
+   "answer": {
+    "text": "doesn't"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.069Z"
+  },
+  {
+   "id": "251aecf0-63cd-4080-a101-aab8ccbfd0f9",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "47b24ffc-38d6-432f-b692-af1be69f5069",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.078Z"
+  },
+  {
+   "id": "848f3e0f-c5bf-411e-bd54-8b6e7f6a8cff",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "0ce4493f-8283-4403-b1d8-79ad4cd7d6c6",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.087Z"
+  },
+  {
+   "id": "7190430c-be7a-4937-a546-356e0893ceb0",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "75e36130-a06e-457c-9d03-1854a7930267",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.096Z"
+  },
+  {
+   "id": "f3e7eabf-1c82-4327-88e9-8a7102e3235d",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "9ca09663-ed93-4fd3-afca-9f7970e0e387",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.109Z"
+  },
+  {
+   "id": "e8bd4cd3-71b7-4503-9353-02f6738645db",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "04399f92-83f0-49d1-a8f5-d0913a82a159",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.118Z"
+  },
+  {
+   "id": "0d43f41d-f0c5-49bf-9965-713b30ae66d0",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "item_id": "3d0f105e-6632-4567-b456-599dd1cb9f07",
+   "answer": {
+    "text": "grandparents"
+   },
+   "is_correct": true,
+   "score": 5,
+   "answered_at": "2026-12-29T09:54:41.128Z"
+  },
+  {
+   "id": "ff6f1a24-8215-4730-a97f-558af2e244f8",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "07ac4133-9960-476c-aad7-20fe858e69ed",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.465Z"
+  },
+  {
+   "id": "e9f08d22-ca39-47de-83e7-fdd817722925",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "3bbae288-2e9e-4764-9c8e-bdf0125e395d",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.477Z"
+  },
+  {
+   "id": "414c5305-9dbc-487f-8775-009bbeda6cdd",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "dff75509-dbb2-4827-b9b8-0ae9ba3ed9d7",
+   "answer": {
+    "choice": 1
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.488Z"
+  },
+  {
+   "id": "f038511a-d33f-4960-92fa-dd17c77b9ccb",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "930d67f6-809a-4373-a38e-061cb5c751a1",
+   "answer": {
+    "choice": 2
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.496Z"
+  },
+  {
+   "id": "89160f63-a7bf-4f0d-912d-70dbc2c16e12",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "340931c8-dea8-412a-a1b2-3c9ebe7833c8",
+   "answer": {
+    "choice": 4
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.505Z"
+  },
+  {
+   "id": "8124b085-f339-4cda-83b4-d3de461ec9fb",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "637411a6-0603-4c0d-afe0-b09dbe2db44b",
+   "answer": {
+    "text": "sunny"
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.514Z"
+  },
+  {
+   "id": "87307e77-528b-4e1e-9c2e-224ca8e92972",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "d563a446-41a8-4560-b253-429c536ca839",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.522Z"
+  },
+  {
+   "id": "5a90b1f5-3397-4757-aad7-86d52ff699d4",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "a2002bb2-ecc4-4684-ada1-5b43ff74a407",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.531Z"
+  },
+  {
+   "id": "256cc73a-5c07-424d-80a3-5048ca5d937c",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "491ea494-5f7e-47b5-8dbd-32113337fe0c",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.540Z"
+  },
+  {
+   "id": "df61f28e-a9a9-4910-b10f-1270f5618a42",
+   "attempt_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "item_id": "31f07757-9858-47df-adc6-e059da9e6c38",
+   "answer": {
+    "choice": 3
+   },
+   "is_correct": null,
+   "score": null,
+   "answered_at": "2026-12-29T09:54:41.550Z"
+  }
+ ],
+ "diagnoses": [
+  {
+   "id": "30d7851e-a4ce-4c9e-bd5b-6ce5550b5f4d",
+   "student_id": "720cb744-1bd0-449d-becf-f5605970cc63",
+   "attempt_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "version": 1,
+   "rule_version": "diagnosis-v1+placement-v1",
+   "scores": {
+    "max": 100,
+    "areas": [
+     {
+      "max": 30,
+      "area": "어휘",
+      "weak": false,
+      "score": 20,
+      "percent": 67
+     },
+     {
+      "max": 40,
+      "area": "문법",
+      "weak": true,
+      "score": 15,
+      "percent": 38
+     },
+     {
+      "max": 30,
+      "area": "독해",
+      "weak": true,
+      "score": 10,
+      "percent": 33
+     }
+    ],
+    "score": 45,
+    "percent": 45
+   },
+   "weak_areas": [
+    "독해",
+    "문법"
+   ],
+   "recommended_class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "narrative": null,
+   "status": "draft",
+   "approved_by": null,
+   "approved_at": null,
+   "placed_class_id": null,
+   "placed_by": null,
+   "placed_at": null,
+   "ai_job_id": null,
+   "created_at": "2026-12-29T09:54:40.697Z",
+   "updated_at": "2026-12-29T09:54:40.697Z"
+  },
+  {
+   "id": "369571ea-af13-4042-a852-e9bc4693bc4f",
+   "student_id": "367f1057-a4a3-4aff-ab6a-b41755cb1bd9",
+   "attempt_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "version": 1,
+   "rule_version": "diagnosis-v1+placement-v1",
+   "scores": {
+    "max": 100,
+    "areas": [
+     {
+      "max": 30,
+      "area": "어휘",
+      "weak": false,
+      "score": 25,
+      "percent": 83
+     },
+     {
+      "max": 40,
+      "area": "문법",
+      "weak": false,
+      "score": 30,
+      "percent": 75
+     },
+     {
+      "max": 30,
+      "area": "독해",
+      "weak": false,
+      "score": 30,
+      "percent": 100
+     }
+    ],
+    "score": 85,
+    "percent": 85
+   },
+   "weak_areas": [],
+   "recommended_class_id": "2af5bc5d-85f1-47ab-a111-7e20db187c97",
+   "narrative": null,
+   "status": "draft",
+   "approved_by": null,
+   "approved_at": null,
+   "placed_class_id": null,
+   "placed_by": null,
+   "placed_at": null,
+   "ai_job_id": null,
+   "created_at": "2026-12-29T09:54:41.136Z",
+   "updated_at": "2026-12-29T09:54:41.136Z"
+  },
+  {
+   "id": "5a46d62f-11b2-4a54-896b-f12ba5339c43",
+   "student_id": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117",
+   "attempt_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "version": 1,
+   "rule_version": "diagnosis-v1+placement-v1",
+   "scores": {
+    "max": 100,
+    "areas": [
+     {
+      "max": 30,
+      "area": "어휘",
+      "weak": false,
+      "score": 30,
+      "percent": 100
+     },
+     {
+      "max": 40,
+      "area": "문법",
+      "weak": false,
+      "score": 40,
+      "percent": 100
+     },
+     {
+      "max": 30,
+      "area": "독해",
+      "weak": false,
+      "score": 25,
+      "percent": 83
+     }
+    ],
+    "score": 95,
+    "percent": 95
+   },
+   "weak_areas": [],
+   "recommended_class_id": "7430a574-2f67-4aa9-b2cb-9952198f4968",
+   "narrative": "어휘·독해가 고르게 안정적이고 문법 이해도도 높습니다. 한 단계 위 반에서 심화 학습을 권합니다.",
+   "status": "approved",
+   "approved_by": "da62db26-1788-4961-b850-49441c4c6874",
+   "approved_at": "2026-12-29T09:54:41.604Z",
+   "placed_class_id": null,
+   "placed_by": null,
+   "placed_at": null,
+   "ai_job_id": null,
+   "created_at": "2026-12-29T09:54:39.773Z",
+   "updated_at": "2026-12-29T09:54:41.604Z"
+  },
+  {
+   "id": "cecb627e-b452-4766-8047-091a8f3f6f8e",
+   "student_id": "a3cc49b3-2ead-44f3-8b5a-2ec9e439d45b",
+   "attempt_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "version": 1,
+   "rule_version": "diagnosis-v1+placement-v1",
+   "scores": {
+    "max": 100,
+    "areas": [
+     {
+      "max": 30,
+      "area": "어휘",
+      "weak": false,
+      "score": 20,
+      "percent": 67
+     },
+     {
+      "max": 40,
+      "area": "문법",
+      "weak": false,
+      "score": 30,
+      "percent": 75
+     },
+     {
+      "max": 30,
+      "area": "독해",
+      "weak": false,
+      "score": 20,
+      "percent": 67
+     }
+    ],
+    "score": 70,
+    "percent": 70
+   },
+   "weak_areas": [],
+   "recommended_class_id": "649dbdc2-d473-47dd-884b-cee82ccec71d",
+   "narrative": "기본 어휘는 잘 알고 있으나 시제·준동사 문법에서 실수가 있습니다. 문법 보강 위주로 수업을 권합니다.",
+   "status": "draft",
+   "approved_by": null,
+   "approved_at": null,
+   "placed_class_id": null,
+   "placed_by": null,
+   "placed_at": null,
+   "ai_job_id": null,
+   "created_at": "2026-12-29T09:54:40.265Z",
+   "updated_at": "2026-12-29T09:54:41.615Z"
+  }
+ ],
+ "notifications": [
+  {
+   "id": "bc478dd3-0f9e-49aa-b159-e8658d670c35",
+   "report_id": null,
+   "template_code": "appointment_confirmed",
+   "to_phone": "010-7003-7474",
+   "payload": {
+    "appointmentId": "edbd3604-e97f-497b-9b23-7a1a89f02f92"
+   },
+   "status": "succeeded",
+   "provider_msg_id": "mock-30cd7db9",
+   "error": null,
+   "attempts": 1,
+   "next_attempt_at": "2026-12-29T09:54:41.694Z",
+   "sent_at": "2026-12-29T09:54:49.739Z",
+   "created_at": "2026-12-29T09:54:41.694Z",
+   "updated_at": "2026-12-29T09:54:49.739Z",
+   "appointment_id": "edbd3604-e97f-497b-9b23-7a1a89f02f92",
+   "dedupe_key": "appt:edbd3604-e97f-497b-9b23-7a1a89f02f92:appointment_confirmed:2026-12-31T08:00:00Z",
+   "body": "[한빛영어] 신하은 학생 상담 일정이 12/31(목) 17:00으로 예약되었습니다. 변경·문의 02-000-0000"
+  },
+  {
+   "id": "457302fe-1a8d-4ff5-8d70-05c45786c3f6",
+   "report_id": null,
+   "template_code": "appointment_confirmed",
+   "to_phone": "010-3738-1150",
+   "payload": {
+    "appointmentId": "0dc0c408-a0d3-42c1-9c47-73032cbd3362"
+   },
+   "status": "succeeded",
+   "provider_msg_id": "mock-d4d5d0b1",
+   "error": null,
+   "attempts": 1,
+   "next_attempt_at": "2026-12-29T09:54:41.647Z",
+   "sent_at": "2026-12-29T09:54:49.744Z",
+   "created_at": "2026-12-29T09:54:41.647Z",
+   "updated_at": "2026-12-29T09:54:49.744Z",
+   "appointment_id": "0dc0c408-a0d3-42c1-9c47-73032cbd3362",
+   "dedupe_key": "appt:0dc0c408-a0d3-42c1-9c47-73032cbd3362:appointment_confirmed:2026-12-30T07:00:00Z",
+   "body": "[한빛영어] 조수아 학생 상담 일정이 12/30(수) 16:00으로 예약되었습니다. 변경·문의 02-000-0000"
+  }
+ ],
+ "app_settings": [
+  {
+   "key": "level_test_account_minutes",
+   "value": "30",
+   "updated_by": null,
+   "updated_at": "2026-12-29T09:54:25.747Z"
+  }
+ ],
+ "audit_logs": [
+  {
+   "id": 1,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_from_inquiry",
+   "table_name": "students",
+   "record_id": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117",
+   "before": null,
+   "after": {
+    "inquiryId": "ba695b67-2ca2-4df0-a7b4-513fd283713d"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:38.968Z"
+  },
+  {
+   "id": 2,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "link_student",
+   "table_name": "inquiries",
+   "record_id": "ba695b67-2ca2-4df0-a7b4-513fd283713d",
+   "before": null,
+   "after": {
+    "studentId": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:38.968Z"
+  },
+  {
+   "id": 3,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_from_inquiry",
+   "table_name": "students",
+   "record_id": "a3cc49b3-2ead-44f3-8b5a-2ec9e439d45b",
+   "before": null,
+   "after": {
+    "inquiryId": "0b1a6233-4fb9-41e3-a7de-3d79dbcc3df4"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.057Z"
+  },
+  {
+   "id": 4,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "link_student",
+   "table_name": "inquiries",
+   "record_id": "0b1a6233-4fb9-41e3-a7de-3d79dbcc3df4",
+   "before": null,
+   "after": {
+    "studentId": "a3cc49b3-2ead-44f3-8b5a-2ec9e439d45b"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.057Z"
+  },
+  {
+   "id": 5,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_from_inquiry",
+   "table_name": "students",
+   "record_id": "720cb744-1bd0-449d-becf-f5605970cc63",
+   "before": null,
+   "after": {
+    "inquiryId": "d6b1a253-f502-4d9c-be84-67037d200a11"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.082Z"
+  },
+  {
+   "id": 6,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "link_student",
+   "table_name": "inquiries",
+   "record_id": "d6b1a253-f502-4d9c-be84-67037d200a11",
+   "before": null,
+   "after": {
+    "studentId": "720cb744-1bd0-449d-becf-f5605970cc63"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.082Z"
+  },
+  {
+   "id": 7,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_test_account",
+   "table_name": "profiles",
+   "record_id": "768469b8-d14e-4d9d-a23a-c6f011198490",
+   "before": null,
+   "after": {
+    "loginId": "T456808"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.186Z"
+  },
+  {
+   "id": 8,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "issue",
+   "table_name": "attempts",
+   "record_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "before": null,
+   "after": {
+    "testId": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+    "studentId": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.186Z"
+  },
+  {
+   "id": 9,
+   "actor_id": "768469b8-d14e-4d9d-a23a-c6f011198490",
+   "action": "generate",
+   "table_name": "diagnoses",
+   "record_id": "5a46d62f-11b2-4a54-896b-f12ba5339c43",
+   "before": null,
+   "after": {
+    "percent": 95,
+    "version": 1,
+    "attemptId": "b468b98f-7f11-4dcc-b042-773640379052",
+    "recommendedClassId": "7430a574-2f67-4aa9-b2cb-9952198f4968"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.773Z"
+  },
+  {
+   "id": 10,
+   "actor_id": "768469b8-d14e-4d9d-a23a-c6f011198490",
+   "action": "submit",
+   "table_name": "attempts",
+   "record_id": "b468b98f-7f11-4dcc-b042-773640379052",
+   "before": null,
+   "after": {
+    "score": "95.00",
+    "reason": "student",
+    "status": "graded"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.773Z"
+  },
+  {
+   "id": 11,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_test_account",
+   "table_name": "profiles",
+   "record_id": "0bec8575-f094-42b9-af16-fdb116cdd165",
+   "before": null,
+   "after": {
+    "loginId": "T129903"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.826Z"
+  },
+  {
+   "id": 12,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "issue",
+   "table_name": "attempts",
+   "record_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "before": null,
+   "after": {
+    "testId": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+    "studentId": "a3cc49b3-2ead-44f3-8b5a-2ec9e439d45b"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:39.826Z"
+  },
+  {
+   "id": 13,
+   "actor_id": "0bec8575-f094-42b9-af16-fdb116cdd165",
+   "action": "generate",
+   "table_name": "diagnoses",
+   "record_id": "cecb627e-b452-4766-8047-091a8f3f6f8e",
+   "before": null,
+   "after": {
+    "percent": 70,
+    "version": 1,
+    "attemptId": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+    "recommendedClassId": "649dbdc2-d473-47dd-884b-cee82ccec71d"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:40.265Z"
+  },
+  {
+   "id": 14,
+   "actor_id": "0bec8575-f094-42b9-af16-fdb116cdd165",
+   "action": "submit",
+   "table_name": "attempts",
+   "record_id": "81721a7b-d8f1-455b-bf66-8ecc5cff8373",
+   "before": null,
+   "after": {
+    "score": "70.00",
+    "reason": "student",
+    "status": "graded"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:40.265Z"
+  },
+  {
+   "id": 15,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_test_account",
+   "table_name": "profiles",
+   "record_id": "26eebb2b-153e-45cf-a5bb-4fc90b1cd2fc",
+   "before": null,
+   "after": {
+    "loginId": "T649491"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:40.294Z"
+  },
+  {
+   "id": 16,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "issue",
+   "table_name": "attempts",
+   "record_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "before": null,
+   "after": {
+    "testId": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+    "studentId": "720cb744-1bd0-449d-becf-f5605970cc63"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:40.294Z"
+  },
+  {
+   "id": 17,
+   "actor_id": "26eebb2b-153e-45cf-a5bb-4fc90b1cd2fc",
+   "action": "generate",
+   "table_name": "diagnoses",
+   "record_id": "30d7851e-a4ce-4c9e-bd5b-6ce5550b5f4d",
+   "before": null,
+   "after": {
+    "percent": 45,
+    "version": 1,
+    "attemptId": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+    "recommendedClassId": "7430a574-2f67-4aa9-b2cb-9952198f4968"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:40.697Z"
+  },
+  {
+   "id": 18,
+   "actor_id": "26eebb2b-153e-45cf-a5bb-4fc90b1cd2fc",
+   "action": "submit",
+   "table_name": "attempts",
+   "record_id": "e4f704ba-6e8a-477a-993b-0e623dcf82ee",
+   "before": null,
+   "after": {
+    "score": "45.00",
+    "reason": "student",
+    "status": "graded"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:40.697Z"
+  },
+  {
+   "id": 19,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_test_account",
+   "table_name": "profiles",
+   "record_id": "8eb24fe8-8da7-415b-af25-4becfa44b2fa",
+   "before": null,
+   "after": {
+    "loginId": "T559754"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:40.728Z"
+  },
+  {
+   "id": 20,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "issue",
+   "table_name": "attempts",
+   "record_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "before": null,
+   "after": {
+    "testId": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+    "studentId": "367f1057-a4a3-4aff-ab6a-b41755cb1bd9"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:40.728Z"
+  },
+  {
+   "id": 21,
+   "actor_id": "8eb24fe8-8da7-415b-af25-4becfa44b2fa",
+   "action": "generate",
+   "table_name": "diagnoses",
+   "record_id": "369571ea-af13-4042-a852-e9bc4693bc4f",
+   "before": null,
+   "after": {
+    "percent": 85,
+    "version": 1,
+    "attemptId": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+    "recommendedClassId": "2af5bc5d-85f1-47ab-a111-7e20db187c97"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.136Z"
+  },
+  {
+   "id": 22,
+   "actor_id": "8eb24fe8-8da7-415b-af25-4becfa44b2fa",
+   "action": "submit",
+   "table_name": "attempts",
+   "record_id": "610991ed-358c-4ae2-86b0-0e4fbdb5421b",
+   "before": null,
+   "after": {
+    "score": "85.00",
+    "reason": "student",
+    "status": "graded"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.136Z"
+  },
+  {
+   "id": 23,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_test_account",
+   "table_name": "profiles",
+   "record_id": "2592c1aa-7d46-4ec9-b12b-265df0a3a28d",
+   "before": null,
+   "after": {
+    "loginId": "T896637"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.164Z"
+  },
+  {
+   "id": 24,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "issue",
+   "table_name": "attempts",
+   "record_id": "d7b53dd4-4a0b-41a4-82e6-c57aecb74deb",
+   "before": null,
+   "after": {
+    "testId": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+    "studentId": "51ba12d7-8416-4e3d-8a35-1d7f3bb9f117"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.164Z"
+  },
+  {
+   "id": 25,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create_test_account",
+   "table_name": "profiles",
+   "record_id": "f0f726c1-d3b8-430d-96cb-41fe1691ad75",
+   "before": null,
+   "after": {
+    "loginId": "T661985"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.257Z"
+  },
+  {
+   "id": 26,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "status_change",
+   "table_name": "students",
+   "record_id": "c946b43c-57f8-4a08-b301-f1a0fd24c994",
+   "before": {
+    "status": "consulting"
+   },
+   "after": {
+    "status": "test_scheduled"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.257Z"
+  },
+  {
+   "id": 27,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "issue",
+   "table_name": "attempts",
+   "record_id": "13209a32-d6b3-4b7e-a3df-4b45e1ffb878",
+   "before": null,
+   "after": {
+    "testId": "9487fd9b-dcef-47ed-a89d-f526a4ad55cc",
+    "studentId": "c946b43c-57f8-4a08-b301-f1a0fd24c994"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.257Z"
+  },
+  {
+   "id": 28,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "update",
+   "table_name": "diagnoses",
+   "record_id": "5a46d62f-11b2-4a54-896b-f12ba5339c43",
+   "before": {
+    "narrative": null
+   },
+   "after": {
+    "narrative": "어휘·독해가 고르게 안정적이고 문법 이해도도 높습니다. 한 단계 위 반에서 심화 학습을 권합니다."
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.580Z"
+  },
+  {
+   "id": 29,
+   "actor_id": "da62db26-1788-4961-b850-49441c4c6874",
+   "action": "approve",
+   "table_name": "diagnoses",
+   "record_id": "5a46d62f-11b2-4a54-896b-f12ba5339c43",
+   "before": {
+    "status": "draft"
+   },
+   "after": {
+    "status": "approved"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.603Z"
+  },
+  {
+   "id": 30,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "update",
+   "table_name": "diagnoses",
+   "record_id": "cecb627e-b452-4766-8047-091a8f3f6f8e",
+   "before": {
+    "narrative": null
+   },
+   "after": {
+    "narrative": "기본 어휘는 잘 알고 있으나 시제·준동사 문법에서 실수가 있습니다. 문법 보강 위주로 수업을 권합니다."
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.614Z"
+  },
+  {
+   "id": 31,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create",
+   "table_name": "consult_appointments",
+   "record_id": "0dc0c408-a0d3-42c1-9c47-73032cbd3362",
+   "before": null,
+   "after": {
+    "title": "조수아 상담",
+    "startsAt": "2026-12-30T07:00Z"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.647Z"
+  },
+  {
+   "id": 32,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "status_change",
+   "table_name": "inquiries",
+   "record_id": "a94d2c21-5964-4970-8f1e-a8b425f19db4",
+   "before": {
+    "status": "contacted"
+   },
+   "after": {
+    "status": "scheduled"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.647Z"
+  },
+  {
+   "id": 33,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "create",
+   "table_name": "consult_appointments",
+   "record_id": "edbd3604-e97f-497b-9b23-7a1a89f02f92",
+   "before": null,
+   "after": {
+    "title": "신하은 상담",
+    "startsAt": "2026-12-31T08:00Z"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.694Z"
+  },
+  {
+   "id": 34,
+   "actor_id": "915921ca-3555-494a-9e57-5d056ecb44ea",
+   "action": "status_change",
+   "table_name": "inquiries",
+   "record_id": "a796f818-b0c3-4c95-80e0-3952f6861131",
+   "before": {
+    "status": "received"
+   },
+   "after": {
+    "status": "scheduled"
+   },
+   "ip": null,
+   "created_at": "2026-12-29T09:54:41.694Z"
+  }
+ ]
+}

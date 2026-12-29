@@ -1,0 +1,45 @@
+# main 에 푸시하면 화면을 시연 모드(VITE_DEMO=1, 백엔드 없이 예시 데이터)로 빌드해서 Vercel 에 올린다 (백엔드는 배포하지 않음)
+# 필요한 Secrets: VERCEL_API (토큰) · VERCEL_ID (팀 ID)
+name: deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: deploy
+
+env:
+  VERCEL_PROJECT: lms-tap
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://${{ env.VERCEL_PROJECT }}.vercel.app
+    env:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_API }}
+      VERCEL_SCOPE: ${{ secrets.VERCEL_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: 웹 빌드 (시연 모드)
+        working-directory: frontend
+        env:
+          VITE_DEMO: '1'
+        run: npm ci && npm run build && npm test
+      - name: 배포
+        run: |
+          # 폴더 이름이 Vercel 프로젝트 이름이 된다 (처음이면 만들고, 있으면 그 프로젝트에 올린다)
+          mkdir -p "$RUNNER_TEMP/$VERCEL_PROJECT"
+          cp -r frontend/dist/. frontend/vercel.json "$RUNNER_TEMP/$VERCEL_PROJECT/"
+          cd "$RUNNER_TEMP/$VERCEL_PROJECT"
+          npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN" --scope "$VERCEL_SCOPE"

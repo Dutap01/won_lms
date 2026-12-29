@@ -1,0 +1,1575 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>화면명세서</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-system/css/common.css">
+  <script src="design-system/js/common.js"></script>
+</head>
+<body>
+<!--
+  화면 하나 = <section class="panel screen" data-tab="키" data-title="탭 이름" data-group="묶음">
+                <x-dc>화면 목업 + 명세 (템플릿)</x-dc><script type="text/x-dc">class Component …</script>
+              </section>
+  화면끼리 이동은 <a href="#키">. 렌더러·탭은 design-system/js/common.js
+-->
+<div class="shell">
+  <aside class="side">
+    <header class="top">
+      <span class="logo">A</span>
+      <div><h1>won_lms<br>화면명세서</h1><p>왼쪽 목업은 직접 눌러 볼 수 있습니다</p></div>
+    </header>
+    <div class="tabs" aria-orientation="vertical" aria-label="화면 목록" id="tabs"></div>
+    <a class="foot" href="스타일가이드.html">스타일가이드 보기 →</a>
+    <p class="src">주황 번호 = 오른쪽 명세 번호 · 데이터는 모두 예시</p>
+  </aside>
+
+  <main class="page">
+<section class="panel screen" data-tab="overview" data-title="00 개요" data-group="개요">
+<x-dc>
+<div style="width: 1440px; height: 1240px; box-sizing: border-box; padding: 56px 64px; background: #f7f8f6; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; display: flex; flex-direction: column; gap: 32px">
+  <header style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
+    <div>
+      <p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #2e7d32; letter-spacing: 0.08em">SCREEN SPECIFICATION · v1</p>
+      <h1 style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.02em">won_lms 화면명세서</h1>
+      <p style="margin: 8px 0 0; font-size: 15px; color: #5f6862">중등 영어학원 LMS — 상담 접수부터 레벨테스트·진단서·반 배정·리포트까지. 2026-11-22 dev 브랜치 코드 기준.</p>
+    </div>
+    <div style="display: flex; gap: 8px; font-size: 13px">
+      <span style="display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; border-radius: 999px; background: #eef7ee; color: #2e7d32; font-weight: 700">● 구현됨 {{doneCount}}</span>
+      <span style="display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; border-radius: 999px; background: #f0f2ee; color: #5f6862; font-weight: 700">○ 예정 {{todoCount}}</span>
+    </div>
+  </header>
+
+  <div style="display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 24px; flex: 1; min-height: 0">
+    <section style="background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgb(20 40 20 / 0.04), 0 1px 3px rgb(20 40 20 / 0.05); padding: 24px; display: flex; flex-direction: column; min-height: 0">
+      <h2 style="margin: 0 0 4px; font-size: 18px; font-weight: 800">화면 목록</h2>
+      <p style="margin: 0 0 16px; font-size: 12.5px; color: #5f6862">ID 규칙: PUB 외부 · COM 공용 · STU 학생 · TCH 강사 · ADM 대표·관리자. 대표는 모든 화면에 접근한다.</p>
+      <div style="display: grid; grid-template-columns: 76px minmax(0, 1.1fr) minmax(0, 1.2fr) 110px 92px; font-size: 12.5px; border-top: 1px solid #eceeea">
+        <div style="padding: 8px 6px; font-size: 11px; font-weight: 700; color: #5f6862; border-bottom: 1px solid #eceeea; background: #f7f8f6">ID</div>
+        <div style="padding: 8px 6px; font-size: 11px; font-weight: 700; color: #5f6862; border-bottom: 1px solid #eceeea; background: #f7f8f6">화면</div>
+        <div style="padding: 8px 6px; font-size: 11px; font-weight: 700; color: #5f6862; border-bottom: 1px solid #eceeea; background: #f7f8f6">경로</div>
+        <div style="padding: 8px 6px; font-size: 11px; font-weight: 700; color: #5f6862; border-bottom: 1px solid #eceeea; background: #f7f8f6">사용자</div>
+        <div style="padding: 8px 6px; font-size: 11px; font-weight: 700; color: #5f6862; border-bottom: 1px solid #eceeea; background: #f7f8f6">상태</div>
+        <sc-for list="{{screens}}" as="s" hint-placeholder-count="33">
+          <div style="padding: 5px 6px; border-bottom: 1px solid #f0f2ee; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; color: #5f6862">{{s.id}}</div>
+          <div style="padding: 5px 6px; border-bottom: 1px solid #f0f2ee; font-weight: 700">{{s.name}}</div>
+          <div style="padding: 5px 6px; border-bottom: 1px solid #f0f2ee; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; color: #1e3a5f">{{s.path}}</div>
+          <div style="padding: 5px 6px; border-bottom: 1px solid #f0f2ee; color: #3d4540">{{s.who}}</div>
+          <div style="padding: 5px 6px; border-bottom: 1px solid #f0f2ee">
+            <sc-if value="{{s.done}}" hint-placeholder-val="{{ true }}"><span style="display: inline-flex; height: 20px; align-items: center; padding: 0 8px; border-radius: 999px; background: #eef7ee; color: #2e7d32; font-size: 11px; font-weight: 700">{{s.state}}</span></sc-if>
+            <sc-if value="{{s.todo}}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; height: 20px; align-items: center; padding: 0 8px; border-radius: 999px; background: #f0f2ee; color: #5f6862; font-size: 11px; font-weight: 700">{{s.state}}</span></sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
+      <section style="background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgb(20 40 20 / 0.04), 0 1px 3px rgb(20 40 20 / 0.05); padding: 24px">
+        <h2 style="margin: 0 0 14px; font-size: 18px; font-weight: 800">사용자 · 권한</h2>
+        <div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); row-gap: 10px; column-gap: 12px; font-size: 13px">
+          <b>대표 owner</b><span style="color: #3d4540">모든 화면. 반 구성·반 배정·진단서 승인·계정 관리는 대표만.</span>
+          <b>관리자 counselor</b><span style="color: #3d4540">/admin/** 운영 화면. 반 구성은 조회만, 진단서는 문구 수정까지.</span>
+          <b>강사 teacher</b><span style="color: #3d4540">/t/** 수업 화면 (내 시간표 외 4주차 예정).</span>
+          <b>학생 student</b><span style="color: #3d4540">/s/** 본인 화면. 학생 코드(S-0001)로 로그인.</span>
+          <b>레벨테스트 계정</b><span style="color: #3d4540">test_taker. /s/test 응시만. 발급 후 30분(설정값) 지나면 로그인 불가.</span>
+          <b>외부 · 학부모</b><span style="color: #3d4540">로그인 없음. 신청서, 강의 소개, 리포트 링크(/r/토큰).</span>
+        </div>
+      </section>
+
+      <section style="background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgb(20 40 20 / 0.04), 0 1px 3px rgb(20 40 20 / 0.05); padding: 24px">
+        <h2 style="margin: 0 0 14px; font-size: 18px; font-weight: 800">공통 레이아웃 (로그인 후)</h2>
+        <div style="display: flex; gap: 16px; align-items: flex-start">
+          <div aria-hidden="true" style="width: 150px; height: 104px; flex-shrink: 0; border-radius: 10px; background: #4caf50; display: flex; padding: 6px; box-sizing: border-box; gap: 6px">
+            <div style="width: 30px; display: flex; flex-direction: column; gap: 4px; padding-top: 4px">
+              <span style="height: 8px; border-radius: 4px; background: #fff"></span>
+              <span style="height: 4px; border-radius: 2px; background: rgb(255 255 255 / 0.5)"></span>
+              <span style="height: 4px; border-radius: 2px; background: rgb(255 255 255 / 0.5)"></span>
+              <span style="height: 4px; border-radius: 2px; background: rgb(255 255 255 / 0.5)"></span>
+            </div>
+            <div style="flex: 1; border-radius: 8px; background: #f7f8f6"></div>
+          </div>
+          <ul style="margin: 0; padding-left: 18px; font-size: 12.5px; line-height: 1.65; color: #3d4540">
+            <li>초록 프레임 + 왼쪽 사이드바(220px, 1024px 미만 자동 접힘 76px) + 오른쪽 둥근 패널(반경 28px).</li>
+            <li>패널 상단 Topbar: 화면 제목 26px ExtraBold, 부제(날짜·건수), 대표·관리자는 학생 빠른 검색.</li>
+            <li>사이드바: 역할별 메뉴 섹션(운영·리포트·수업·학습·설정), 빨간 숫자 배지, 하단 사용자·로그아웃.</li>
+            <li>목록 화면: 검색·필터 카드 → 표 카드 → 페이지 이동(20건). 필터·페이지는 URL 쿼리에 남는다.</li>
+            <li>모든 데이터 영역: 로딩(스켈레톤) · 빈 상태(아이콘+안내) · 오류(빨간 문구) 3가지를 갖는다.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section style="background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgb(20 40 20 / 0.04), 0 1px 3px rgb(20 40 20 / 0.05); padding: 24px">
+        <h2 style="margin: 0 0 14px; font-size: 18px; font-weight: 800">상태값 표기</h2>
+        <div style="display: flex; flex-direction: column; gap: 12px; font-size: 12px">
+          <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap">
+            <b style="width: 52px; font-size: 12.5px">접수</b>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #fdecec; color: #c62828; font-weight: 700">접수</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #fef3dc; color: #a16207; font-weight: 700">연락완료</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #eef4fd; color: #1e3a5f; font-weight: 700">예약확정</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #eef7ee; color: #2e7d32; font-weight: 700">완료</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #f0f2ee; color: #5f6862; font-weight: 700">취소</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap">
+            <b style="width: 52px; font-size: 12.5px">학생</b>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #eef4fd; color: #1e3a5f; font-weight: 700">상담중</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #f3effe; color: #6d3fd6; font-weight: 700">테스트예정</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #eef7ee; color: #2e7d32; font-weight: 700">재원</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #fef3dc; color: #a16207; font-weight: 700">휴원</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #f0f2ee; color: #5f6862; font-weight: 700">퇴원</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap">
+            <b style="width: 52px; font-size: 12.5px">종류</b>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #eef7ee; color: #2e7d32; font-weight: 700">상담</span>
+            <span style="height: 22px; display: inline-flex; align-items: center; padding: 0 10px; border-radius: 999px; background: #f3effe; color: #6d3fd6; font-weight: 700">레벨테스트</span>
+          </div>
+          <p style="margin: 4px 0 0; color: #5f6862; line-height: 1.6">화면 ①②③ 번호 = 오른쪽 명세 항목. 목업 데이터는 예시이며 실제 학생 정보가 아니다.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1240}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var rows = [
+      ['PUB-01', '상담·레벨테스트 신청', '/apply/consult · /apply/level-test', '외부(학부모)', '구현됨'],
+      ['PUB-02', '강의 소개', '/curriculum · /curriculum/{slug}', '외부', '구현됨'],
+      ['PUB-03', '학부모 리포트 열람', '/r/{token}', '학부모', '예정 5주차'],
+      ['COM-01', '로그인', '/login', '전체', '구현됨'],
+      ['STU-01', '레벨테스트 목록', '/s/test', '학생·테스트계정', '구현됨'],
+      ['STU-02', '레벨테스트 응시', '/s/test/{attemptId}', '학생·테스트계정', '구현됨'],
+      ['STU-03', '내 시간표', '/s/timetable', '학생', '구현됨'],
+      ['STU-04', '내 숙제 · 숙제 풀기', '/s/homework(/{id})', '학생', '예정 4주차'],
+      ['STU-05', '선생님께 질문', '/s/messages(/{threadId})', '학생', '예정 4주차'],
+      ['TCH-01', '내 시간표', '/t/timetable', '강사', '구현됨'],
+      ['TCH-02', '강사 대시보드', '/t/dashboard', '강사', '예정 5주차'],
+      ['TCH-03', '출석부', '/t/attendance(/{classId})', '강사', '예정 4주차'],
+      ['TCH-04', '보충 숙제 · 제출 현황', '/t/homework(/{setId})', '강사', '예정 4주차'],
+      ['TCH-05', '오답 피드백 검수', '/t/feedback', '강사', '예정 4주차'],
+      ['TCH-06', '학생 질문', '/t/messages(/{threadId})', '강사', '예정 4주차'],
+      ['ADM-01', '대시보드', '/admin', '대표·관리자', '구현됨 (목업 데이터)'],
+      ['ADM-02', '상담·테스트 접수', '/admin/inquiries', '대표·관리자', '구현됨'],
+      ['ADM-03', '접수 상세', '/admin/inquiries/{id}', '대표·관리자', '구현됨'],
+      ['ADM-04', '상담 달력', '/admin/consult-calendar', '대표·관리자', '구현됨'],
+      ['ADM-05', '학생 목록', '/admin/students', '대표·관리자', '구현됨'],
+      ['ADM-06', '학생 상세 (타임라인)', '/admin/students/{id}', '대표·관리자', '구현됨'],
+      ['ADM-07', '시간표 조회', '/admin/timetables', '대표·관리자', '구현됨'],
+      ['ADM-08', '반 구성', '/admin/classes', '대표(관리자 조회)', '구현됨'],
+      ['ADM-09', '레벨테스트 결과 · 채점', '/admin/level-tests(/{id})', '대표·관리자', '구현됨'],
+      ['ADM-10', '진단서', '/admin/diagnoses/{id}', '대표·관리자', '구현됨'],
+      ['ADM-11', '발송 이력', '/admin/notifications', '대표·관리자', '구현됨'],
+      ['ADM-12', '레벨테스트 설정', '/admin/settings/level-test', '대표·관리자', '구현됨'],
+      ['ADM-13', '반 배정', '/admin/placement', '대표', '예정 3주차'],
+      ['ADM-14', '리포트 승인 · 상세', '/admin/reports(/{id})', '대표·관리자', '예정 5주차'],
+      ['ADM-15', '리포트 일정', '/admin/report-schedules', '대표·관리자', '예정 5주차'],
+      ['ADM-16', 'AI 처리 이력', '/admin/ai-jobs', '대표', '예정 3주차'],
+      ['ADM-17', '계정 · 권한', '/admin/settings/users', '대표', '예정'],
+      ['ADM-18', '룰 · 프롬프트', '/admin/settings/rules', '대표', '예정 P1']
+    ];
+    var screens = rows.map(function (r) {
+      var done = r[4].indexOf('구현') === 0;
+      return { id: r[0], name: r[1], path: r[2], who: r[3], state: r[4], done: done, todo: !done };
+    });
+    var doneCount = screens.filter(function (s) { return s.done; }).length;
+    return { screens: screens, doneCount: doneCount, todoCount: screens.length - doneCount };
+  }
+}
+</script>
+</section>
+
+<section class="panel screen" data-tab="Apply" data-title="PUB-01 신청" data-group="공개·공통" hidden>
+<x-dc>
+<div style="width: 960px; height: 940px; display: flex; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; background: #fff">
+  <div style="width: 500px; flex-shrink: 0; background: #e9ece7; display: flex; align-items: center; justify-content: center">
+    <div style="position: relative; width: 390px; height: 844px; border-radius: 36px; background: #f7f8f6; box-shadow: 0 0 0 10px #1c2420; overflow: hidden; display: flex; flex-direction: column">
+      <div style="height: 52px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; background: #fff; border-bottom: 1px solid #eceeea">
+        <b style="font-size: 14px; color: #2e7d32">한빛 중등영어학원</b>
+        <div style="display: flex; gap: 4px" role="group" aria-label="신청 종류">
+          <sc-for list="{{types}}" as="t" hint-placeholder-count="2">
+            <button type="button" aria-pressed="{{t.active}}" onClick="{{t.pick}}" style="height: 28px; border: 0; border-radius: 999px; padding: 0 10px; font: inherit; font-size: 11.5px; font-weight: 700; {{t.style}}">{{t.label}}</button>
+          </sc-for>
+        </div>
+      </div>
+      <div style="flex: 1; overflow-y: auto; padding: 18px 18px 24px">
+        <sc-if value="{{form}}" hint-placeholder-val="{{ true }}">
+          <h1 style="margin: 0; font-size: 22px; font-weight: 800">{{title}}</h1>
+          <p style="margin: 6px 0 16px; font-size: 13px; color: #5f6862">{{intro}}</p>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 14px; margin-bottom: 10px; display: flex; flex-direction: column; gap: 10px">
+            <span aria-hidden="true" style="position: absolute; left: -8px; top: -8px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span>
+            <b style="font-size: 13px">학생</b>
+            <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">이름<input value="{{student}}" onChange="{{onStudent}}" style="height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 12px; font: inherit; font-size: 15px; font-weight: 400"></label>
+            <div style="display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 8px">
+              <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">학교<input placeholder="예: 한빛중" style="height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 12px; font: inherit; font-size: 15px; font-weight: 400"></label>
+              <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">학년<select style="height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 8px; font: inherit; font-size: 15px; font-weight: 400"><option>중1</option><option selected>중2</option><option>중3</option></select></label>
+            </div>
+          </section>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 14px; margin-bottom: 10px; display: flex; flex-direction: column; gap: 10px">
+            <span aria-hidden="true" style="position: absolute; left: -8px; top: -8px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span>
+            <b style="font-size: 13px">신청자 (학부모)</b>
+            <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">이름<input value="{{parent}}" onChange="{{onParent}}" style="height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 12px; font: inherit; font-size: 15px; font-weight: 400"></label>
+            <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">휴대폰 번호<input type="tel" value="{{phone}}" onChange="{{onPhone}}" placeholder="010-1234-5678" style="height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 12px; font: inherit; font-size: 15px; font-weight: 400"></label>
+          </section>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 14px; margin-bottom: 10px; display: flex; flex-direction: column; gap: 8px">
+            <span aria-hidden="true" style="position: absolute; left: -8px; top: -8px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span>
+            <b style="font-size: 13px">희망 일정 <span style="font-weight: 500; color: #5f6862">(최대 3개)</span></b>
+            <sc-for list="{{slots}}" as="s" hint-placeholder-count="1">
+              <div style="display: grid; grid-template-columns: minmax(0, 1fr) 96px 44px; gap: 6px">
+                <input type="date" value="{{s.date}}" aria-label="희망 날짜" style="height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 8px; font: inherit; font-size: 14px">
+                <select aria-label="희망 시간" style="height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 6px; font: inherit; font-size: 14px"><option>16:00</option><option>17:00</option><option>18:00</option></select>
+                <button type="button" aria-label="{{s.delLabel}}" disabled="{{s.only}}" onClick="{{s.del}}" style="height: 44px; border: 0; border-radius: 12px; background: #f0f2ee; font: inherit; font-size: 16px; color: #5f6862">×</button>
+              </div>
+            </sc-for>
+            <sc-if value="{{canAdd}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{addSlot}}" style="height: 40px; border: 1px dashed #b9dfba; border-radius: 12px; background: #fff; color: #2e7d32; font: inherit; font-size: 13px; font-weight: 700">＋ 일정 추가</button></sc-if>
+          </section>
+          <section style="background: #fff; border-radius: 16px; padding: 14px; margin-bottom: 10px">
+            <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">문의 내용 <span style="font-weight: 500; color: #5f6862">선택</span><textarea rows="3" placeholder="궁금한 점이나 학생의 현재 학습 상황을 적어 주세요." style="resize: none; border: 1px solid #eceeea; border-radius: 12px; padding: 10px 12px; font: inherit; font-size: 14px; font-weight: 400"></textarea></label>
+          </section>
+          <label style="position: relative; display: flex; gap: 8px; align-items: flex-start; font-size: 12.5px; margin: 4px 0 12px">
+            <span aria-hidden="true" style="position: absolute; left: -26px; top: -2px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span>
+            <input type="checkbox" checked="{{agree}}" onChange="{{onAgree}}" style="width: 20px; height: 20px; margin: 0; accent-color: #4caf50"><span><b style="color: #c62828">[필수]</b> 개인정보 수집·이용에 동의합니다 (이름, 연락처, 학교 · 상담 목적 · 1년 보관)</span>
+          </label>
+          <sc-if value="{{hasError}}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 0 0 10px; padding: 10px 12px; border-radius: 12px; background: #fdecec; color: #c62828; font-size: 12.5px; font-weight: 600">{{error}}</p></sc-if>
+          <button type="button" onClick="{{submit}}" style="width: 100%; height: 50px; border: 0; border-radius: 14px; background: #4caf50; color: #fff; font: inherit; font-size: 16px; font-weight: 800">신청하기</button>
+        </sc-if>
+        <sc-if value="{{doneView}}" hint-placeholder-val="{{ false }}">
+          <div style="position: relative; margin-top: 60px; background: #fff; border-radius: 16px; padding: 36px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px">
+            <span aria-hidden="true" style="position: absolute; left: -8px; top: -8px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span>
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+            <h1 style="margin: 0; font-size: 20px; font-weight: 800">{{doneTitle}}</h1>
+            <p style="margin: 0; font-size: 13px; color: #5f6862">{{student}} 학생 · 희망 일정 {{slotSummary}}</p>
+            <p style="margin: 0; font-size: 13px">확인 후 {{phone}} 으로 연락드리겠습니다.</p>
+            <button type="button" onClick="{{restart}}" style="margin-top: 8px; height: 40px; border: 0; border-radius: 12px; padding: 0 16px; background: #f0f2ee; font: inherit; font-size: 13px; font-weight: 700">새로 신청하기</button>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </div>
+  <aside style="flex: 1; padding: 30px; box-sizing: border-box; border-left: 1px solid #eceeea; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px; line-height: 1.6">
+    <div>
+      <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 6px; background: #1c2420; color: #fff; font-size: 11px; font-weight: 800; font-family: ui-monospace, Menlo, monospace">PUB-01</span>
+      <h2 style="margin: 8px 0 2px; font-size: 22px; font-weight: 800">상담 · 레벨테스트 신청</h2>
+      <p style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #1e3a5f">/apply/consult · /apply/level-test</p>
+    </div>
+    <dl style="margin: 0; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; background: #f7f8f6; border-radius: 12px">
+      <dt style="color: #5f6862">사용자</dt><dd style="margin: 0">외부 학부모 (로그인 없음, 모바일 우선)</dd>
+      <dt style="color: #5f6862">결과</dt><dd style="margin: 0">접수 1건 생성(상태 '접수') → ADM-02 목록·사이드바 배지에 나타남.</dd>
+      <dt style="color: #5f6862">API</dt><dd style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px">POST /api/public/inquiries</dd>
+    </dl>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span><span><b>학생</b> — 이름 필수, 학교·학년(초4~고3) 선택.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span><span><b>신청자</b> — 이름·휴대폰 필수. 번호 형식 검사('010-1234-5678').</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span><span><b>희망 일정</b> — 날짜+시간, 1~3개. 하나 남으면 삭제 불가. 추가 시 마지막 날짜를 복사.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span><span><b>개인정보 동의</b> — 필수. 미동의 시 '개인정보 수집·이용에 동의해야 신청할 수 있습니다.'</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span><span><b>완료</b> — '○○ 신청이 접수되었습니다', 학생·희망 일정 요약, 연락 안내, '새로 신청하기'.</span></li>
+    </ol>
+    <div style="padding: 12px 14px; border: 1px dashed #d9ddd6; border-radius: 12px">
+      <b style="display: block; margin-bottom: 4px">종류별 차이</b>
+      제목·안내 문구만 다르다. 상담: '학습 상담을 원하시는 날짜와 시간…' / 레벨테스트: '레벨테스트 희망 일정을 남겨 주시면…'. 입력칸 높이 44px 이상, 글자 15px(모바일 확대 방지).
+    </div>
+    <p style="margin: 0; font-size: 11.5px; color: #5f6862">▶ 동작: 상단에서 상담/레벨테스트 전환, 일정 추가·삭제, 검증 오류, 완료 화면까지 동작. <a href="#Inquiries" style="font-weight: 700">운영 화면(ADM-02) 보기 →</a></p>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":960,"height":940}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { type: 'consult', student: '', parent: '', phone: '', agree: false, slots: ['2026-11-24'], error: '', done: false };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state;
+    var LABEL = { consult: '상담', level_test: '레벨테스트' };
+    var INTRO = { consult: '학습 상담을 원하시는 날짜와 시간을 남겨 주시면 확인 후 연락드립니다.', level_test: '레벨테스트 희망 일정을 남겨 주시면 확인 후 응시 안내를 드립니다.' };
+    var types = ['consult', 'level_test'].map(function (t) {
+      var active = st.type === t;
+      return { label: LABEL[t], active: active ? 'true' : 'false', style: active ? 'background: #4caf50; color: #fff' : 'background: #f0f2ee; color: #1c2420', pick: function () { self.setState({ type: t, done: false, error: '' }); } };
+    });
+    var slots = st.slots.map(function (d, i) {
+      return { date: d, delLabel: '희망 일정 ' + (i + 1) + ' 삭제', only: st.slots.length === 1, del: function () { self.setState({ slots: st.slots.filter(function (_, j) { return j !== i; }) }); } };
+    });
+    return {
+      types: types,
+      form: !st.done,
+      doneView: st.done,
+      title: LABEL[st.type] + ' 신청',
+      intro: INTRO[st.type],
+      student: st.student, parent: st.parent, phone: st.phone,
+      onStudent: function (e) { self.setState({ student: e.target.value }); },
+      onParent: function (e) { self.setState({ parent: e.target.value }); },
+      onPhone: function (e) { self.setState({ phone: e.target.value }); },
+      slots: slots,
+      canAdd: st.slots.length < 3,
+      addSlot: function () { self.setState({ slots: st.slots.concat([st.slots[st.slots.length - 1]]) }); },
+      agree: st.agree,
+      onAgree: function (e) { self.setState({ agree: e.target.checked }); },
+      hasError: !!st.error,
+      error: st.error,
+      submit: function () {
+        var err = '';
+        if (!st.student.trim()) err = '학생 이름을 입력하세요.';
+        else if (!st.parent.trim()) err = '신청자 이름을 입력하세요.';
+        else if (!/^01[016789]-?\d{3,4}-?\d{4}$/.test(st.phone.trim())) err = '휴대폰 번호를 정확히 입력하세요. (예: 010-1234-5678)';
+        else if (!st.agree) err = '개인정보 수집·이용에 동의해야 신청할 수 있습니다.';
+        self.setState({ error: err, done: !err });
+      },
+      doneTitle: LABEL[st.type] + ' 신청이 접수되었습니다',
+      slotSummary: st.slots.map(function (d) { return d.slice(5).replace('-', '/') + ' 16:00'; }).join(', '),
+      restart: function () { self.setState({ student: '', parent: '', phone: '', agree: false, slots: ['2026-11-24'], error: '', done: false }); }
+    };
+  }
+}
+</script>
+</section>
+
+<section class="panel screen" data-tab="Login" data-title="COM-01 로그인" data-group="공개·공통" hidden>
+<x-dc>
+<div style="width: 1200px; height: 940px; display: flex; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; background: #fff">
+  <div style="width: 740px; flex-shrink: 0; background: #1b4d1e; display: flex; align-items: center; justify-content: center">
+    <div style="position: relative; width: 380px; background: #fff; border-radius: 28px; padding: 32px; box-sizing: border-box; box-shadow: 0 6px 16px -4px rgb(20 40 20 / 0.3)">
+      <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span>
+      <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 26px">
+        <span style="width: 40px; height: 40px; border-radius: 50%; background: #4caf50; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800">A</span>
+        <div><h1 style="margin: 0; font-size: 18px; font-weight: 800">LMS 로그인</h1><p style="margin: 0; font-size: 12px; color: #5f6862">운영자는 아이디, 학생은 학생 코드로 로그인하세요</p></div>
+      </div>
+      <div style="position: relative; display: flex; flex-direction: column; gap: 14px">
+        <span aria-hidden="true" style="position: absolute; left: -42px; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span>
+        <label for="lg-id" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700">아이디 / 학생 코드
+          <input id="lg-id" value="{{id}}" onChange="{{onId}}" placeholder="예: S-0001, 레벨테스트는 T123456" autocomplete="username" style="height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 14px; font: inherit; font-size: 14px; font-weight: 400">
+        </label>
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <label for="lg-pw" style="font-size: 12px; font-weight: 700">비밀번호</label>
+          <div style="position: relative">
+            <input id="lg-pw" type="{{pwType}}" value="{{pw}}" onChange="{{onPw}}" autocomplete="current-password" style="width: 100%; box-sizing: border-box; height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 48px 0 14px; font: inherit; font-size: 14px">
+            <button type="button" onClick="{{togglePw}}" aria-label="{{pwToggleLabel}}" style="position: absolute; right: 6px; top: 6px; width: 32px; height: 32px; border: 0; border-radius: 8px; background: #f0f2ee; font: inherit; font-size: 11px; font-weight: 700; color: #5f6862">{{pwToggleText}}</button>
+          </div>
+        </div>
+        <sc-if value="{{hasError}}" hint-placeholder-val="{{ false }}"><p role="alert" style="position: relative; margin: 0; padding: 10px 14px; border-radius: 12px; background: #fdecec; color: #c62828; font-size: 12px; font-weight: 600"><span aria-hidden="true" style="position: absolute; left: -42px; top: 6px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span>{{error}}</p></sc-if>
+        <sc-if value="{{notDone}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{submit}}" style="height: 44px; border: 0; border-radius: 12px; background: #4caf50; color: #fff; font: inherit; font-size: 14px; font-weight: 800">로그인</button></sc-if>
+        <sc-if value="{{done}}" hint-placeholder-val="{{ false }}"><a href="{{target}}" style="height: 44px; border-radius: 12px; background: #2e7d32; color: #fff; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center; text-decoration: none">{{doneText}}</a></sc-if>
+      </div>
+      <p style="margin: 20px 0 0; text-align: center; font-size: 11.5px; color: #5f6862">비밀번호를 잊었으면 학원에 문의하세요.</p>
+      <p style="margin: 6px 0 0; text-align: center"><a href="#Apply" style="font-size: 11.5px; font-weight: 700">← 처음 화면으로</a></p>
+    </div>
+  </div>
+  <aside style="flex: 1; padding: 30px; box-sizing: border-box; border-left: 1px solid #eceeea; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px; line-height: 1.6">
+    <div>
+      <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 6px; background: #1c2420; color: #fff; font-size: 11px; font-weight: 800; font-family: ui-monospace, Menlo, monospace">COM-01</span>
+      <h2 style="margin: 8px 0 2px; font-size: 22px; font-weight: 800">로그인</h2>
+      <p style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #1e3a5f">/login?next=</p>
+    </div>
+    <dl style="margin: 0; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; background: #f7f8f6; border-radius: 12px">
+      <dt style="color: #5f6862">사용자</dt><dd style="margin: 0">전체 (대표·관리자·강사·학생·레벨테스트 계정)</dd>
+      <dt style="color: #5f6862">API</dt><dd style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px">POST /api/auth/login (세션 쿠키)</dd>
+    </dl>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span><span><b>로그인 카드</b> — 진한 초록 바탕 가운데 흰 카드(최대 384px). 이미 로그인돼 있으면 역할별 첫 화면으로 바로 이동.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span><span><b>입력</b> — 아이디(자동 포커스), 비밀번호 + 보기/숨기기. Enter로 제출, 제출 중 버튼에 스피너.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span><span><b>오류</b> — 빈 값: '아이디와 비밀번호를 입력하세요.' · 401: 서버 문구 또는 '아이디 또는 비밀번호가 올바르지 않습니다.' · 그 외: '로그인 중 오류가 발생했습니다…'. 레벨테스트 계정 시간이 끝나 끊겼으면 그 사유를 처음부터 보여준다.</span></li>
+    </ol>
+    <div style="padding: 12px 14px; border: 1px dashed #d9ddd6; border-radius: 12px">
+      <b style="display: block; margin-bottom: 4px">로그인 후 이동</b>
+      ?next= 가 내부 경로면 그곳으로. 아니면 역할별 첫 화면 — 대표·관리자 /admin · 강사 /t/timetable · 학생·레벨테스트 계정 /s/test.
+    </div>
+    <p style="margin: 0; font-size: 11.5px; color: #5f6862">▶ 동작: S-로 시작하면 학생, T로 시작하면 레벨테스트 계정, 그 외는 운영자로 로그인한다. 비밀번호 'wrong' 은 401 오류 예시.</p>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":940}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { id: '', pw: '', show: false, error: '', done: false };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state;
+    var id = st.id.trim().toUpperCase();
+    var isStudent = id.indexOf('S-') === 0;
+    var isTaker = /^T\d/.test(id);
+    var target = isStudent || isTaker ? '#TakeTest' : '#Inquiries';
+    var doneText = isStudent ? '학생 · 레벨테스트 화면으로 →' : isTaker ? '레벨테스트 계정 · 응시 화면으로 →' : '운영자 · 운영 화면으로 →';
+    return {
+      id: st.id,
+      pw: st.pw,
+      onId: function (e) { self.setState({ id: e.target.value, done: false }); },
+      onPw: function (e) { self.setState({ pw: e.target.value, done: false }); },
+      pwType: st.show ? 'text' : 'password',
+      pwToggleLabel: st.show ? '비밀번호 숨기기' : '비밀번호 보기',
+      pwToggleText: st.show ? '숨김' : '보기',
+      togglePw: function () { self.setState({ show: !st.show }); },
+      hasError: !!st.error,
+      error: st.error,
+      notDone: !st.done,
+      done: st.done,
+      target: target,
+      doneText: doneText,
+      submit: function () {
+        if (!st.id.trim() || !st.pw) { self.setState({ error: '아이디와 비밀번호를 입력하세요.' }); return; }
+        if (st.pw === 'wrong') { self.setState({ error: '아이디 또는 비밀번호가 올바르지 않습니다.' }); return; }
+        self.setState({ error: '', done: true });
+      }
+    };
+  }
+}
+</script>
+</section>
+
+<section class="panel screen" data-tab="TakeTest" data-title="STU-02 응시" data-group="학생" hidden>
+<x-dc>
+<div style="width: 1440px; height: 940px; display: flex; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; background: #fff">
+  <div style="position: relative; width: 980px; flex-shrink: 0; display: flex; padding: 12px 12px 12px 0; box-sizing: border-box; background: linear-gradient(160deg, #57b85b 0%, #4caf50 45%, #3f9a43 100%)">
+    <nav aria-label="주 메뉴" class="nav" style="width: 76px; flex-shrink: 0; padding: 10px 0; box-sizing: border-box; color: #fff; display: flex; flex-direction: column; align-items: center; gap: 14px; font-size: 10.5px">
+      <span style="width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #2e7d32; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">A</span>
+      <span style="width: 24px; height: 1px; background: rgb(255 255 255 / 0.3)"></span>
+      <span style="width: 44px; height: 40px; border-radius: 999px; background: #fff; color: #2e7d32; display: flex; align-items: center; justify-content: center; font-weight: 800">테스트</span>
+      <span style="padding: 8px 0">시간표</span>
+      <span style="padding: 8px 0">숙제</span>
+      <span style="padding: 8px 0">질문</span>
+      <a href="#Login" style="margin-top: auto; padding: 8px 0">로그아웃</a>
+    </nav>
+    <main style="flex: 1; min-width: 0; background: #f7f8f6; border-radius: 24px; padding: 22px 0; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column">
+      <div style="width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; flex: 1; min-height: 0">
+        <sc-if value="{{intro}}" hint-placeholder-val="{{ true }}">
+          <section style="position: relative; margin-top: 70px; background: #fff; border-radius: 16px; padding: 32px; text-align: center; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span>
+            <p style="margin: 0; font-size: 12px; font-weight: 700; color: #2e7d32">레벨테스트</p>
+            <h1 style="margin: 4px 0 0; font-size: 24px; font-weight: 800">중등 레벨테스트 A</h1>
+            <p style="margin: 6px 0 0; font-size: 13px; color: #5f6862">5문항 · 제한 시간 30분</p>
+            <ul style="margin: 22px auto; padding: 0; list-style: none; max-width: 360px; text-align: left; font-size: 13.5px; display: flex; flex-direction: column; gap: 8px">
+              <li>✓ 답은 고르거나 쓰는 즉시 자동으로 저장됩니다.</li>
+              <li>✓ 시작하면 시간이 흐르고, 시간이 끝나면 자동으로 제출됩니다.</li>
+              <li>✓ 모르는 문제는 비워 두고 넘어가도 됩니다.</li>
+              <li>✓ 제출한 뒤에는 답을 고칠 수 없습니다.</li>
+            </ul>
+            <button type="button" onClick="{{start}}" style="width: 360px; height: 48px; border: 0; border-radius: 12px; background: #4caf50; color: #fff; font: inherit; font-size: 16px; font-weight: 800">시작하기</button>
+          </section>
+        </sc-if>
+
+        <sc-if value="{{testing}}" hint-placeholder-val="{{ false }}">
+          <div style="position: relative; background: #fff; border-radius: 16px; padding: 12px 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span>
+            <div style="display: flex; align-items: center; gap: 12px">
+              <div style="flex: 1"><b style="font-size: 14px">중등 레벨테스트 A</b><p style="margin: 0; font-size: 12px; color: #5f6862">푼 문항 {{answered}} / 5</p></div>
+              <span role="timer" aria-label="남은 시간" style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 999px; font-size: 14px; font-weight: 800; {{timerTone}}">⏱ {{remaining}}</span>
+              <button type="button" onClick="{{askSubmit}}" style="height: 38px; border: 0; border-radius: 12px; padding: 0 16px; background: #4caf50; color: #fff; font: inherit; font-size: 13px; font-weight: 800">제출</button>
+            </div>
+            <nav aria-label="문항 바로가기" style="display: flex; gap: 4px; margin-top: 10px">
+              <sc-for list="{{chips}}" as="c" hint-placeholder-count="5">
+                <span style="width: 28px; height: 28px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; {{c.style}}">{{c.n}}</span>
+              </sc-for>
+            </nav>
+            <sc-if value="{{warn}}" hint-placeholder-val="{{ false }}"><p style="margin: 8px 0 0; font-size: 12px; font-weight: 700; color: #c62828">5분 남았습니다. 시간이 끝나면 자동으로 제출됩니다.</p></sc-if>
+          </div>
+          <ol style="position: relative; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; flex: 1; min-height: 0">
+            <sc-for list="{{questions}}" as="q" hint-placeholder-count="5">
+              <li style="display: flex; flex-direction: column; gap: 8px">
+                <sc-if value="{{q.passage}}" hint-placeholder-val="{{ false }}"><div style="padding: 12px 16px; border: 1px solid #eceeea; border-radius: 16px; background: #f7f8f6; font-size: 14px; line-height: 1.7"><b style="display: block; font-size: 11.5px; color: #5f6862">다음 글을 읽고 물음에 답하시오.</b>Minji joined the school band last spring. At first she could barely read music, but she practiced every evening. By winter, she played a solo at the school concert.</div></sc-if>
+                <div style="position: relative; background: #fff; border-radius: 16px; padding: 14px 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+                  <div style="display: flex; justify-content: space-between; font-size: 11.5px; color: #5f6862; margin-bottom: 6px"><span><b style="color: #1c2420">{{q.n}}.</b> {{q.kind}}</span><span style="{{q.saveTone}}">{{q.saveText}}</span></div>
+                  <p style="margin: 0 0 10px; font-size: 14.5px; font-weight: 600">{{q.text}}</p>
+                  <sc-if value="{{q.isChoice}}" hint-placeholder-val="{{ true }}">
+                    <div role="radiogroup" aria-label="{{q.label}}" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px">
+                      <sc-for list="{{q.options}}" as="o" hint-placeholder-count="4">
+                        <button type="button" role="radio" aria-checked="{{o.checked}}" onClick="{{o.pick}}" style="text-align: left; min-height: 42px; padding: 8px 12px; border-radius: 12px; font: inherit; font-size: 13.5px; {{o.style}}">{{o.label}}</button>
+                      </sc-for>
+                    </div>
+                  </sc-if>
+                  <sc-if value="{{q.isText}}" hint-placeholder-val="{{ false }}">
+                    <input aria-label="{{q.label}}" value="{{q.value}}" onChange="{{q.onText}}" placeholder="답을 쓰세요" style="width: 100%; box-sizing: border-box; height: 44px; border: 1px solid #eceeea; border-radius: 12px; padding: 0 12px; font: inherit; font-size: 14px">
+                  </sc-if>
+                </div>
+              </li>
+            </sc-for>
+          </ol>
+        </sc-if>
+
+        <sc-if value="{{doneView}}" hint-placeholder-val="{{ false }}">
+          <section style="position: relative; margin-top: 90px; background: #fff; border-radius: 16px; padding: 40px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span>
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+            <h1 style="margin: 0; font-size: 20px; font-weight: 800">제출했습니다</h1>
+            <p style="margin: 0; font-size: 13px; color: #5f6862">중등 레벨테스트 A<br>수고했어요! 결과는 학원에서 안내해 드립니다.</p>
+            <button type="button" onClick="{{restart}}" style="margin-top: 6px; border: 0; background: none; font: inherit; font-size: 12px; font-weight: 700; color: #5f6862">← 레벨테스트 목록</button>
+          </section>
+        </sc-if>
+      </div>
+    </main>
+
+    <sc-if value="{{confirming}}" hint-placeholder-val="{{ false }}">
+      <div style="position: absolute; inset: 0; background: rgb(20 30 22 / 0.45); display: flex; align-items: center; justify-content: center">
+        <div role="alertdialog" aria-modal="true" aria-labelledby="tt-confirm" style="position: relative; width: 360px; background: #fff; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 20px 40px rgb(0 0 0 / 0.2)">
+          <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span>
+          <h2 id="tt-confirm" style="margin: 0; font-size: 16px; font-weight: 800">{{confirmText}}</h2>
+          <div style="display: flex; justify-content: flex-end; gap: 6px">
+            <button type="button" onClick="{{cancelSubmit}}" style="height: 38px; border: 0; border-radius: 10px; padding: 0 14px; background: none; color: #5f6862; font: inherit; font-size: 13px; font-weight: 700">취소</button>
+            <button type="button" onClick="{{doSubmit}}" style="height: 38px; border: 0; border-radius: 10px; padding: 0 16px; background: #4caf50; color: #fff; font: inherit; font-size: 13px; font-weight: 700">제출</button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+  </div>
+
+  <aside style="flex: 1; padding: 28px 30px; box-sizing: border-box; border-left: 1px solid #eceeea; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px; line-height: 1.6; overflow: hidden">
+    <div>
+      <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 6px; background: #1c2420; color: #fff; font-size: 11px; font-weight: 800; font-family: ui-monospace, Menlo, monospace">STU-02</span>
+      <h2 style="margin: 8px 0 2px; font-size: 22px; font-weight: 800">레벨테스트 응시</h2>
+      <p style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #1e3a5f">/s/test/{attemptId}</p>
+    </div>
+    <dl style="margin: 0; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; background: #f7f8f6; border-radius: 12px">
+      <dt style="color: #5f6862">사용자</dt><dd style="margin: 0">학생 · 레벨테스트 계정(본인 응시 하나만)</dd>
+      <dt style="color: #5f6862">목적</dt><dd style="margin: 0">학원에서 발급한 레벨테스트를 풀고 제출한다. 제출 즉시 객관식·단답형 자동채점.</dd>
+      <dt style="color: #5f6862">API</dt><dd style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px">POST /api/s/attempts/{id}/start · PUT /answers · POST /submit</dd>
+    </dl>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px">
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span><span><b>시작 전 안내</b> — 테스트명, 문항 수·제한 시간(없으면 '시간 제한 없음'), 안내 4줄, 시작하기.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span><span><b>상단 고정 바</b> — 푼 문항 수, 남은 시간(5분 이하 빨강 + 경고), 제출, 문항 바로가기(푼 문항 초록). 시간이 0이 되면 자동 제출.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span><span><b>제출 확인</b> — '제출할까요? 제출하면 답을 고칠 수 없습니다.' 안 푼 문항이 있으면 개수를 함께 알린다.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span><span><b>제출 완료</b> — 점수는 보여주지 않는다. '결과는 학원에서 안내해 드립니다.'</span></li>
+    </ol>
+    <div style="padding: 12px 14px; border: 1px dashed #d9ddd6; border-radius: 12px">
+      <b style="display: block; margin-bottom: 4px">문항 · 저장</b>
+      객관식(4지선다) · 단답형 · 서술형. 같은 지문을 쓰는 문항은 지문을 한 번만 보여준다. 답을 바꾸면 문항별로 '저장 중 → 저장됨', 실패 시 '저장 실패'.
+    </div>
+    <button type="button" onClick="{{toggleWarn}}" style="align-self: flex-start; height: 32px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 12px; background: #fff; font: inherit; font-size: 12px; font-weight: 700">목업: 남은 시간 {{warnToggleLabel}}</button>
+    <p style="margin: 0; font-size: 11.5px; color: #5f6862">▶ 동작: 시작 → 답 고르기·쓰기(바로가기·저장 표시 갱신) → 제출 확인 → 완료.</p>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { phase: 'intro', answers: {}, confirming: false, warn: false };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state;
+    var Q = [
+      { id: 1, kind: '객관식', text: 'Choose the word that best completes the sentence: "She ___ to school every day."', options: ['go', 'goes', 'going', 'gone'] },
+      { id: 2, kind: '객관식', text: '다음 중 과거형이 잘못 짝지어진 것은?', options: ['run – ran', 'buy – bought', 'teach – teached', 'write – wrote'] },
+      { id: 3, kind: '객관식', passage: true, text: 'What is the main idea of the passage?', options: ['Minji quit the band.', 'Practice helped Minji improve.', 'The concert was canceled.', 'Minji taught music.'] },
+      { id: 4, kind: '단답형', text: '윗글에서 Minji가 매일 저녁 한 일을 영어 한 단어로 쓰시오.' },
+      { id: 5, kind: '서술형', text: '주어진 단어를 모두 사용해 문장을 완성하시오. (since / has / Seoul / lived / he / 2020)' }
+    ];
+    var a = st.answers;
+    var setAns = function (id, v) { var n = Object.assign({}, a); n[id] = v; self.setState({ answers: n }); };
+    var answered = Q.filter(function (q) { return a[q.id] !== undefined && String(a[q.id]).trim() !== ''; }).length;
+    var questions = Q.map(function (q) {
+      var v = a[q.id];
+      var has = v !== undefined && String(v).trim() !== '';
+      return {
+        n: q.id, kind: q.kind, text: q.text, passage: !!q.passage, label: q.id + '번 답',
+        isChoice: !!q.options, isText: !q.options,
+        value: q.options ? '' : (v || ''),
+        onText: function (e) { setAns(q.id, e.target.value); },
+        saveText: has ? '✓ 저장됨' : '',
+        saveTone: 'color: #2e7d32; font-weight: 700',
+        options: (q.options || []).map(function (o, i) {
+          var checked = v === i;
+          return { label: '①②③④'.charAt(i) + ' ' + o, checked: checked ? 'true' : 'false', style: checked ? 'border: 2px solid #4caf50; background: #eef7ee; font-weight: 700' : 'border: 1px solid #eceeea; background: #fff', pick: function () { setAns(q.id, i); } };
+        })
+      };
+    });
+    var chips = Q.map(function (q) {
+      var has = a[q.id] !== undefined && String(a[q.id]).trim() !== '';
+      return { n: q.id, style: has ? 'background: #4caf50; color: #fff' : 'background: #f0f2ee; color: #5f6862' };
+    });
+    var left = 5 - answered;
+    return {
+      intro: st.phase === 'intro',
+      testing: st.phase === 'test',
+      doneView: st.phase === 'done',
+      start: function () { self.setState({ phase: 'test' }); },
+      answered: answered,
+      remaining: st.warn ? '4:52' : '27:41',
+      warn: st.warn,
+      timerTone: st.warn ? 'background: #fdecec; color: #c62828' : 'background: #f0f2ee; color: #1c2420',
+      chips: chips,
+      questions: questions,
+      confirming: st.confirming,
+      confirmText: left > 0 ? '안 푼 문항이 ' + left + '개 있습니다. 제출할까요? 제출하면 답을 고칠 수 없습니다.' : '제출할까요? 제출하면 답을 고칠 수 없습니다.',
+      askSubmit: function () { self.setState({ confirming: true }); },
+      cancelSubmit: function () { self.setState({ confirming: false }); },
+      doSubmit: function () { self.setState({ confirming: false, phase: 'done' }); },
+      restart: function () { self.setState({ phase: 'intro', answers: {}, warn: false }); },
+      toggleWarn: function () { self.setState({ warn: !st.warn }); },
+      warnToggleLabel: st.warn ? '원래대로' : '5분 이하로'
+    };
+  }
+}
+</script>
+</section>
+
+<section class="panel screen" data-tab="Inquiries" data-title="ADM-02 접수 목록" data-group="운영" hidden>
+<x-dc>
+<div style="width: 1440px; height: 940px; display: flex; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; background: #fff">
+  <div style="width: 980px; flex-shrink: 0; display: flex; padding: 12px 12px 12px 0; box-sizing: border-box; background: linear-gradient(160deg, #57b85b 0%, #4caf50 45%, #3f9a43 100%)">
+    <nav aria-label="주 메뉴" class="nav" style="width: 190px; flex-shrink: 0; padding: 10px 14px; box-sizing: border-box; color: #fff; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px">
+      <div style="display: flex; align-items: center; gap: 8px"><span style="width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #2e7d32; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">A</span><span><b style="display: block; font-size: 14px">LMS</b><span style="font-size: 10.5px">한빛 중등영어학원</span></span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">운영</span>
+        <span style="padding: 8px 10px; border-radius: 999px">대시보드</span>
+        <a href="#Inquiries" style="padding: 8px 10px; border-radius: 999px; background: #fff; color: #2e7d32; font-weight: 800; display: flex; justify-content: space-between">상담·테스트 접수 <span style="background: #ef4444; color: #fff; border-radius: 999px; padding: 0 6px; font-size: 10px; line-height: 17px">3</span></a>
+        <span style="padding: 8px 10px; border-radius: 999px">상담 달력</span>
+        <a href="#Students" style="padding: 8px 10px; border-radius: 999px">학생</a>
+        <span style="padding: 8px 10px; border-radius: 999px">시간표 조회</span>
+        <span style="padding: 8px 10px; border-radius: 999px">레벨테스트 결과</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">리포트</span>
+        <span style="padding: 8px 10px">리포트 승인</span>
+        <span style="padding: 8px 10px">발송 이력</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">설정</span>
+        <span style="padding: 8px 10px">반 구성</span>
+        <span style="padding: 8px 10px">레벨테스트 설정</span>
+      </div>
+      <a href="#Login" style="margin-top: auto; padding: 8px 10px; border-radius: 999px; border-top: 1px solid rgb(255 255 255 / 0.2)">대표 · 로그아웃</a>
+    </nav>
+    <main style="flex: 1; min-width: 0; background: #f7f8f6; border-radius: 24px; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+      <header style="position: relative; display: flex; justify-content: space-between; align-items: flex-end">
+        <span aria-hidden="true" style="position: absolute; left: -14px; top: -12px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span>
+        <div>
+          <h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em">상담·테스트 접수</h1>
+          <p style="margin: 4px 0 0; font-size: 11.5px; color: #5f6862">처리 대기 {{receivedCount}}건 · 예약확정 {{scheduledCount}}건</p>
+        </div>
+        <a href="#Students" style="height: 36px; width: 230px; border-radius: 999px; background: #fff; border: 1px solid #eceeea; font-size: 12px; color: #5f6862; display: flex; align-items: center; padding: 0 14px; box-sizing: border-box; text-decoration: none">학생 이름·코드 검색 후 Enter</a>
+      </header>
+
+      <section style="position: relative; background: #fff; border-radius: 16px; padding: 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06); display: flex; flex-direction: column; gap: 10px">
+        <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span>
+        <div style="display: flex; gap: 10px">
+          <label for="inq-q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">접수 검색</label>
+          <input id="inq-q" type="search" value="{{q}}" onChange="{{onSearch}}" placeholder="학생·신청자 이름, 학교, 연락처 뒷자리" style="flex: 1; height: 40px; box-sizing: border-box; border: 1px solid #eceeea; border-radius: 12px; padding: 0 14px; font: inherit; font-size: 13px">
+          <div style="display: flex; gap: 6px; align-items: center" role="group" aria-label="신청 종류">
+            <sc-for list="{{typeChips}}" as="c" hint-placeholder-count="3">
+              <button type="button" aria-pressed="{{c.active}}" onClick="{{c.pick}}" style="height: 32px; border: 0; border-radius: 999px; padding: 0 12px; font: inherit; font-size: 12px; font-weight: 700; {{c.style}}">{{c.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+        <div style="position: relative; display: flex; gap: 6px; flex-wrap: wrap" role="group" aria-label="처리 상태">
+          <span aria-hidden="true" style="position: absolute; left: -26px; top: 5px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span>
+          <sc-for list="{{statusChips}}" as="c" hint-placeholder-count="6">
+            <button type="button" aria-pressed="{{c.active}}" onClick="{{c.pick}}" style="height: 30px; border: 0; border-radius: 999px; padding: 0 12px; font: inherit; font-size: 12px; font-weight: 700; {{c.style}}">{{c.label}} <span style="opacity: 0.75">{{c.count}}</span></button>
+          </sc-for>
+        </div>
+      </section>
+
+      <section style="position: relative; background: #fff; border-radius: 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+        <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span>
+        <div style="display: grid; grid-template-columns: 80px 92px minmax(0, 1.3fr) minmax(0, 1.3fr) 120px 84px; font-size: 10.5px; font-weight: 700; color: #5f6862; background: #fafbf9; border-bottom: 1px solid #eceeea; border-radius: 16px 16px 0 0">
+          <div style="padding: 10px 16px">접수</div><div style="padding: 10px 8px">종류</div><div style="padding: 10px 8px">학생</div><div style="padding: 10px 8px">신청자 · 연락처</div><div style="padding: 10px 8px">희망 일정</div><div style="padding: 10px 16px">상태</div>
+        </div>
+        <sc-if value="{{empty}}" hint-placeholder-val="{{ false }}">
+          <div style="height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px">
+            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#858c87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"></path><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path></svg>
+            <b style="font-size: 13px">해당하는 접수가 없습니다</b>
+          </div>
+        </sc-if>
+        <sc-for list="{{pageRows}}" as="r" hint-placeholder-count="8">
+          <a href="#InquiryDetail" class="row" style="display: grid; grid-template-columns: 80px 92px minmax(0, 1.3fr) minmax(0, 1.3fr) 120px 84px; font-size: 12.5px; color: #1c2420; text-decoration: none; border-bottom: 1px solid #f0f2ee; align-items: center; min-height: 40px">
+            <span style="padding: 0 16px; font-size: 11.5px; color: #5f6862">{{r.when}}</span>
+            <span style="padding: 0 8px"><span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 999px; font-size: 11px; font-weight: 700; {{r.typeTone}}">{{r.typeLabel}}</span></span>
+            <span style="padding: 0 8px"><b>{{r.student}}</b> <span style="font-size: 11.5px; color: #5f6862">{{r.school}}</span></span>
+            <span style="padding: 0 8px">{{r.parent}} <span style="font-size: 11.5px; color: #5f6862">{{r.phone}}</span></span>
+            <span style="padding: 0 8px">{{r.slot}}</span>
+            <span style="padding: 0 16px"><span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 999px; font-size: 11px; font-weight: 700; {{r.tone}}">{{r.status}}</span></span>
+          </a>
+        </sc-for>
+        <div style="position: relative; display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; font-size: 11.5px; color: #5f6862">
+          <span aria-hidden="true" style="position: absolute; left: -10px; top: 8px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span>
+          <span>총 {{total}}건</span>
+          <span style="display: flex; gap: 6px; align-items: center">
+            <button type="button" aria-label="이전 페이지" disabled="{{prevDisabled}}" onClick="{{prev}}" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: #f0f2ee; font: inherit; font-size: 15px; color: #1c2420">‹</button>
+            <b style="color: #1c2420; min-width: 44px; text-align: center">{{pageLabel}}</b>
+            <button type="button" aria-label="다음 페이지" disabled="{{nextDisabled}}" onClick="{{next}}" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: #f0f2ee; font: inherit; font-size: 15px; color: #1c2420">›</button>
+          </span>
+        </div>
+      </section>
+      <p style="position: relative; margin: 0; font-size: 11.5px; color: #5f6862">
+        <span aria-hidden="true" style="position: absolute; left: -26px; top: -3px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">6</span>
+        학부모에게 보낼 신청서 주소: <a href="#Apply" style="font-weight: 700">/apply/consult ↗</a> · <a href="#Apply" style="font-weight: 700">/apply/level-test ↗</a>
+      </p>
+    </main>
+  </div>
+
+  <aside style="flex: 1; padding: 30px; box-sizing: border-box; border-left: 1px solid #eceeea; display: flex; flex-direction: column; gap: 16px; font-size: 12.5px; line-height: 1.6; overflow: hidden">
+    <div>
+      <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 6px; background: #1c2420; color: #fff; font-size: 11px; font-weight: 800; font-family: ui-monospace, Menlo, monospace">ADM-02</span>
+      <h2 style="margin: 8px 0 2px; font-size: 22px; font-weight: 800">상담·테스트 접수 목록</h2>
+      <p style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #1e3a5f">/admin/inquiries?q=&amp;status=&amp;type=&amp;page=</p>
+    </div>
+    <dl style="margin: 0; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; background: #f7f8f6; border-radius: 12px">
+      <dt style="color: #5f6862">사용자</dt><dd style="margin: 0">대표 · 관리자</dd>
+      <dt style="color: #5f6862">목적</dt><dd style="margin: 0">신청서(PUB-01)로 들어온 상담·레벨테스트 접수를 찾아 처리 단계별로 관리한다.</dd>
+      <dt style="color: #5f6862">API</dt><dd style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px">GET /api/admin/inquiries, /counts</dd>
+    </dl>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 11px">
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span><span><b>Topbar</b> — 부제 '처리 대기(접수) N건 · 예약확정 N건'. 우측 학생 빠른 검색(Enter → 학생 목록).</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span><span><b>검색 · 종류 필터</b> — 학생/신청자 이름, 학교, 연락처 뒷자리. 입력 후 디바운스 조회, 조회 중 스피너, 지우기(×). 종류: 전체/상담/레벨테스트.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span><span><b>상태 칩</b> — 전체·접수·연락완료·예약확정·완료·취소 + 건수(검색·종류 조건 반영). 선택 칩은 초록.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span><span><b>접수 표</b> — 접수(상대 시간), 종류, 학생(이름·학교·학년), 신청자·연락처, 첫 희망 일정('외 N'), 상태. 행 클릭 → 접수 상세(ADM-03).</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span><span><b>페이지</b> — 실제 20건씩(이 목업은 8건). 필터를 바꾸면 1페이지로. 필터·페이지는 URL 쿼리에 남는다.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">6</span><span><b>신청서 주소</b> — 학부모에게 보낼 공개 신청서 링크(새 탭).</span></li>
+    </ol>
+    <div style="padding: 12px 14px; border: 1px dashed #d9ddd6; border-radius: 12px">
+      <b style="display: block; margin-bottom: 4px">상태별 화면</b>
+      로딩: 회색 줄 8개 스켈레톤 · 빈 결과: 아이콘 + '해당하는 접수가 없습니다' · 오류: '접수 목록을 불러오지 못했습니다.' · 재조회 중엔 이전 결과를 60%로 흐리게 유지.
+    </div>
+    <p style="margin: 0; font-size: 11.5px; color: #5f6862">▶ 동작: 검색·칩·페이지가 동작하고, 행을 누르면 접수 상세로 이동한다.</p>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { q: '', status: '', type: '', page: 0 };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state;
+    var TONE = {
+      '접수': 'background: #fdecec; color: #c62828',
+      '연락완료': 'background: #fef3dc; color: #a16207',
+      '예약확정': 'background: #eef4fd; color: #1e3a5f',
+      '완료': 'background: #eef7ee; color: #2e7d32',
+      '취소': 'background: #f0f2ee; color: #5f6862'
+    };
+    var ON = 'background: #4caf50; color: #fff';
+    var OFF = 'background: #f0f2ee; color: #1c2420';
+    var data = [
+      ['10분 전', 'test', '김하늘', '○○중 · 중2', '김○○', '010-****-1234', '11/24 16:00', '접수'],
+      ['2시간 전', 'consult', '이서준', '○○중 · 중1', '이○○', '010-****-5521', '11/25 18:30', '접수'],
+      ['3시간 전', 'test', '오지호', '○○중 · 중2', '오○○', '010-****-6630', '11/24 17:00', '접수'],
+      ['어제', 'test', '박지우', '○○중 · 중3', '박○○', '010-****-0912', '11/23 14:00 외 1', '연락완료'],
+      ['어제', 'consult', '서유나', '○○중 · 중1', '서○○', '010-****-1180', '11/27 18:00', '연락완료'],
+      ['11/21', 'consult', '문시우', '○○초 · 초6', '문○○', '010-****-7742', '11/26 16:00', '연락완료'],
+      ['11/21', 'test', '신아린', '○○중 · 중2', '신○○', '010-****-9051', '11/25 15:00', '연락완료'],
+      ['어제', 'consult', '최민서', '○○초 · 초6', '최○○', '010-****-3307', '11/26 17:00', '예약확정'],
+      ['11/20', 'test', '정예린', '○○중 · 중2', '정○○', '010-****-7781', '11/22 15:00', '예약확정'],
+      ['11/20', 'test', '황준서', '○○중 · 중3', '황○○', '010-****-2214', '11/23 16:00', '예약확정'],
+      ['11/19', 'consult', '배수아', '○○중 · 중1', '배○○', '010-****-5509', '11/24 19:00', '예약확정'],
+      ['11/19', 'test', '조은우', '○○중 · 중2', '조○○', '010-****-3392', '11/24 14:00', '예약확정'],
+      ['11/19', 'consult', '강도윤', '○○중 · 중1', '강○○', '010-****-2290', '11/21 19:00', '완료'],
+      ['11/18', 'test', '윤서아', '○○중 · 중3', '윤○○', '010-****-4416', '11/20 16:30', '완료'],
+      ['11/16', 'test', '한지민', '○○중 · 중1', '한○○', '010-****-6127', '11/18 14:00', '완료'],
+      ['11/15', 'consult', '노하율', '○○중 · 중2', '노○○', '010-****-8820', '11/17 18:00', '완료'],
+      ['11/14', 'test', '권태윤', '○○중 · 중3', '권○○', '010-****-1043', '11/16 15:00', '완료'],
+      ['11/13', 'consult', '송다인', '○○초 · 초6', '송○○', '010-****-6677', '11/15 17:00', '완료'],
+      ['11/12', 'test', '유건우', '○○중 · 중1', '유○○', '010-****-3925', '11/14 16:00', '완료'],
+      ['11/11', 'consult', '전소율', '○○중 · 중2', '전○○', '010-****-4482', '11/13 19:00', '완료'],
+      ['11/10', 'test', '홍라온', '○○중 · 중3', '홍○○', '010-****-7319', '11/12 14:00', '완료'],
+      ['11/09', 'consult', '고은채', '○○중 · 중1', '고○○', '010-****-2058', '11/11 18:00', '완료'],
+      ['11/17', 'consult', '임하준', '○○중 · 중2', '임○○', '010-****-8803', '-', '취소'],
+      ['11/08', 'test', '남도현', '○○중 · 중2', '남○○', '010-****-6641', '-', '취소']
+    ];
+    var all = data.map(function (d) {
+      return { when: d[0], type: d[1], typeLabel: d[1] === 'test' ? '레벨테스트' : '상담', typeTone: d[1] === 'test' ? 'background: #f3effe; color: #6d3fd6' : 'background: #eef7ee; color: #2e7d32', student: d[2], school: d[3], parent: d[4], phone: d[5], slot: d[6], status: d[7], tone: TONE[d[7]] };
+    });
+    var q = st.q.trim();
+    var base = all.filter(function (r) {
+      if (st.type && r.type !== st.type) return false;
+      if (!q) return true;
+      return (r.student + r.school + r.parent + r.phone).indexOf(q) >= 0;
+    });
+    var count = function (s) { return base.filter(function (r) { return r.status === s; }).length; };
+    var rows = st.status ? base.filter(function (r) { return r.status === st.status; }) : base;
+    var SIZE = 8;
+    var pages = Math.max(1, Math.ceil(rows.length / SIZE));
+    var page = Math.min(st.page, pages - 1);
+    var set = function (patch) { return function () { self.setState(Object.assign({ page: 0 }, patch)); }; };
+    var typeChips = [['', '전체 종류'], ['consult', '상담'], ['test', '레벨테스트']].map(function (t) {
+      var active = st.type === t[0];
+      return { label: t[1], active: active ? 'true' : 'false', style: active ? ON : OFF, pick: set({ type: t[0] }) };
+    });
+    var statusChips = [['', '전체', base.length]].concat(['접수', '연락완료', '예약확정', '완료', '취소'].map(function (s) { return [s, s, count(s)]; })).map(function (c) {
+      var active = st.status === c[0];
+      return { label: c[1], count: c[2], active: active ? 'true' : 'false', style: active ? ON : OFF, pick: set({ status: c[0] }) };
+    });
+    return {
+      q: st.q,
+      onSearch: function (e) { self.setState({ q: e.target.value, page: 0 }); },
+      typeChips: typeChips,
+      statusChips: statusChips,
+      receivedCount: all.filter(function (r) { return r.status === '접수'; }).length,
+      scheduledCount: all.filter(function (r) { return r.status === '예약확정'; }).length,
+      pageRows: rows.slice(page * SIZE, page * SIZE + SIZE),
+      empty: rows.length === 0,
+      total: rows.length,
+      pageLabel: (page + 1) + ' / ' + pages,
+      prevDisabled: page === 0,
+      nextDisabled: page + 1 >= pages,
+      prev: function () { self.setState({ page: Math.max(0, page - 1) }); },
+      next: function () { self.setState({ page: Math.min(pages - 1, page + 1) }); }
+    };
+  }
+}
+</script>
+</section>
+
+<section class="panel screen" data-tab="InquiryDetail" data-title="ADM-03 접수 상세" data-group="운영" hidden>
+<x-dc>
+<div style="width: 1440px; height: 940px; display: flex; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; background: #fff">
+  <div style="width: 980px; flex-shrink: 0; display: flex; padding: 12px 12px 12px 0; box-sizing: border-box; background: linear-gradient(160deg, #57b85b 0%, #4caf50 45%, #3f9a43 100%)">
+    <nav aria-label="주 메뉴" class="nav" style="width: 190px; flex-shrink: 0; padding: 10px 14px; box-sizing: border-box; color: #fff; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px">
+      <div style="display: flex; align-items: center; gap: 8px"><span style="width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #2e7d32; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">A</span><span><b style="display: block; font-size: 14px">LMS</b><span style="font-size: 10.5px">한빛 중등영어학원</span></span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">운영</span>
+        <span style="padding: 8px 10px">대시보드</span>
+        <a href="#Inquiries" style="padding: 8px 10px; border-radius: 999px; background: #fff; color: #2e7d32; font-weight: 800">상담·테스트 접수</a>
+        <span style="padding: 8px 10px">상담 달력</span>
+        <a href="#Students" style="padding: 8px 10px; border-radius: 999px">학생</a>
+        <span style="padding: 8px 10px">시간표 조회</span>
+        <span style="padding: 8px 10px">레벨테스트 결과</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">리포트</span>
+        <span style="padding: 8px 10px">리포트 승인</span>
+        <span style="padding: 8px 10px">발송 이력</span>
+      </div>
+      <a href="#Login" style="margin-top: auto; padding: 8px 10px; border-radius: 999px">대표 · 로그아웃</a>
+    </nav>
+    <main style="flex: 1; min-width: 0; background: #f7f8f6; border-radius: 24px; padding: 22px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+      <header style="position: relative">
+        <span aria-hidden="true" style="position: absolute; left: -14px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span>
+        <a href="#Inquiries" style="font-size: 11.5px; font-weight: 700; text-decoration: none">← 접수 목록</a>
+        <div style="display: flex; align-items: center; gap: 8px; margin-top: 4px">
+          <h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em">김하늘</h1>
+          <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 999px; background: #f3effe; color: #6d3fd6; font-size: 11px; font-weight: 700">레벨테스트</span>
+          <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 999px; font-size: 11px; font-weight: 700; {{statusTone}}">{{statusLabel}}</span>
+        </div>
+        <p style="margin: 2px 0 0; font-size: 11.5px; color: #5f6862">○○중 · 중2 · 11월 22일 14:10 접수</p>
+      </header>
+
+      <div style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 12px; flex: 1; min-height: 0">
+        <div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 16px 18px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span>
+            <h2 style="margin: 0 0 10px; font-size: 14px; font-weight: 800">신청 내용</h2>
+            <dl style="margin: 0; display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 8px 12px; font-size: 12.5px">
+              <dt style="color: #5f6862">신청자</dt><dd style="margin: 0">김○○ (학부모)</dd>
+              <dt style="color: #5f6862">연락처</dt><dd style="margin: 0">010-****-1234</dd>
+              <dt style="color: #5f6862">학생</dt><dd style="margin: 0">김하늘 · ○○중 · 중2</dd>
+              <dt style="color: #5f6862">희망 일정</dt><dd style="margin: 0">11/24(월) 16:00 · 11/25(화) 17:00</dd>
+              <dt style="color: #5f6862">문의 내용</dt><dd style="margin: 0; color: #3d4540">학교 내신은 80점대인데 서술형이 약합니다. 반 배정 전에 실력을 확인하고 싶어요.</dd>
+            </dl>
+          </section>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 16px 18px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06); flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span>
+            <h2 style="margin: 0; font-size: 14px; font-weight: 800">상담 기록</h2>
+            <label for="inq-note" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">상담 기록</label>
+            <textarea id="inq-note" value="{{note}}" onChange="{{onNote}}" rows="2" placeholder="통화 내용, 학생 상황, 다음 할 일을 적어 두세요." style="resize: none; border: 1px solid #eceeea; border-radius: 12px; padding: 10px 12px; font: inherit; font-size: 12.5px"></textarea>
+            <button type="button" onClick="{{addNote}}" disabled="{{noteEmpty}}" style="align-self: flex-end; height: 32px; border: 0; border-radius: 10px; padding: 0 14px; background: #4caf50; color: #fff; font: inherit; font-size: 12px; font-weight: 700">기록 남기기</button>
+            <sc-if value="{{noNotes}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 12px; color: #5f6862">아직 상담 기록이 없습니다.</p></sc-if>
+            <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; overflow: auto">
+              <sc-for list="{{notes}}" as="n" hint-placeholder-count="2">
+                <li style="padding: 8px 10px; background: #f7f8f6; border-radius: 10px; font-size: 12px"><span style="color: #5f6862; font-size: 11px">{{n.meta}}</span><br>{{n.text}}</li>
+              </sc-for>
+            </ul>
+          </section>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 16px 18px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span>
+            <h2 style="margin: 0 0 10px; font-size: 14px; font-weight: 800">처리 상태</h2>
+            <ol aria-label="처리 단계" style="margin: 0 0 12px; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
+              <sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+                <li style="text-align: center; font-size: 11px; font-weight: 700"><span style="display: block; height: 6px; border-radius: 3px; margin-bottom: 4px; {{s.bar}}"></span>{{s.label}}</li>
+              </sc-for>
+            </ol>
+            <sc-if value="{{isCanceled}}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 8px; font-size: 12px; color: #c62828; font-weight: 700">취소된 접수입니다.</p></sc-if>
+            <sc-if value="{{isDone}}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 8px; font-size: 12px; color: #2e7d32; font-weight: 700">처리가 끝난 접수입니다.</p></sc-if>
+            <div style="display: flex; flex-wrap: wrap; gap: 6px">
+              <sc-if value="{{canNext}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{advance}}" style="height: 34px; border: 0; border-radius: 10px; padding: 0 14px; background: #4caf50; color: #fff; font: inherit; font-size: 12px; font-weight: 700">{{nextLabel}}</button></sc-if>
+              <sc-if value="{{canCancel}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{cancel}}" style="height: 34px; border: 0; border-radius: 10px; padding: 0 14px; background: #f0f2ee; color: #c62828; font: inherit; font-size: 12px; font-weight: 700">접수 취소</button></sc-if>
+              <sc-if value="{{canReset}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{reset}}" style="height: 34px; border: 0; border-radius: 10px; padding: 0 14px; background: #f0f2ee; color: #1c2420; font: inherit; font-size: 12px; font-weight: 700">다시 접수로</button></sc-if>
+            </div>
+          </section>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 16px 18px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span>
+            <h2 style="margin: 0 0 8px; font-size: 14px; font-weight: 800">레벨테스트 일정</h2>
+            <sc-if value="{{hasSlot}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 12.5px"><b>11/24(월) 16:00</b> · 담당 대표 <span style="color: #5f6862">— 학부모 안내 문자 발송됨</span></p></sc-if>
+            <sc-if value="{{noSlot}}" hint-placeholder-val="{{ true }}"><p style="margin: 0; font-size: 12px; color: #5f6862">아직 일정이 없습니다. 희망 일정을 보고 '예약확정 (일정 잡기)'으로 일정을 잡으세요.</p></sc-if>
+          </section>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 16px 18px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">6</span>
+            <h2 style="margin: 0 0 8px; font-size: 14px; font-weight: 800">학생</h2>
+            <sc-if value="{{noStudent}}" hint-placeholder-val="{{ true }}">
+              <p style="margin: 0 0 8px; font-size: 12px; color: #a16207">이미 등록된 학생일 수 있습니다 (연락처 또는 이름·학교 일치)</p>
+              <button type="button" onClick="{{register}}" style="height: 34px; border: 0; border-radius: 10px; padding: 0 14px; background: #4caf50; color: #fff; font: inherit; font-size: 12px; font-weight: 700">학생 등록</button>
+            </sc-if>
+            <sc-if value="{{hasStudent}}" hint-placeholder-val="{{ false }}">
+              <p style="margin: 0 0 8px; font-size: 12.5px"><b>김하늘</b> <span style="font-family: ui-monospace, Menlo, monospace; color: #5f6862">S-0152</span> · 테스트예정</p>
+              <a href="#StudentDetail" style="display: inline-flex; align-items: center; height: 34px; border-radius: 10px; padding: 0 14px; background: #f0f2ee; color: #1c2420; font-size: 12px; font-weight: 700; text-decoration: none">학생 보기 →</a>
+            </sc-if>
+          </section>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 16px 18px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">7</span>
+            <h2 style="margin: 0 0 8px; font-size: 14px; font-weight: 800">응시 계정</h2>
+            <sc-if value="{{noAccount}}" hint-placeholder-val="{{ true }}">
+              <p style="margin: 0 0 8px; font-size: 12px; color: #5f6862">학생이 학원에 오면 발급하세요. 정해진 시간(30분) 뒤에는 로그인할 수 없습니다.</p>
+              <button type="button" onClick="{{issue}}" disabled="{{issueDisabled}}" style="height: 34px; border: 0; border-radius: 10px; padding: 0 14px; background: #1e3a5f; color: #fff; font: inherit; font-size: 12px; font-weight: 700">레벨테스트 발급</button>
+            </sc-if>
+            <sc-if value="{{hasAccount}}" hint-placeholder-val="{{ false }}">
+              <div style="display: grid; grid-template-columns: 64px 1fr; gap: 4px 10px; padding: 10px 12px; background: #eef4fd; border-radius: 10px; font-size: 12.5px">
+                <span style="color: #5f6862">아이디</span><b style="font-family: ui-monospace, Menlo, monospace">T482913</b>
+                <span style="color: #5f6862">비밀번호</span><b style="font-family: ui-monospace, Menlo, monospace">731508</b>
+                <span style="color: #5f6862">사용 기한</span><span>오늘 14:52까지</span>
+              </div>
+              <a href="#TakeTest" style="display: inline-block; margin-top: 6px; font-size: 11.5px; font-weight: 700">학생 응시 화면 보기 →</a>
+            </sc-if>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <aside style="flex: 1; padding: 28px 30px; box-sizing: border-box; border-left: 1px solid #eceeea; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px; line-height: 1.6; overflow: hidden">
+    <div>
+      <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 6px; background: #1c2420; color: #fff; font-size: 11px; font-weight: 800; font-family: ui-monospace, Menlo, monospace">ADM-03</span>
+      <h2 style="margin: 8px 0 2px; font-size: 22px; font-weight: 800">접수 상세</h2>
+      <p style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #1e3a5f">/admin/inquiries/{id}</p>
+    </div>
+    <dl style="margin: 0; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; background: #f7f8f6; border-radius: 12px">
+      <dt style="color: #5f6862">사용자</dt><dd style="margin: 0">대표 · 관리자</dd>
+      <dt style="color: #5f6862">목적</dt><dd style="margin: 0">접수 한 건을 연락 → 일정 → 완료까지 처리하고, 학생 등록·레벨테스트 계정 발급으로 이어 준다.</dd>
+    </dl>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px">
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span><span><b>헤더</b> — 목록으로, 학생 이름, 종류·상태 배지, 학교·학년·접수 시각.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span><span><b>신청 내용</b> — 신청서 그대로(읽기 전용). 학교 없으면 '학교 정보 없음'.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span><span><b>상담 기록</b> — 메모 추가, 최신순. 학생 등록 후에는 학생 타임라인에도 보인다.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span><span><b>처리 상태</b> — 접수 → 연락완료 → 예약확정(일정 잡기 대화상자) → 완료. '접수 취소'는 확인창 후 예약 일정도 취소. 취소·완료 후 '다시 접수로'.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span><span><b>일정</b> — 상담 달력(ADM-04)과 같은 일정. 일정을 잡거나 바꾸면 학부모 안내 문자가 발송 이력에 쌓인다.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">6</span><span><b>학생</b> — 비슷한 학생(연락처·이름+학교)이 있으면 경고 후 확인. 등록하면 학생 코드 발급, '학생 보기'.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">7</span><span><b>응시 계정</b> — 레벨테스트 종류 + 학생 등록 후 발급 가능. 아이디 T+6자리·비밀번호 6자리를 한 번만 보여준다.</span></li>
+    </ol>
+    <p style="margin: 0; font-size: 11.5px; color: #5f6862">▶ 동작: 상태 버튼, 취소/다시 접수, 상담 기록, 학생 등록 → 발급 순서로 동작. 학생 보기 → ADM-06, 응시 화면 → STU-02.</p>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { step: 0, canceled: false, student: false, account: false, note: '', notes: [] };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state;
+    var LABELS = ['접수', '연락완료', '예약확정', '완료'];
+    var NEXT = ['연락완료', '예약확정 (일정 잡기)', '완료 처리'];
+    var TONES = ['background: #fdecec; color: #c62828', 'background: #fef3dc; color: #a16207', 'background: #eef4fd; color: #1e3a5f', 'background: #eef7ee; color: #2e7d32'];
+    var steps = LABELS.map(function (l, i) {
+      var on = !st.canceled && i <= st.step;
+      return { label: l, bar: on ? 'background: #4caf50' : 'background: #eceeea' };
+    });
+    var open = !st.canceled && st.step < 3;
+    return {
+      statusLabel: st.canceled ? '취소' : LABELS[st.step],
+      statusTone: st.canceled ? 'background: #f0f2ee; color: #5f6862' : TONES[st.step],
+      steps: steps,
+      isCanceled: st.canceled,
+      isDone: !st.canceled && st.step === 3,
+      canNext: open,
+      nextLabel: NEXT[st.step] || '',
+      canCancel: open,
+      canReset: !open,
+      advance: function () { self.setState({ step: Math.min(3, st.step + 1) }); },
+      cancel: function () { self.setState({ canceled: true }); },
+      reset: function () { self.setState({ canceled: false, step: 0 }); },
+      hasSlot: !st.canceled && st.step >= 2,
+      noSlot: st.canceled || st.step < 2,
+      note: st.note,
+      noteEmpty: !st.note.trim(),
+      onNote: function (e) { self.setState({ note: e.target.value }); },
+      addNote: function () {
+        if (!st.note.trim()) return;
+        self.setState({ note: '', notes: [{ meta: '방금 · 대표', text: st.note.trim() }].concat(st.notes) });
+      },
+      notes: st.notes,
+      noNotes: st.notes.length === 0,
+      noStudent: !st.student,
+      hasStudent: st.student,
+      register: function () { self.setState({ student: true }); },
+      noAccount: !st.account,
+      hasAccount: st.account,
+      issueDisabled: !st.student,
+      issue: function () { self.setState({ account: true }); }
+    };
+  }
+}
+</script>
+</section>
+
+<section class="panel screen" data-tab="Students" data-title="ADM-05 학생 목록" data-group="운영" hidden>
+<x-dc>
+<div style="width: 1440px; height: 940px; display: flex; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; background: #fff">
+  <div style="position: relative; width: 980px; flex-shrink: 0; display: flex; padding: 12px 12px 12px 0; box-sizing: border-box; background: linear-gradient(160deg, #57b85b 0%, #4caf50 45%, #3f9a43 100%)">
+    <nav aria-label="주 메뉴" class="nav" style="width: 190px; flex-shrink: 0; padding: 10px 14px; box-sizing: border-box; color: #fff; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px">
+      <div style="display: flex; align-items: center; gap: 8px"><span style="width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #2e7d32; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">A</span><span><b style="display: block; font-size: 14px">LMS</b><span style="font-size: 10.5px">한빛 중등영어학원</span></span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">운영</span>
+        <span style="padding: 8px 10px">대시보드</span>
+        <a href="#Inquiries" style="padding: 8px 10px; border-radius: 999px; display: flex; justify-content: space-between">상담·테스트 접수 <span style="background: #ef4444; color: #fff; border-radius: 999px; padding: 0 6px; font-size: 10px; line-height: 17px">3</span></a>
+        <span style="padding: 8px 10px">상담 달력</span>
+        <a href="#Students" style="padding: 8px 10px; border-radius: 999px; background: #fff; color: #2e7d32; font-weight: 800">학생</a>
+        <span style="padding: 8px 10px">시간표 조회</span>
+        <span style="padding: 8px 10px">레벨테스트 결과</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">리포트</span>
+        <span style="padding: 8px 10px">리포트 승인</span>
+        <span style="padding: 8px 10px">발송 이력</span>
+      </div>
+      <a href="#Login" style="margin-top: auto; padding: 8px 10px; border-radius: 999px">대표 · 로그아웃</a>
+    </nav>
+    <main style="flex: 1; min-width: 0; background: #f7f8f6; border-radius: 24px; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+      <header style="position: relative">
+        <span aria-hidden="true" style="position: absolute; left: -14px; top: -12px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span>
+        <h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em">학생</h1>
+        <p style="margin: 4px 0 0; font-size: 11.5px; color: #5f6862">검색 결과 {{total}}명</p>
+      </header>
+      <section style="position: relative; background: #fff; border-radius: 16px; padding: 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06); display: flex; flex-direction: column; gap: 10px">
+        <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span>
+        <div style="display: flex; gap: 8px">
+          <label for="stu-q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">학생 검색</label>
+          <input id="stu-q" type="search" value="{{q}}" onChange="{{onSearch}}" placeholder="이름, 학생 코드(S-0001), 학교, 학부모 연락처 뒷자리" style="flex: 1; height: 40px; box-sizing: border-box; border: 1px solid #eceeea; border-radius: 12px; padding: 0 14px; font: inherit; font-size: 13px">
+          <button type="button" onClick="{{openCreate}}" style="height: 40px; border: 0; border-radius: 12px; padding: 0 16px; background: #4caf50; color: #fff; font: inherit; font-size: 13px; font-weight: 700">＋ 학생 등록</button>
+        </div>
+        <div style="position: relative; display: flex; gap: 6px" role="group" aria-label="상태 필터">
+          <span aria-hidden="true" style="position: absolute; left: -26px; top: 5px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span>
+          <sc-for list="{{chips}}" as="c" hint-placeholder-count="6">
+            <button type="button" aria-pressed="{{c.active}}" onClick="{{c.pick}}" style="height: 30px; border: 0; border-radius: 999px; padding: 0 12px; font: inherit; font-size: 12px; font-weight: 700; {{c.style}}">{{c.label}}</button>
+          </sc-for>
+        </div>
+      </section>
+      <section style="position: relative; background: #fff; border-radius: 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+        <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span>
+        <div style="display: grid; grid-template-columns: 90px 90px minmax(0, 1.2fr) minmax(0, 1fr) 90px 130px; font-size: 10.5px; font-weight: 700; color: #5f6862; background: #fafbf9; border-bottom: 1px solid #eceeea; border-radius: 16px 16px 0 0">
+          <div style="padding: 10px 16px">학생 코드</div><div style="padding: 10px 8px">이름</div><div style="padding: 10px 8px">학교 · 학년</div><div style="padding: 10px 8px">반</div><div style="padding: 10px 8px">상태</div><div style="padding: 10px 16px">학부모 연락처</div>
+        </div>
+        <sc-if value="{{empty}}" hint-placeholder-val="{{ false }}">
+          <div style="height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center">
+            <b style="font-size: 13px">검색 결과가 없습니다</b>
+            <span style="font-size: 11.5px; color: #5f6862">이름 일부, 학생 코드 숫자, 연락처 뒷자리 4자리로도 찾을 수 있습니다.</span>
+          </div>
+        </sc-if>
+        <sc-for list="{{pageRows}}" as="r" hint-placeholder-count="9">
+          <a href="#StudentDetail" class="row" style="display: grid; grid-template-columns: 90px 90px minmax(0, 1.2fr) minmax(0, 1fr) 90px 130px; align-items: center; min-height: 40px; font-size: 12.5px; color: #1c2420; text-decoration: none; border-bottom: 1px solid #f0f2ee">
+            <span style="padding: 0 16px; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; color: #5f6862">{{r.code}}</span>
+            <b style="padding: 0 8px">{{r.name}}</b>
+            <span style="padding: 0 8px">{{r.school}}</span>
+            <span style="padding: 0 8px">{{r.cls}}</span>
+            <span style="padding: 0 8px"><span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 999px; font-size: 11px; font-weight: 700; {{r.tone}}">{{r.status}}</span></span>
+            <span style="padding: 0 16px">{{r.phone}}</span>
+          </a>
+        </sc-for>
+        <div style="position: relative; display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; font-size: 11.5px; color: #5f6862">
+          <span aria-hidden="true" style="position: absolute; left: -10px; top: 8px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span>
+          <span>{{rangeLabel}}</span>
+          <span style="display: flex; gap: 6px; align-items: center">
+            <button type="button" aria-label="이전 페이지" disabled="{{prevDisabled}}" onClick="{{prev}}" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: #f0f2ee; font: inherit; font-size: 15px; color: #1c2420">‹</button>
+            <b style="color: #1c2420; min-width: 44px; text-align: center">{{pageLabel}}</b>
+            <button type="button" aria-label="다음 페이지" disabled="{{nextDisabled}}" onClick="{{next}}" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: #f0f2ee; font: inherit; font-size: 15px; color: #1c2420">›</button>
+          </span>
+        </div>
+      </section>
+    </main>
+
+    <sc-if value="{{creating}}" hint-placeholder-val="{{ false }}">
+      <div style="position: absolute; inset: 0; background: rgb(20 30 22 / 0.45); display: flex; align-items: center; justify-content: center">
+        <div role="dialog" aria-modal="true" aria-labelledby="stu-new-title" style="position: relative; width: 420px; background: #fff; border-radius: 20px; padding: 22px; box-shadow: 0 20px 40px rgb(0 0 0 / 0.2); display: flex; flex-direction: column; gap: 12px">
+          <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">6</span>
+          <h2 id="stu-new-title" style="margin: 0; font-size: 17px; font-weight: 800">학생 등록</h2>
+          <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">이름 *<input value="{{newName}}" onChange="{{onNewName}}" style="height: 38px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 12px; font: inherit; font-size: 13px; font-weight: 400"></label>
+          <div style="display: grid; grid-template-columns: minmax(0, 1fr) 100px; gap: 8px">
+            <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">학교<input placeholder="예: 한빛중" style="height: 38px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 12px; font: inherit; font-size: 13px; font-weight: 400"></label>
+            <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">학년<select style="height: 38px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 8px; font: inherit; font-size: 13px; font-weight: 400"><option>중1</option><option>중2</option><option>중3</option></select></label>
+          </div>
+          <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">학부모 연락처<input placeholder="010-1234-5678" style="height: 38px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 12px; font: inherit; font-size: 13px; font-weight: 400"></label>
+          <div style="display: flex; justify-content: flex-end; gap: 6px; margin-top: 4px">
+            <button type="button" onClick="{{closeCreate}}" style="height: 38px; border: 0; border-radius: 10px; padding: 0 14px; background: none; color: #5f6862; font: inherit; font-size: 13px; font-weight: 700">취소</button>
+            <button type="button" onClick="{{save}}" disabled="{{saveDisabled}}" style="height: 38px; border: 0; border-radius: 10px; padding: 0 16px; background: #4caf50; color: #fff; font: inherit; font-size: 13px; font-weight: 700">등록</button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+  </div>
+
+  <aside style="flex: 1; padding: 30px; box-sizing: border-box; border-left: 1px solid #eceeea; display: flex; flex-direction: column; gap: 16px; font-size: 12.5px; line-height: 1.6; overflow: hidden">
+    <div>
+      <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 6px; background: #1c2420; color: #fff; font-size: 11px; font-weight: 800; font-family: ui-monospace, Menlo, monospace">ADM-05</span>
+      <h2 style="margin: 8px 0 2px; font-size: 22px; font-weight: 800">학생 목록</h2>
+      <p style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #1e3a5f">/admin/students?q=&amp;status=&amp;page=</p>
+    </div>
+    <dl style="margin: 0; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; background: #f7f8f6; border-radius: 12px">
+      <dt style="color: #5f6862">사용자</dt><dd style="margin: 0">대표 · 관리자</dd>
+      <dt style="color: #5f6862">목적</dt><dd style="margin: 0">학생을 찾아 학생 상세(타임라인)로 들어가는 입구. 접수 없이 온 학생은 여기서 직접 등록.</dd>
+      <dt style="color: #5f6862">API</dt><dd style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px">GET · POST /api/admin/students</dd>
+    </dl>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 11px">
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span><span><b>Topbar</b> — '검색 결과 N명'. 이 화면은 자체 검색창이 있어 상단 빠른 검색을 숨긴다.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span><span><b>검색 + 학생 등록</b> — 이름·학생 코드·학교·연락처 뒷자리. 진입 시 검색창 자동 포커스. 다른 화면의 빠른 검색에서 넘어오면 ?q= 로 채워진다.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span><span><b>상태 필터</b> — 전체·상담중·테스트예정·재원·휴원·퇴원.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span><span><b>학생 표</b> — 학생 코드, 이름(→ 학생 상세 ADM-06), 학교·학년, 반(여러 개면 쉼표), 상태 배지, 학부모 연락처. 값 없으면 '-'.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span><span><b>페이지</b> — '1–20 / 152명', 실제 20명씩(이 목업은 9명).</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">6</span><span><b>학생 등록 대화상자</b> — 이름 필수. 저장하면 학생 코드(S-0000)가 발급되고 그 학생 상세로 이동.</span></li>
+    </ol>
+    <div style="padding: 12px 14px; border: 1px dashed #d9ddd6; border-radius: 12px">
+      <b style="display: block; margin-bottom: 4px">상태별 화면</b>
+      로딩: 스켈레톤 8줄 · 빈 결과: '검색 결과가 없습니다' + 검색 요령 · 오류: '학생 목록을 불러오지 못했습니다: 사유'.
+    </div>
+    <p style="margin: 0; font-size: 11.5px; color: #5f6862">▶ 동작: 검색·상태 필터·페이지·등록 대화상자가 동작. 행을 누르면 학생 상세로.</p>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { q: '', status: '', page: 0, creating: false, newName: '', added: [] };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state;
+    var TONE = {
+      '상담중': 'background: #eef4fd; color: #1e3a5f',
+      '테스트예정': 'background: #f3effe; color: #6d3fd6',
+      '재원': 'background: #eef7ee; color: #2e7d32',
+      '휴원': 'background: #fef3dc; color: #a16207',
+      '퇴원': 'background: #f0f2ee; color: #5f6862'
+    };
+    var ON = 'background: #4caf50; color: #fff';
+    var OFF = 'background: #f0f2ee; color: #1c2420';
+    var base = [
+      ['S-0152', '김하늘', '○○중 · 중2', '-', '테스트예정', '010-****-1234'],
+      ['S-0151', '최민서', '○○초 · 초6', '-', '상담중', '010-****-3307'],
+      ['S-0148', '정예린', '○○중 · 중2', '중2 A반', '재원', '010-****-7781'],
+      ['S-0147', '윤서아', '○○중 · 중3', '중3 심화반', '재원', '010-****-4416'],
+      ['S-0145', '강도윤', '○○중 · 중1', '중1 기초반', '재원', '010-****-2290'],
+      ['S-0141', '한지민', '○○중 · 중1', '중1 기초반', '재원', '010-****-6127'],
+      ['S-0139', '노하율', '○○중 · 중2', '중2 A반, 중2 서술형', '재원', '010-****-8820'],
+      ['S-0133', '권태윤', '○○중 · 중3', '중3 심화반', '휴원', '010-****-1043'],
+      ['S-0128', '송다인', '○○초 · 초6', '-', '상담중', '010-****-6677'],
+      ['S-0122', '유건우', '○○중 · 중1', '중1 기초반', '재원', '010-****-3925'],
+      ['S-0117', '전소율', '○○중 · 중2', '중2 A반', '재원', '010-****-4482'],
+      ['S-0109', '홍라온', '○○중 · 중3', '-', '퇴원', '010-****-7319'],
+      ['S-0101', '고은채', '○○중 · 중1', '중1 기초반', '재원', '010-****-2058'],
+      ['S-0094', '배수아', '○○중 · 중1', '-', '테스트예정', '010-****-5509'],
+      ['S-0088', '조은우', '○○중 · 중2', '중2 A반', '재원', '010-****-3392']
+    ];
+    var all = st.added.concat(base).map(function (d) {
+      return { code: d[0], name: d[1], school: d[2], cls: d[3], status: d[4], phone: d[5], tone: TONE[d[4]] };
+    });
+    var q = st.q.trim();
+    var rows = all.filter(function (r) {
+      if (st.status && r.status !== st.status) return false;
+      return !q || (r.code + r.name + r.school + r.phone).indexOf(q) >= 0;
+    });
+    var SIZE = 9;
+    var pages = Math.max(1, Math.ceil(rows.length / SIZE));
+    var page = Math.min(st.page, pages - 1);
+    var chips = ['', '상담중', '테스트예정', '재원', '휴원', '퇴원'].map(function (s) {
+      var active = st.status === s;
+      return { label: s || '전체', active: active ? 'true' : 'false', style: active ? ON : OFF, pick: function () { self.setState({ status: s, page: 0 }); } };
+    });
+    var from = rows.length ? page * SIZE + 1 : 0;
+    var to = Math.min(rows.length, page * SIZE + SIZE);
+    return {
+      q: st.q,
+      onSearch: function (e) { self.setState({ q: e.target.value, page: 0 }); },
+      chips: chips,
+      total: rows.length,
+      pageRows: rows.slice(page * SIZE, page * SIZE + SIZE),
+      empty: rows.length === 0,
+      rangeLabel: from + '–' + to + ' / ' + rows.length + '명',
+      pageLabel: (page + 1) + ' / ' + pages,
+      prevDisabled: page === 0,
+      nextDisabled: page + 1 >= pages,
+      prev: function () { self.setState({ page: Math.max(0, page - 1) }); },
+      next: function () { self.setState({ page: Math.min(pages - 1, page + 1) }); },
+      creating: st.creating,
+      openCreate: function () { self.setState({ creating: true, newName: '' }); },
+      closeCreate: function () { self.setState({ creating: false }); },
+      newName: st.newName,
+      onNewName: function (e) { self.setState({ newName: e.target.value }); },
+      saveDisabled: !st.newName.trim(),
+      save: function () {
+        var n = st.newName.trim();
+        if (!n) return;
+        var code = 'S-0' + (153 + st.added.length);
+        self.setState({ creating: false, q: '', status: '', page: 0, added: [[code, n, '-', '-', '상담중', '-']].concat(st.added) });
+      }
+    };
+  }
+}
+</script>
+</section>
+
+<section class="panel screen" data-tab="StudentDetail" data-title="ADM-06 학생 상세" data-group="운영" hidden>
+<x-dc>
+<div style="width: 1440px; height: 940px; display: flex; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; background: #fff">
+  <div style="position: relative; width: 980px; flex-shrink: 0; display: flex; padding: 12px 12px 12px 0; box-sizing: border-box; background: linear-gradient(160deg, #57b85b 0%, #4caf50 45%, #3f9a43 100%)">
+    <nav aria-label="주 메뉴" class="nav" style="width: 190px; flex-shrink: 0; padding: 10px 14px; box-sizing: border-box; color: #fff; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px">
+      <div style="display: flex; align-items: center; gap: 8px"><span style="width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #2e7d32; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">A</span><span><b style="display: block; font-size: 14px">LMS</b><span style="font-size: 10.5px">한빛 중등영어학원</span></span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">운영</span>
+        <span style="padding: 8px 10px">대시보드</span>
+        <a href="#Inquiries" style="padding: 8px 10px; border-radius: 999px">상담·테스트 접수</a>
+        <span style="padding: 8px 10px">상담 달력</span>
+        <a href="#Students" style="padding: 8px 10px; border-radius: 999px; background: #fff; color: #2e7d32; font-weight: 800">학생</a>
+        <span style="padding: 8px 10px">시간표 조회</span>
+        <span style="padding: 8px 10px">레벨테스트 결과</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">리포트</span>
+        <span style="padding: 8px 10px">리포트 승인</span>
+        <span style="padding: 8px 10px">발송 이력</span>
+      </div>
+      <a href="#Login" style="margin-top: auto; padding: 8px 10px; border-radius: 999px">대표 · 로그아웃</a>
+    </nav>
+    <main style="flex: 1; min-width: 0; background: #f7f8f6; border-radius: 24px; padding: 22px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+      <header style="position: relative">
+        <span aria-hidden="true" style="position: absolute; left: -14px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span>
+        <a href="#Students" style="font-size: 11.5px; font-weight: 700; text-decoration: none">← 학생 목록</a>
+        <div style="display: flex; align-items: center; gap: 8px; margin-top: 4px">
+          <h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em">김하늘</h1>
+          <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 999px; font-size: 11px; font-weight: 700; {{statusTone}}">{{statusLabel}}</span>
+        </div>
+        <p style="margin: 2px 0 0; font-size: 11.5px; color: #5f6862; font-family: ui-monospace, Menlo, monospace">S-0152</p>
+      </header>
+
+      <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 12px; flex: 1; min-height: 0">
+        <div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 14px 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><h2 style="margin: 0; font-size: 14px; font-weight: 800">기본 정보</h2><button type="button" style="height: 28px; border: 0; border-radius: 8px; padding: 0 10px; background: #f0f2ee; font: inherit; font-size: 11.5px; font-weight: 700">수정</button></div>
+            <dl style="margin: 0; display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 6px 10px; font-size: 12.5px">
+              <dt style="color: #5f6862">학교 · 학년</dt><dd style="margin: 0">○○중 · 중2</dd>
+              <dt style="color: #5f6862">학부모</dt><dd style="margin: 0">김○○</dd>
+              <dt style="color: #5f6862">연락처</dt><dd style="margin: 0">010-****-1234</dd>
+              <dt style="color: #5f6862">학생 계정</dt><dd style="margin: 0">
+                <sc-if value="{{noPw}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{resetPw}}" style="height: 26px; border: 0; border-radius: 8px; padding: 0 10px; background: #eef7ee; color: #2e7d32; font: inherit; font-size: 11.5px; font-weight: 700">계정 만들기 · 비밀번호 발급</button></sc-if>
+                <sc-if value="{{hasPw}}" hint-placeholder-val="{{ false }}"><span style="font-family: ui-monospace, Menlo, monospace">S-0152 / <b>{{pw}}</b></span> <span style="font-size: 11px; color: #a16207">지금만 보입니다</span></sc-if>
+              </dd>
+            </dl>
+          </section>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 14px 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><h2 style="margin: 0; font-size: 14px; font-weight: 800">반</h2><button type="button" onClick="{{openEnroll}}" style="height: 28px; border: 0; border-radius: 8px; padding: 0 10px; background: #4caf50; color: #fff; font: inherit; font-size: 11.5px; font-weight: 700">반에 넣기</button></div>
+            <sc-if value="{{noClass}}" hint-placeholder-val="{{ true }}"><p style="margin: 0; font-size: 12px; color: #5f6862">소속된 반이 없습니다.</p></sc-if>
+            <sc-for list="{{classes}}" as="c" hint-placeholder-count="1">
+              <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 10px; background: #f7f8f6; border-radius: 10px; font-size: 12.5px; margin-top: 4px"><span><b>{{c.name}}</b> <span style="color: #5f6862; font-size: 11.5px">{{c.meta}}</span></span><button type="button" onClick="{{c.end}}" style="border: 0; background: none; font: inherit; font-size: 11.5px; color: #c62828; font-weight: 700">소속 종료</button></div>
+            </sc-for>
+          </section>
+          <section style="position: relative; background: #fff; border-radius: 16px; padding: 14px 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06)">
+            <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><h2 style="margin: 0; font-size: 14px; font-weight: 800">레벨테스트</h2><button type="button" onClick="{{issue}}" style="height: 28px; border: 0; border-radius: 8px; padding: 0 10px; background: #1e3a5f; color: #fff; font: inherit; font-size: 11.5px; font-weight: 700">레벨테스트 발급</button></div>
+            <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 10px; background: #f7f8f6; border-radius: 10px; font-size: 12.5px"><span><b>중등 레벨테스트 A</b> <span style="color: #5f6862; font-size: 11.5px">11/22 제출 · 72점</span></span><a href="#Diagnosis" style="font-size: 11.5px; font-weight: 700">진단서 →</a></div>
+            <sc-if value="{{issued}}" hint-placeholder-val="{{ false }}"><div style="margin-top: 4px; display: flex; justify-content: space-between; align-items: center; padding: 8px 10px; background: #eef4fd; border-radius: 10px; font-size: 12.5px"><span><b>중등 레벨테스트 B</b> <span style="color: #5f6862; font-size: 11.5px">방금 발급 · 응시 대기</span></span><span style="font-family: ui-monospace, Menlo, monospace; font-size: 11.5px">T559201 / 284117</span></div></sc-if>
+          </section>
+        </div>
+
+        <section style="position: relative; background: #fff; border-radius: 16px; padding: 14px 16px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06); display: flex; flex-direction: column; gap: 10px; min-height: 0">
+          <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span>
+          <div style="display: flex; justify-content: space-between; align-items: center"><h2 style="margin: 0; font-size: 14px; font-weight: 800">타임라인</h2><span style="font-size: 11.5px; color: #5f6862">{{count}}건</span></div>
+          <div style="display: flex; gap: 6px">
+            <label for="stu-note" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">상담 기록</label>
+            <input id="stu-note" value="{{note}}" onChange="{{onNote}}" placeholder="학부모 통화, 학습 상황 등 상담 기록을 남기세요." style="flex: 1; height: 36px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 12px; font: inherit; font-size: 12.5px">
+            <button type="button" onClick="{{addNote}}" disabled="{{noteEmpty}}" style="height: 36px; border: 0; border-radius: 10px; padding: 0 12px; background: #4caf50; color: #fff; font: inherit; font-size: 12px; font-weight: 700">남기기</button>
+          </div>
+          <ol style="margin: 0; padding: 0 0 0 4px; list-style: none; display: flex; flex-direction: column; overflow: auto">
+            <sc-for list="{{timeline}}" as="t" hint-placeholder-count="7">
+              <li style="display: flex; gap: 10px; padding: 7px 0; border-left: 2px solid #eceeea; padding-left: 12px; position: relative; font-size: 12.5px">
+                <span aria-hidden="true" style="position: absolute; left: -6px; top: 11px; width: 10px; height: 10px; border-radius: 50%; {{t.dot}}"></span>
+                <span style="width: 70px; flex-shrink: 0; font-size: 11px; color: #5f6862">{{t.when}}</span>
+                <span><b>{{t.title}}</b><sc-if value="{{t.upcoming}}" hint-placeholder-val="{{ false }}"> <span style="display: inline-flex; padding: 0 6px; border-radius: 999px; background: #f3effe; color: #6d3fd6; font-size: 10px; font-weight: 700">예정</span></sc-if><br><span style="color: #5f6862; font-size: 11.5px">{{t.body}}</span></span>
+              </li>
+            </sc-for>
+          </ol>
+        </section>
+      </div>
+    </main>
+
+    <sc-if value="{{enrolling}}" hint-placeholder-val="{{ false }}">
+      <div style="position: absolute; inset: 0; background: rgb(20 30 22 / 0.45); display: flex; align-items: center; justify-content: center">
+        <div role="dialog" aria-modal="true" aria-labelledby="enroll-title" style="position: relative; width: 400px; background: #fff; border-radius: 20px; padding: 22px; box-shadow: 0 20px 40px rgb(0 0 0 / 0.2); display: flex; flex-direction: column; gap: 12px">
+          <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">6</span>
+          <h2 id="enroll-title" style="margin: 0; font-size: 17px; font-weight: 800">김하늘 반에 넣기</h2>
+          <fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 6px">
+            <legend style="font-size: 12px; font-weight: 700; margin-bottom: 6px">반</legend>
+            <sc-for list="{{options}}" as="o" hint-placeholder-count="3">
+              <button type="button" aria-pressed="{{o.active}}" onClick="{{o.pick}}" style="text-align: left; padding: 10px 12px; border-radius: 12px; font: inherit; font-size: 12.5px; {{o.style}}"><b>{{o.name}}</b> <span style="color: #5f6862; font-size: 11.5px">{{o.meta}}</span></button>
+            </sc-for>
+          </fieldset>
+          <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700">수업 시작일<input type="date" value="2026-11-24" style="height: 38px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 12px; font: inherit; font-size: 13px; font-weight: 400"></label>
+          <p style="margin: 0; font-size: 11px; color: #5f6862">반에 넣으면 학생 상태가 재원으로 바뀝니다.</p>
+          <div style="display: flex; justify-content: flex-end; gap: 6px">
+            <button type="button" onClick="{{closeEnroll}}" style="height: 38px; border: 0; border-radius: 10px; padding: 0 14px; background: none; color: #5f6862; font: inherit; font-size: 13px; font-weight: 700">취소</button>
+            <button type="button" onClick="{{enroll}}" disabled="{{enrollDisabled}}" style="height: 38px; border: 0; border-radius: 10px; padding: 0 16px; background: #4caf50; color: #fff; font: inherit; font-size: 13px; font-weight: 700">반에 넣기</button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+  </div>
+
+  <aside style="flex: 1; padding: 28px 30px; box-sizing: border-box; border-left: 1px solid #eceeea; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px; line-height: 1.6; overflow: hidden">
+    <div>
+      <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 6px; background: #1c2420; color: #fff; font-size: 11px; font-weight: 800; font-family: ui-monospace, Menlo, monospace">ADM-06</span>
+      <h2 style="margin: 8px 0 2px; font-size: 22px; font-weight: 800">학생 상세 (타임라인)</h2>
+      <p style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #1e3a5f">/admin/students/{id}</p>
+    </div>
+    <dl style="margin: 0; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; background: #f7f8f6; border-radius: 12px">
+      <dt style="color: #5f6862">사용자</dt><dd style="margin: 0">대표 · 관리자 (반 넣기·종료는 대표)</dd>
+      <dt style="color: #5f6862">목적</dt><dd style="margin: 0">운영자가 가장 자주 여는 화면. 한 학생의 접수~리포트 전체 이력을 시간순으로 본다.</dd>
+    </dl>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px">
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span><span><b>헤더</b> — 이름, 상태 배지, 학생 코드.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span><span><b>기본 정보</b> — '수정'은 학생 등록과 같은 대화상자(상태 변경 포함). 연락처가 없으면 '없음 · 안내 문자를 보낼 수 없습니다'. 학생 계정: 만들기/재발급 시 6자리 비밀번호를 한 번만 보여준다.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span><span><b>반</b> — 소속 반·시작일. '소속 종료'는 마지막 수업일을 받고 학생 상태는 그대로 둔다.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span><span><b>레벨테스트</b> — 응시 기록(상태·점수), 진단서로 이동(ADM-10). 발급 시 레벨테스트 전용 계정.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span><span><b>타임라인</b> — 접수·상담 기록·일정·응시·진단서·반 소속·발송을 최신순으로. 미래 일정은 '예정' 표시. 상단에서 상담 기록 추가.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">6</span><span><b>반에 넣기</b> — 운영 중인 반 선택 + 시작일. 반이 없으면 '반 구성에서 반을 먼저 만드세요'.</span></li>
+    </ol>
+    <p style="margin: 0; font-size: 11.5px; color: #5f6862">▶ 동작: 반에 넣기(상태가 재원으로) → 소속 종료, 계정 발급, 레벨테스트 발급, 기록 남기기가 타임라인에 반영된다.</p>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { enrolled: [], enrolling: false, pick: '', pw: '', issued: false, note: '', extra: [] };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state;
+    var CLASSES = [
+      { id: 'a', name: '중2 A반', meta: '월·수 17:00 · 담당 박○○' },
+      { id: 'b', name: '중2 서술형', meta: '금 18:00 · 담당 이○○' },
+      { id: 'c', name: '중3 심화반', meta: '화·목 19:00 · 담당 박○○' }
+    ];
+    var push = function (title, body, color) {
+      return [{ when: '방금', title: title, body: body, dot: 'background: ' + color, upcoming: false }].concat(st.extra);
+    };
+    var base = [
+      { when: '11/24 16:00', title: '상담 일정', body: '대표 · 반 배정 상담', dot: 'background: #8b5cf6', upcoming: true },
+      { when: '11/22 14:48', title: '진단서 초안 생성', body: '총점 72 · 권장 반 중2 A반', dot: 'background: #1e3a5f', upcoming: false },
+      { when: '11/22 14:46', title: '레벨테스트 제출', body: '중등 레벨테스트 A · 72점', dot: 'background: #1e3a5f', upcoming: false },
+      { when: '11/22 14:20', title: '레벨테스트 발급', body: 'T482913 · 30분', dot: 'background: #1e3a5f', upcoming: false },
+      { when: '11/21 10:05', title: '학부모 안내 문자', body: '레벨테스트 일정 안내 · 성공', dot: 'background: #f59e0b', upcoming: false },
+      { when: '11/21 10:02', title: '상담 기록', body: '서술형 보완 희망, 토요일 불가', dot: 'background: #4caf50', upcoming: false },
+      { when: '11/20 19:30', title: '접수', body: '레벨테스트 신청 (학부모 김○○)', dot: 'background: #ef4444', upcoming: false }
+    ];
+    var timeline = st.extra.concat(base);
+    var status = st.enrolled.length ? '재원' : '테스트예정';
+    var classes = st.enrolled.map(function (id) {
+      var c = CLASSES.filter(function (x) { return x.id === id; })[0];
+      return { name: c.name, meta: '11/24부터 · ' + c.meta, end: function () {
+        self.setState({ enrolled: st.enrolled.filter(function (x) { return x !== id; }), extra: push('반 소속 종료', c.name + ' · 마지막 수업일 오늘', '#858c87') });
+      } };
+    });
+    var options = CLASSES.filter(function (c) { return st.enrolled.indexOf(c.id) < 0; }).map(function (c) {
+      var active = st.pick === c.id;
+      return { name: c.name, meta: c.meta, active: active ? 'true' : 'false', style: active ? 'border: 2px solid #4caf50; background: #eef7ee' : 'border: 1px solid #eceeea; background: #fff', pick: function () { self.setState({ pick: c.id }); } };
+    });
+    return {
+      statusLabel: status,
+      statusTone: status === '재원' ? 'background: #eef7ee; color: #2e7d32' : 'background: #f3effe; color: #6d3fd6',
+      noPw: !st.pw, hasPw: !!st.pw, pw: st.pw,
+      resetPw: function () { self.setState({ pw: '508213', extra: push('학생 계정 발급', '비밀번호 재발급', '#858c87') }); },
+      classes: classes, noClass: classes.length === 0,
+      openEnroll: function () { self.setState({ enrolling: true, pick: '' }); },
+      closeEnroll: function () { self.setState({ enrolling: false }); },
+      enrolling: st.enrolling,
+      options: options,
+      enrollDisabled: !st.pick,
+      enroll: function () {
+        var c = CLASSES.filter(function (x) { return x.id === st.pick; })[0];
+        if (!c) return;
+        self.setState({ enrolling: false, enrolled: st.enrolled.concat([c.id]), extra: push('반 소속 시작', c.name + ' · 11/24부터 (상태 → 재원)', '#4caf50') });
+      },
+      issued: st.issued,
+      issue: function () { if (!st.issued) self.setState({ issued: true, extra: push('레벨테스트 발급', 'T559201 · 30분', '#1e3a5f') }); },
+      note: st.note,
+      noteEmpty: !st.note.trim(),
+      onNote: function (e) { self.setState({ note: e.target.value }); },
+      addNote: function () { if (st.note.trim()) self.setState({ note: '', extra: push('상담 기록', st.note.trim(), '#4caf50') }); },
+      timeline: timeline,
+      count: timeline.length
+    };
+  }
+}
+</script>
+</section>
+
+<section class="panel screen" data-tab="Diagnosis" data-title="ADM-10 진단서" data-group="운영" hidden>
+<x-dc>
+<div style="width: 1440px; height: 940px; display: flex; font-family: Pretendard, 'Noto Sans KR', system-ui, sans-serif; color: #1c2420; background: #fff">
+  <div style="width: 980px; flex-shrink: 0; display: flex; padding: 12px 12px 12px 0; box-sizing: border-box; background: linear-gradient(160deg, #57b85b 0%, #4caf50 45%, #3f9a43 100%)">
+    <nav aria-label="주 메뉴" class="nav" style="width: 190px; flex-shrink: 0; padding: 10px 14px; box-sizing: border-box; color: #fff; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px">
+      <div style="display: flex; align-items: center; gap: 8px"><span style="width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #2e7d32; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">A</span><span><b style="display: block; font-size: 14px">LMS</b><span style="font-size: 10.5px">한빛 중등영어학원</span></span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 10px; font-weight: 700; padding: 0 10px 4px; letter-spacing: 0.1em">운영</span>
+        <span style="padding: 8px 10px">대시보드</span>
+        <a href="#Inquiries" style="padding: 8px 10px; border-radius: 999px">상담·테스트 접수</a>
+        <span style="padding: 8px 10px">상담 달력</span>
+        <a href="#Students" style="padding: 8px 10px; border-radius: 999px">학생</a>
+        <span style="padding: 8px 10px">시간표 조회</span>
+        <span style="padding: 8px 10px; border-radius: 999px; background: #fff; color: #2e7d32; font-weight: 800">레벨테스트 결과</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; padding: 10px; border-radius: 14px; background: rgb(255 255 255 / 0.14)">
+        <span style="font-size: 10.5px; font-weight: 700">목업 역할 전환</span>
+        <div style="display: flex; gap: 4px" role="group" aria-label="역할">
+          <sc-for list="{{roles}}" as="r" hint-placeholder-count="2">
+            <button type="button" aria-pressed="{{r.active}}" onClick="{{r.pick}}" style="flex: 1; height: 28px; border: 0; border-radius: 999px; font: inherit; font-size: 11.5px; font-weight: 700; {{r.style}}">{{r.label}}</button>
+          </sc-for>
+        </div>
+      </div>
+      <a href="#Login" style="margin-top: auto; padding: 8px 10px; border-radius: 999px">{{roleName}} · 로그아웃</a>
+    </nav>
+    <main style="flex: 1; min-width: 0; background: #f7f8f6; border-radius: 24px; padding: 20px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; overflow: hidden">
+      <header style="position: relative">
+        <a href="#StudentDetail" style="font-size: 11.5px; font-weight: 700; text-decoration: none">← 김하늘 학생</a>
+        <h1 style="margin: 2px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">진단서 · 김하늘</h1>
+      </header>
+      <section style="position: relative; background: #fff; border-radius: 16px; padding: 10px 14px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06); display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+        <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span>
+        <span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 999px; font-size: 11px; font-weight: 700; {{statusTone}}">{{statusLabel}}</span>
+        <span style="font-size: 11.5px; color: #5f6862">버전 <b style="color: #1c2420">v{{version}}</b> · 11/22 14:48</span>
+        <span style="margin-left: auto; display: flex; gap: 6px">
+          <button type="button" onClick="{{print}}" style="height: 32px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 12px; background: #fff; font: inherit; font-size: 12px; font-weight: 700">인쇄</button>
+          <button type="button" onClick="{{regenerate}}" style="height: 32px; border: 1px solid #eceeea; border-radius: 10px; padding: 0 12px; background: #fff; font: inherit; font-size: 12px; font-weight: 700">다시 만들기</button>
+          <sc-if value="{{showApprove}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{approve}}" disabled="{{approveDisabled}}" style="height: 32px; border: 0; border-radius: 10px; padding: 0 14px; background: #4caf50; color: #fff; font: inherit; font-size: 12px; font-weight: 700">승인</button></sc-if>
+        </span>
+        <sc-if value="{{counselorHint}}" hint-placeholder-val="{{ false }}"><p style="flex-basis: 100%; margin: 0; font-size: 11.5px; color: #5f6862">설명 문구를 다듬어 두면 대표가 확인 후 승인합니다.</p></sc-if>
+        <sc-if value="{{toast}}" hint-placeholder-val="{{ false }}"><p role="status" style="flex-basis: 100%; margin: 0; font-size: 11.5px; color: #2e7d32; font-weight: 700">{{toastText}}</p></sc-if>
+      </section>
+
+      <section style="position: relative; background: #fff; border-radius: 16px; padding: 22px 30px; box-shadow: 0 1px 3px rgb(20 40 20 / 0.06); flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 14px">
+        <span aria-hidden="true" style="position: absolute; left: -10px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span>
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #1e3a5f; padding-bottom: 8px">
+          <div><p style="margin: 0; font-size: 10.5px; font-weight: 700; letter-spacing: 0.15em; color: #5f6862">LEVEL TEST REPORT</p><h2 style="margin: 0; font-size: 22px; font-weight: 800; color: #1e3a5f">레벨테스트 진단서</h2></div>
+          <p style="margin: 0; text-align: right; font-size: 11px; color: #5f6862">v{{version}}{{draftSuffix}}<br>작성 2026-11-22 14:48</p>
+        </div>
+        <dl style="margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 20px; font-size: 12.5px">
+          <div><dt style="display: inline; color: #5f6862">이름 </dt><dd style="display: inline; margin: 0; font-weight: 700">김하늘</dd></div>
+          <div><dt style="display: inline; color: #5f6862">학생 코드 </dt><dd style="display: inline; margin: 0">S-0152</dd></div>
+          <div><dt style="display: inline; color: #5f6862">학교 </dt><dd style="display: inline; margin: 0">○○중</dd></div>
+          <div><dt style="display: inline; color: #5f6862">학년 </dt><dd style="display: inline; margin: 0">중2</dd></div>
+          <div><dt style="display: inline; color: #5f6862">테스트 </dt><dd style="display: inline; margin: 0">중등 레벨테스트 A</dd></div>
+          <div><dt style="display: inline; color: #5f6862">응시일 </dt><dd style="display: inline; margin: 0">2026-11-22</dd></div>
+        </dl>
+        <div style="position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 20px; align-items: center">
+          <span aria-hidden="true" style="position: absolute; left: -40px; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span>
+          <div style="text-align: center; padding: 14px; border-radius: 14px; background: #eef4fd"><p style="margin: 0; font-size: 11px; color: #5f6862">총점</p><p style="margin: 0; font-size: 34px; font-weight: 800; color: #1e3a5f">72<span style="font-size: 14px">/100</span></p></div>
+          <div style="display: flex; flex-direction: column; gap: 7px">
+            <b style="font-size: 12.5px">영역별 성취도</b>
+            <sc-for list="{{areas}}" as="a" hint-placeholder-count="4">
+              <div style="display: grid; grid-template-columns: 60px minmax(0, 1fr) 40px; gap: 8px; align-items: center; font-size: 12px"><span>{{a.name}}</span><span style="height: 10px; border-radius: 5px; background: #f0f2ee; overflow: hidden"><span style="display: block; height: 100%; border-radius: 5px; {{a.bar}}"></span></span><b style="text-align: right">{{a.pct}}%</b></div>
+            </sc-for>
+          </div>
+        </div>
+        <div style="position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+          <span aria-hidden="true" style="position: absolute; left: -40px; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span>
+          <div style="padding: 12px 14px; border-radius: 12px; background: #fef3dc"><b style="font-size: 12.5px">보완이 필요한 영역</b><p style="margin: 4px 0 0; font-size: 12px">서술형 (기준 60% 미만)</p></div>
+          <div style="padding: 12px 14px; border-radius: 12px; background: #eef7ee"><b style="font-size: 12.5px">권장 반</b><p style="margin: 4px 0 0; font-size: 12px">중2 A반 <span style="color: #5f6862">— 참고용입니다. 반 배정은 대표가 확정합니다.</span></p></div>
+        </div>
+        <div style="position: relative; display: flex; flex-direction: column; gap: 6px; flex: 1; min-height: 0">
+          <span aria-hidden="true" style="position: absolute; left: -40px; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span>
+          <label for="dx-note" style="font-size: 12.5px; font-weight: 700">종합 의견</label>
+          <sc-if value="{{editable}}" hint-placeholder-val="{{ true }}">
+            <textarea id="dx-note" value="{{narrative}}" onChange="{{onNarr}}" placeholder="학생의 강점과 보완할 점, 권장 학습 방향을 적으세요." style="flex: 1; min-height: 70px; resize: none; border: 1px solid #eceeea; border-radius: 12px; padding: 10px 12px; font: inherit; font-size: 12.5px; line-height: 1.6"></textarea>
+            <div style="display: flex; justify-content: space-between; align-items: center">
+              <span style="font-size: 11.5px; color: #a16207">{{dirtyText}}</span>
+              <button type="button" onClick="{{save}}" disabled="{{saveDisabled}}" style="height: 30px; border: 0; border-radius: 10px; padding: 0 12px; background: #f0f2ee; font: inherit; font-size: 12px; font-weight: 700">문구 저장</button>
+            </div>
+          </sc-if>
+          <sc-if value="{{locked}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 12.5px; line-height: 1.7; white-space: pre-line">{{saved}}</p></sc-if>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <aside style="flex: 1; padding: 28px 30px; box-sizing: border-box; border-left: 1px solid #eceeea; display: flex; flex-direction: column; gap: 14px; font-size: 12.5px; line-height: 1.6; overflow: hidden">
+    <div>
+      <span style="display: inline-flex; height: 22px; align-items: center; padding: 0 9px; border-radius: 6px; background: #1c2420; color: #fff; font-size: 11px; font-weight: 800; font-family: ui-monospace, Menlo, monospace">ADM-10</span>
+      <h2 style="margin: 8px 0 2px; font-size: 22px; font-weight: 800">레벨테스트 진단서</h2>
+      <p style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #1e3a5f">/admin/diagnoses/{id}</p>
+    </div>
+    <dl style="margin: 0; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; background: #f7f8f6; border-radius: 12px">
+      <dt style="color: #5f6862">사용자</dt><dd style="margin: 0">대표(승인) · 관리자(문구 수정·다시 만들기)</dd>
+      <dt style="color: #5f6862">목적</dt><dd style="margin: 0">채점 결과로 만든 진단서 초안을 다듬고 승인해 학부모 상담·인쇄에 쓴다.</dd>
+      <dt style="color: #5f6862">상태</dt><dd style="margin: 0">draft(초안) → approved(승인). 다시 만들면 이전 버전은 superseded.</dd>
+    </dl>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px">
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">1</span><span><b>작업 바</b> — 상태 배지, 버전 선택, 인쇄, 다시 만들기(최신 버전만, 확인창), 승인(대표 + 초안 + 문구 있음, 확인창). 이전 버전이면 '최신 버전 보기'.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">2</span><span><b>진단서 본문</b> — 화면·인쇄 공용(A4, 여백 14mm, 사이드바 숨김). 학생·테스트 정보.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">3</span><span><b>총점 · 영역별 성취도</b> — 막대 색: 기준 이상 초록, 미만 주황.</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">4</span><span><b>보완 영역 · 권장 반</b> — 없으면 '없음 (모든 영역 기준 이상)', 반이 없으면 '운영 중인 반이 없어 권장 반을 정하지 못했습니다.'</span></li>
+      <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; background: #c2410c; color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center">5</span><span><b>종합 의견</b> — 초안일 때만 편집. 저장 안 한 변경 경고. 승인 후에는 읽기 전용(AI 초안 문구는 다음 단계).</span></li>
+    </ol>
+    <p style="margin: 0; font-size: 11.5px; color: #5f6862">▶ 동작: 사이드바에서 대표/관리자 전환. 문구 입력 → 저장 → 승인(잠김) → 다시 만들기(v+1 초안).</p>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { role: 'owner', version: 1, approved: false, narrative: '', saved: '', toast: '' };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state;
+    var ON = 'background: #fff; color: #2e7d32';
+    var OFF = 'background: transparent; color: #fff';
+    var roles = [['owner', '대표'], ['counselor', '관리자']].map(function (r) {
+      var active = st.role === r[0];
+      return { label: r[1], active: active ? 'true' : 'false', style: active ? ON : OFF, pick: function () { self.setState({ role: r[0] }); } };
+    });
+    var areas = [['어휘', 84], ['문법', 76], ['독해', 71], ['서술형', 52]].map(function (a) {
+      return { name: a[0], pct: a[1], bar: 'width: ' + a[1] + '%; background: ' + (a[1] >= 60 ? '#4caf50' : '#f59e0b') };
+    });
+    var dirty = st.narrative !== st.saved;
+    var flash = function (t) { self.setState({ toast: t }); };
+    return {
+      roles: roles,
+      roleName: st.role === 'owner' ? '대표' : '관리자',
+      statusLabel: st.approved ? '승인' : '초안',
+      statusTone: st.approved ? 'background: #eef7ee; color: #2e7d32' : 'background: #fef3dc; color: #a16207',
+      version: st.version,
+      draftSuffix: st.approved ? '' : ' (초안)',
+      showApprove: st.role === 'owner' && !st.approved,
+      approveDisabled: !st.saved.trim() || dirty,
+      counselorHint: st.role === 'counselor' && !st.approved,
+      toast: !!st.toast,
+      toastText: st.toast,
+      print: function () { flash('인쇄 대화상자가 열립니다 (A4, 진단서 본문만).'); },
+      regenerate: function () { self.setState({ version: st.version + 1, approved: false, narrative: '', saved: '', toast: '새 초안 v' + (st.version + 1) + '을 만들었습니다. 이전 버전은 superseded.' }); },
+      approve: function () { if (st.saved.trim() && !dirty) self.setState({ approved: true, toast: '승인했습니다. 이제 문구를 고칠 수 없습니다.' }); },
+      areas: areas,
+      editable: !st.approved,
+      locked: st.approved,
+      narrative: st.narrative,
+      saved: st.saved,
+      onNarr: function (e) { self.setState({ narrative: e.target.value, toast: '' }); },
+      dirtyText: dirty ? '저장하지 않은 변경이 있습니다.' : (st.saved ? '저장했습니다.' : '설명 문구를 입력한 뒤 승인할 수 있습니다.'),
+      saveDisabled: !dirty,
+      save: function () { self.setState({ saved: st.narrative }); }
+    };
+  }
+}
+</script>
+</section>
+  </main>
+</div>
+</body>
+</html>

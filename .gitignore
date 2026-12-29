@@ -1,0 +1,25 @@
+# backend
+backend/target/
+*.class
+*.jar
+!**/.mvn/wrapper/*.jar
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+backend/src/main/resources/static/
+
+# env / ide
+.env
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+
+# main
+Dockerfile_origin
+
+# 로컬 전용 (올리지 않음)
+CLAUDE.md
+frontend/.vercel/
